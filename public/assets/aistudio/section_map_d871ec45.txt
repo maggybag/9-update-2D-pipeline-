@@ -1,0 +1,611 @@
+================================================================================
+ANIMATION PRODUCTION SECTION MAP — "THE NEW TEACHER IS ACTUALLY MY ONLINE STALKER"
+Format: 16:9 Coded 2D Animation Pipeline
+Total Audio Clips Mapped: 28 (All 28 attached audio files matched chronologically)
+Note on Filenames: Raw OS filenames are not exposed by the chat upload interface,
+so each file is cross-referenced by BOTH its chronological sequence ("Ms Cole
+audio 1"–"Ms Cole audio 28", matching script order) and its scattered upload
+position ("Drop-Order Attachment #1"–"#28").
+================================================================================
+
+--------------------------------------------------------------------------------
+SECTION 1: Present Hook, June Art Group & Tori's August Secret
+--------------------------------------------------------------------------------
+Section # & Scene Title:
+  Section 1 — Present Hook, June Art Group & Tori's August Secret
+
+Exact Audio File Names & Individual Durations:
+  - Ms Cole audio 1 (Drop-Order Attachment #18): 42.4s
+  - Ms Cole audio 2 (Drop-Order Attachment #21): 64.4s
+  - Ms Cole audio 3 (Drop-Order Attachment #12): 20.4s
+  Total Section Duration: 127.2s (2m 07.2s)
+
+Locations & Wall Angles Needed:
+  1. School Staff Parking Lot (Afternoon) — Wide establishing shot facing Ms. Cole's parked sedan (exterior asphalt wall/curb, school building edge in background, car driver/passenger side angle).
+  2. Digital Insert / UI Overlay — Cartoon bird avatar in glasses + chat pop-up UI + on-screen text ("HOME SAFE, LITTLE FOX?").
+  3. Flashback: Art Classroom (3 Weeks Ago) — Interior view facing classroom door & teacher's desk front edge (chalkboard/art shelves wall behind desk).
+  4. Flashback: Momo's Bedroom Desk (Summer / June) — Interior desk corner wall with laptop screen glow; later close-up overhead desk angle for sketchbook drawing (two foxes under one umbrella).
+  5. Flashback: Momo's Kitchen Sink (Summer Nights) — Interior kitchen counter/sink wall angle with window above sink, plus phone on speaker; Truck Cab Insert (Dad on gas station payphone/cell).
+  6. Flashback: Split-Screen Phone Call (August) — Momo's bedroom wall (left frame) / Tori's bedroom bed & wall (right frame).
+
+Characters Appearing & Timeline Day / Outfit ID:
+  - Momo:
+    * Present Day (Wednesday Afternoon): MOMO_DAY_PRESENT_WED (School hoodie/jacket, jeans, backpack)
+    * Flashback 3 Weeks Ago: MOMO_FLASHBACK_3WEEKS_AGO (Long-sleeve tee/school casual)
+    * Flashback June (Summer): MOMO_SUMMER_JUNE_HOME (Short-sleeve summer t-shirt)
+    * Flashback August (Call): MOMO_SUMMER_AUG_CALL (Light summer tank/tee)
+  - Tori:
+    * Present Day (Wednesday Afternoon): TORI_DAY_PRESENT_WED (Casual school jacket/top)
+    * Flashback August (Call): TORI_SUMMER_AUG_CALL (Summer sleepwear/home tee, tear-stained)
+  - Ms. Cole / Jenna Brooks:
+    * Present Day (Wednesday Afternoon): MSCOLE_DAY_PRESENT_WED (Teacher blouse/cardigan, slacks, green flats)
+    * Flashback 3 Weeks Ago: MSCOLE_FLASHBACK_3WEEKS_AGO (Art teacher apron over blouse)
+  - Birdie (Online Persona): BIRDIE_AVATAR (2D cartoon bird wearing glasses)
+  - Dad: DAD_TRUCK_SUMMER_1 (Flannel/work tee inside truck cab at gas station)
+  - Mom (Brief background/implied in shift mention): MOM_SUMMER_WORK (Nurse/retail work scrubs or uniform)
+
+Sentence-by-Sentence Timestamp Log:
+  [Ms Cole audio 1 (Att #18) | 0.0s–3.2s] (Momo VO) "See the woman standing by that car with my best friend?"
+  [Ms Cole audio 1 (Att #18) | 3.2s–5.7s] (Momo VO) "That's Ms. Cole—our new art teacher."
+  [Ms Cole audio 1 (Att #18) | 5.7s–7.2s] (Momo VO) "Everybody loves her."
+  [Ms Cole audio 1 (Att #18) | 7.2s–9.7s] (Momo VO) "Except, she's not Ms. Cole."
+  [Ms Cole audio 1 (Att #18) | 9.7s–11.6s] (Momo VO) "And she's not even a real teacher."
+  [Ms Cole audio 1 (Att #18) | 11.6s–16.2s] (Momo VO) "She's Birdie—a stranger who told me she was a twenty-year-old girl living in New Zealand."
+  [Ms Cole audio 1 (Att #18) | 16.2s–21.7s] (Momo VO) "And right now, my best friend Tori is reaching for her car door, and I have about ten seconds to stop her."
+  [Ms Cole audio 1 (Att #18) | 21.7s–25.8s] (Momo VO) "Three weeks ago, Ms. Cole asked me to stay after class."
+  [Ms Cole audio 1 (Att #18) | 25.8s–29.5s] (Momo VO) "She shut the door, sat on the edge of her desk, and smiled."
+  [Ms Cole audio 1 (Att #18) | 29.5s–32.7s] (Ms. Cole) "Does your mom know you signed her name on your math test?"
+  [Ms Cole audio 1 (Att #18) | 32.7s–34.2s] (Momo VO) "I stopped breathing."
+  [Ms Cole audio 1 (Att #18) | 34.2s–37.3s] (Momo VO) "I have told exactly one person on this planet about that."
+  [Ms Cole audio 1 (Att #18) | 37.3s–40.0s] (Momo VO) "And that person was supposed to be in New Zealand."
+  [Ms Cole audio 1 (Att #18) | 40.0s–42.4s] (Momo VO) "Instead, she was standing right in front of me."
+
+  [Ms Cole audio 2 (Att #21) | 0.0s–1.7s] (Momo VO) "Okay, back up."
+  [Ms Cole audio 2 (Att #21) | 1.7s–4.2s] (Momo VO) "Last June, I joined an online art group."
+  [Ms Cole audio 2 (Att #21) | 4.2s–8.5s] (Momo VO) "The kind where you post a drawing and strangers are either really nice or really honest."
+  [Ms Cole audio 2 (Att #21) | 8.5s–9.9s] (Momo VO) "I posted a horse."
+  [Ms Cole audio 2 (Att #21) | 9.9s–12.6s] (Momo VO) "It looked like a sad couch with legs."
+  [Ms Cole audio 2 (Att #21) | 12.6s–16.2s] (Momo VO) "One person commented, 'I love him. He's been through so much.'"
+  [Ms Cole audio 2 (Att #21) | 16.2s–17.8s] (Momo VO) "That was Birdie."
+  [Ms Cole audio 2 (Att #21) | 17.8s–21.1s] (Momo VO) "Her picture was a little cartoon bird in glasses."
+  [Ms Cole audio 2 (Att #21) | 21.1s–24.3s] (Momo VO) "She said she was twenty, studying art and living in New Zealand."
+  [Ms Cole audio 2 (Att #21) | 24.3s–26.1s] (Momo VO) "She started teaching me things."
+  [Ms Cole audio 2 (Att #21) | 26.1s–29.5s] (Momo VO) "How to shade, how to draw hands without making them look like sausages."
+  [Ms Cole audio 2 (Att #21) | 29.5s–31.2s] (Momo VO) "She noticed everything."
+  [Ms Cole audio 2 (Att #21) | 31.2s–35.0s] (Momo VO) "'You used blue in the shadows today. Who taught you that? Oh wait, me.'"
+  [Ms Cole audio 2 (Att #21) | 35.0s–36.2s] (Momo VO) "It was nice."
+  [Ms Cole audio 2 (Att #21) | 36.2s–42.8s] (Momo VO) "My dad drives trucks and is gone for weeks at a time, so Mom was working double shifts, and most nights I ate cereal over the sink."
+  [Ms Cole audio 2 (Att #21) | 42.8s–46.8s] (Momo VO) "Dad called on Sundays from some gas station and asked,"
+  [Ms Cole audio 2 (Att #21) | 46.8s–48.0s] (Dad) "You good, kiddo?"
+  [Ms Cole audio 2 (Att #21) | 48.0s–49.9s] (Momo VO) "And I always said yes."
+  [Ms Cole audio 2 (Att #21) | 49.9s–52.1s] (Momo VO) "But Birdie was there every night."
+  [Ms Cole audio 2 (Att #21) | 52.1s–54.3s] (Momo VO) "And every chat ended the same way."
+  [Ms Cole audio 2 (Att #21) | 54.3s–55.9s] (Momo VO) "Home safe, little fox?"
+  [Ms Cole audio 2 (Att #21) | 55.9s–60.8s] (Momo VO) "The fox thing started because I sent her a drawing of me and Tori as two foxes sharing one umbrella."
+  [Ms Cole audio 2 (Att #21) | 60.8s–63.2s] (Momo VO) "I never showed it to anyone else, not even Tori."
+  [Ms Cole audio 2 (Att #21) | 63.2s–64.4s] (Momo VO) "It was going to be her birthday present."
+
+  [Ms Cole audio 3 (Att #12) | 0.0s–5.0s] (Momo VO) "Then in August, Tori called me, crying so hard I could barely understand her."
+  [Ms Cole audio 3 (Att #12) | 5.0s–7.1s] (Tori) "My parents are getting divorced."
+  [Ms Cole audio 3 (Att #12) | 7.1s–9.1s] (Tori) "You can't tell anyone. Promise?"
+  [Ms Cole audio 3 (Att #12) | 9.1s–10.3s] (Momo) "I promise."
+  [Ms Cole audio 3 (Att #12) | 10.3s–13.2s] (Momo VO) "I meant it. But what do you even say to that?"
+  [Ms Cole audio 3 (Att #12) | 13.2s–16.2s] (Momo VO) "My parents missed each other so much it was embarrassing."
+  [Ms Cole audio 3 (Att #12) | 16.2s–19.0s] (Momo VO) "So I tried, 'At least you'll get two Christmases.'"
+  [Ms Cole audio 3 (Att #12) | 19.0s–20.4s] (Momo VO) "She hung up on me."
+
+--------------------------------------------------------------------------------
+SECTION 2: Trusting Birdie, Friday Movie Nights & The Blackmail Block
+--------------------------------------------------------------------------------
+Section # & Scene Title:
+  Section 2 — Trusting Birdie, Friday Movie Nights & The Blackmail Block
+
+Exact Audio File Names & Individual Durations:
+  - Ms Cole audio 4 (Drop-Order Attachment #28): 129.4s
+  - Ms Cole audio 5 (Drop-Order Attachment #9): 10.3s
+  Total Section Duration: 139.7s (2m 19.7s)
+
+Locations & Wall Angles Needed:
+  1. Tori's Bedroom Floor (August Day After) — Interior corner wall beside Tori's bed, two bags of chips on rug.
+  2. Flashback Montage Inserts:
+     - Tori's hallway/front window (Dad moving out with boxes).
+     - Momo's desk (failing math test + forged signature).
+     - Momo's house hallway/bathroom door (Mom crying behind shower curtain/door).
+  3. Momo's Kitchen / Living Room Table (Early Fall) — Interior dining wall with takeout noodles, TV glow, tablet/laptop propped up for Dad's video call.
+  4. Digital UI / Chat Pop-Up — Birdie's escalating messages & typing dots + math test threat pop-up.
+  5. Momo's Bathroom Floor (Night of Block) — Tiled floor & bathroom cabinet/door wall angle, dim phone screen glow.
+  6. Momo's Bedroom / Truck Cab Split (That Sunday) — Momo on bed/bedroom wall; Dad in truck cab at gas station.
+
+Characters Appearing & Timeline Day / Outfit ID:
+  - Momo:
+    * August Visit (Day After Call): MOMO_SUMMER_AUG_TORIHOUSE (Shorts & graphic tee)
+    * Late Summer Montage (Math/Yelling): MOMO_LATE_SUMMER_MONTAGE (Casual long-sleeve top)
+    * Early Fall Noodle & Movie Nights: MOMO_FALL_NOODLES_NIGHT (Cozy sweater/home loungewear)
+    * Night of Birdie Threat/Block: MOMO_FALL_BATHROOM_BLOCK (Hoodie & sweatpants)
+    * That Sunday Call: MOMO_SUNDAY_AFTER_BLOCK (Casual Sunday weekend top)
+  - Tori:
+    * August Visit (Day After Call): TORI_SUMMER_AUG_FLOOR (Oversized tee & leggings)
+  - Mom:
+    * Late Summer Shower/Work: MOM_LATE_SUMMER_SHOWER (Towel/bathrobe or tired work uniform)
+    * Early Fall Noodle & Movie Nights: MOM_FALL_NOODLES_NIGHT (Casual home cardigan/t-shirt)
+  - Dad (Video Call / Phone):
+    * Early Fall Movie Night: DAD_TRUCK_MOVIE_NIGHT (Trucker cap & grey tee in cab)
+    * That Sunday Call: DAD_TRUCK_SUNDAY_1 (Button-up work shirt in cab)
+  - Birdie (UI Avatar): BIRDIE_AVATAR
+
+Sentence-by-Sentence Timestamp Log:
+  [Ms Cole audio 4 (Att #28) | 0.0s–1.9s] (Momo VO) "That night, I asked Birdie."
+  [Ms Cole audio 4 (Att #28) | 1.9s–5.1s] (Momo VO) "I told myself it didn't count. Birdie didn't know Tori."
+  [Ms Cole audio 4 (Att #28) | 5.1s–6.8s] (Momo VO) "She was on the other side of the world."
+  [Ms Cole audio 4 (Att #28) | 6.8s–10.7s] (Momo VO) "And Birdie was good at it. That's the annoying part."
+  [Ms Cole audio 4 (Att #28) | 10.7s–16.8s] (Momo VO) "'Don't try to fix it,' she wrote. 'Don't say anything about Christmas. Just show up with snacks and let her be sad.'"
+  [Ms Cole audio 4 (Att #28) | 16.8s–22.2s] (Momo VO) "So I did. I showed up with two bags of chips and kept my mouth shut, which was very hard for me."
+  [Ms Cole audio 4 (Att #28) | 22.2s–26.2s] (Momo VO) "Tori cried, then laughed, then ate both bags."
+  [Ms Cole audio 4 (Att #28) | 26.2s–27.7s] (Momo VO) "It worked."
+  [Ms Cole audio 4 (Att #28) | 27.7s–30.8s] (Momo VO) "After that, I trusted Birdie with everything."
+  [Ms Cole audio 4 (Att #28) | 30.8s–34.2s] (Momo VO) "When Tori said her dad had moved out, I told Birdie."
+  [Ms Cole audio 4 (Att #28) | 34.2s–39.0s] (Momo VO) "When I bombed math and signed my mom's name so she wouldn't see the grade, I told Birdie."
+  [Ms Cole audio 4 (Att #28) | 39.0s–45.1s] (Momo VO) "When I yelled at Mom that I wished she was never home, and then heard her crying in the shower, I told Birdie that too."
+  [Ms Cole audio 4 (Att #28) | 45.1s–49.0s] (Momo VO) "'You don't need to tell her you're sorry,' Birdie wrote. 'She should've been there.'"
+  [Ms Cole audio 4 (Att #28) | 49.0s–54.0s] (Momo VO) "That one felt a little off. But it also felt good to have someone on my side."
+  [Ms Cole audio 4 (Att #28) | 54.0s–58.2s] (Momo VO) "Then something happened that I didn't see coming. Things got better."
+  [Ms Cole audio 4 (Att #28) | 58.2s–64.8s] (Momo VO) "Mom got a normal shift. One Friday, she came home with noodles, and I just blurted out that I was sorry."
+  [Ms Cole audio 4 (Att #28) | 64.8s–68.8s] (Momo VO) "We both cried into the noodles. Very gross, very nice."
+  [Ms Cole audio 4 (Att #28) | 68.8s–75.8s] (Momo VO) "So we started doing Friday movie nights, with Dad on video from his truck, asking who the guy in the movie was every five minutes."
+  [Ms Cole audio 4 (Att #28) | 75.8s–80.6s] (Momo VO) "I messaged Birdie, 'Can't chat Fridays anymore, it's family night now,' with three little hearts."
+  [Ms Cole audio 4 (Att #28) | 80.6s–82.4s] (Momo VO) "I thought she'd be happy for me."
+  [Ms Cole audio 4 (Att #28) | 82.4s–85.2s] (Momo VO) "'Wow,' she wrote. 'So you're done with me.'"
+  [Ms Cole audio 4 (Att #28) | 85.2s–87.0s] (Momo VO) "'No, just Fridays.'"
+  [Ms Cole audio 4 (Att #28) | 87.0s–89.5s] (Momo VO) "'I stayed up for you all summer.'"
+  [Ms Cole audio 4 (Att #28) | 89.5s–91.8s] (Momo VO) "By the next week, it was every day."
+  [Ms Cole audio 4 (Att #28) | 91.8s–97.0s] (Momo VO) "'Who are you with? Why did it take you an hour to answer? Turn your camera on, I want to see you're really home.'"
+  [Ms Cole audio 4 (Att #28) | 97.0s–99.2s] (Momo VO) "Then she asked which school I went to."
+  [Ms Cole audio 4 (Att #28) | 99.2s–101.2s] (Momo VO) "I said I didn't want to say."
+  [Ms Cole audio 4 (Att #28) | 101.2s–105.6s] (Momo VO) "The typing dots appeared, disappeared, and appeared again."
+  [Ms Cole audio 4 (Att #28) | 105.6s–110.1s] (Momo VO) "'That's fine,' she wrote. 'I wonder if your mom would like to see that math test.'"
+  [Ms Cole audio 4 (Att #28) | 110.1s–112.2s] (Momo VO) "My whole face went cold."
+  [Ms Cole audio 4 (Att #28) | 112.2s–114.1s] (Momo VO) "I didn't answer. I blocked her."
+  [Ms Cole audio 4 (Att #28) | 114.1s–120.2s] (Momo VO) "I deleted the app, then the whole account, and I sat on my bathroom floor until my legs fell asleep."
+  [Ms Cole audio 4 (Att #28) | 120.2s–124.2s] (Momo VO) "I didn't tell Mom. We'd only just gotten good again."
+  [Ms Cole audio 4 (Att #28) | 124.2s–129.4s] (Momo VO) "To explain Birdie, I'd have to explain the signature, and the shower, and Tori's secret."
+
+  [Ms Cole audio 5 (Att #9) | 0.0s–1.7s] (Momo VO) "That Sunday, Dad asked,"
+  [Ms Cole audio 5 (Att #9) | 1.7s–3.0s] (Dad) "You good, kiddo?"
+  [Ms Cole audio 5 (Att #9) | 3.0s–7.8s] (Momo VO) "I said yes, and I told myself Birdie was on the other side of the world. She didn't even know my school."
+  [Ms Cole audio 5 (Att #9) | 7.8s–10.3s] (Momo VO) "For three weeks, nothing happened."
+
+--------------------------------------------------------------------------------
+SECTION 3: Ms. Cole Arrives, Lock Screen Reveal & Forced Compliance
+--------------------------------------------------------------------------------
+Section # & Scene Title:
+  Section 3 — Ms. Cole Arrives, Lock Screen Reveal & Forced Compliance
+
+Exact Audio File Names & Individual Durations:
+  - Ms Cole audio 6 (Drop-Order Attachment #26): 70.4s
+  - Ms Cole audio 7 (Drop-Order Attachment #5): 9.3s
+  - Ms Cole audio 8 (Drop-Order Attachment #24): 73.5s
+  - Ms Cole audio 9 (Drop-Order Attachment #6): 8.5s
+  Total Section Duration: 161.7s (2m 41.7s)
+
+Locations & Wall Angles Needed:
+  1. Art Classroom (First Week of Ms. Cole) — Wide classroom angle (easels, sink, sour candy jar on desk); medium angle of Ms. Cole standing over Momo's drawing.
+  2. Art Classroom Desk Close-Up & Door Confrontation (3 Weeks Ago) — Desk corner with sketchbook + Ms. Cole's phone lighting up (lock screen insert: two foxes under one umbrella); reverse angle facing closed classroom door with Momo reaching for handle, then door opening to Tori.
+  3. Art Classroom Pottery/Glaze Station (3 Weeks Ago) — Ceramics table angle showing Ms. Cole teaching Tori to glaze a bowl while Momo watches.
+  4. Momo's Kitchen (That Friday) — Interior kitchen fridge/counter wall, Mom putting noodles away.
+  5. Public Library Study Table (Saturdays) — Quiet library corner wall with bookshelves behind Ms. Cole and Momo across a wooden table.
+  6. Momo's Bathroom Floor (Sunday Night) — Bathroom sink/faucet running, Momo curled on tile floor with phone.
+
+Characters Appearing & Timeline Day / Outfit ID:
+  - Momo:
+    * Ms. Cole's Arrival Week: MOMO_ARTCLASS_ARRIVAL (Denim jacket over tee)
+    * 3 Weeks Ago (Lock Screen & Glazing): MOMO_FLASHBACK_3WEEKS_AGO (Same as Section 1's 3-Weeks-Ago Flashback)
+    * That Friday (Noodles in Fridge): MOMO_FRIDAY_LIE (School sweater)
+    * Saturdays (Library "Art Club"): MOMO_SATURDAY_LIBRARY_1 (Casual plaid/flannel overshirt)
+    * Sunday Bathroom Floor (Tap Running): MOMO_SUNDAY_BATHROOM_TAP (Pajama top/sweatshirt)
+  - Tori:
+    * Ms. Cole's Arrival Week: TORI_ARTCLASS_ARRIVAL (Striped long-sleeve top)
+    * 3 Weeks Ago (Clay Hands): TORI_FLASHBACK_3WEEKS_AGO (Art smock with clay stains)
+  - Ms. Cole / Jenna Brooks:
+    * Ms. Cole's Arrival Week: MSCOLE_ARTCLASS_ARRIVAL (Teal cardigan & skirt)
+    * 3 Weeks Ago (Lock Screen & Glazing): MSCOLE_FLASHBACK_3WEEKS_AGO (Same as Section 1's 3-Weeks-Ago Flashback)
+    * Saturdays (Library): MSCOLE_SATURDAY_LIBRARY_1 (Cream blouse & dark coat)
+  - Mom:
+    * That Friday: MOM_FRIDAY_WORK_RETURN (Work blouse & jacket, holding takeout bag)
+  - Dad (Voice / Optional Truck Cab Insert): DAD_TRUCK_SUNDAY_2 (Work jacket in cab)
+
+Sentence-by-Sentence Timestamp Log:
+  [Ms Cole audio 6 (Att #26) | 0.0s–3.2s] (Momo VO) "Then our art teacher left, and we got Ms. Cole."
+  [Ms Cole audio 6 (Att #26) | 3.2s–5.6s] (Momo VO) "She was lovely. That was the worst part."
+  [Ms Cole audio 6 (Att #26) | 5.6s–10.4s] (Momo VO) "She had a soft voice, a jar of sour candy, and she remembered everyone's birthday."
+  [Ms Cole audio 6 (Att #26) | 10.4s–14.2s] (Momo VO) "Tori called her 'the only normal adult alive.'"
+  [Ms Cole audio 6 (Att #26) | 14.2s–18.0s] (Momo VO) "The only weird thing was that she kept calling me Rosie."
+  [Ms Cole audio 6 (Att #26) | 18.0s–19.8s] (Ms. Cole) "Lovely shading, Rosie."
+  [Ms Cole audio 6 (Att #26) | 19.8s–21.0s] (Momo) "It's Momo."
+  [Ms Cole audio 6 (Att #26) | 21.0s–23.6s] (Ms. Cole) "Of course it is. Sorry, sweetheart."
+  [Ms Cole audio 6 (Att #26) | 23.6s–30.1s] (Momo VO) "And then, three weeks before that parking lot, I was packing up when her phone lit up on the desk, right next to my sketchbook."
+  [Ms Cole audio 6 (Att #26) | 30.1s–33.5s] (Momo VO) "I wasn't being nosy. Okay, I was being a little nosy."
+  [Ms Cole audio 6 (Att #26) | 33.5s–39.8s] (Momo VO) "Her lock screen was a drawing. Two foxes, one umbrella."
+  [Ms Cole audio 6 (Att #26) | 39.8s–45.6s] (Momo VO) "She saw me see it. She picked up the phone, very slowly, and said,"
+  [Ms Cole audio 6 (Att #26) | 45.6s–47.7s] (Ms. Cole) "Momo, stay behind a minute."
+  [Ms Cole audio 6 (Att #26) | 47.7s–52.1s] (Momo VO) "Which brings us to that closed door, the math test, and the smile."
+  [Ms Cole audio 6 (Att #26) | 52.1s–55.1s] (Momo) "Birdie? You never said goodbye."
+  [Ms Cole audio 6 (Att #26) | 55.1s–58.2s] (Momo VO) "I reached for the door handle. She didn't even try to stop me."
+  [Ms Cole audio 6 (Att #26) | 58.2s–60.2s] (Ms. Cole) "Go ahead, tell someone."
+  [Ms Cole audio 6 (Att #26) | 60.2s–63.6s] (Ms. Cole) "Your mom hears about the test, and what you said about her."
+  [Ms Cole audio 6 (Att #26) | 63.6s–67.6s] (Ms. Cole) "And Tori finds out who's been reading about her parents all summer."
+  [Ms Cole audio 6 (Att #26) | 67.6s–69.2s] (Momo VO) "My hand just stayed there."
+  [Ms Cole audio 6 (Att #26) | 69.2s–70.4s] (Momo VO) "Then, someone knocked."
+
+  [Ms Cole audio 7 (Att #5) | 0.0s–4.4s] (Momo VO) "It was Tori, with clay all over her hands and a huge grin."
+  [Ms Cole audio 7 (Att #5) | 4.4s–7.5s] (Tori) "Ms. Cole, can you show me that glaze thing now?"
+  [Ms Cole audio 7 (Att #5) | 7.5s–9.3s] (Momo VO) "Ms. Cole looked right at me."
+
+  [Ms Cole audio 8 (Att #24) | 0.0s–3.2s] (Ms. Cole) "I don't know, can I, Momo?"
+  [Ms Cole audio 8 (Att #24) | 3.2s–6.1s] (Momo VO) "And my mouth said, 'Can I stay too?'"
+  [Ms Cole audio 8 (Att #24) | 6.1s–11.3s] (Momo VO) "So I sat there while my stalker showed my best friend how to glaze a bowl."
+  [Ms Cole audio 8 (Att #24) | 11.3s–14.7s] (Momo VO) "She was patient and funny. That was the worst part."
+  [Ms Cole audio 8 (Att #24) | 14.7s–19.6s] (Momo VO) "My phone buzzed. An email from an address I didn't know with a little cartoon bird."
+  [Ms Cole audio 8 (Att #24) | 19.6s–24.3s] (Momo VO) "'Come back. Fridays are mine, or I start with the math test.'"
+  [Ms Cole audio 8 (Att #24) | 24.3s–28.2s] (Momo VO) "So I downloaded the app, made a new account, and came back."
+  [Ms Cole audio 8 (Att #24) | 28.2s–31.5s] (Momo VO) "That Friday, I told Mom I had an art project."
+  [Ms Cole audio 8 (Att #24) | 31.5s–36.2s] (Momo VO) "She said, 'Oh, okay,' in a tiny voice and put the noodles in the fridge."
+  [Ms Cole audio 8 (Att #24) | 36.2s–40.2s] (Momo VO) "I wanted to tell her right there. My mouth was actually open."
+  [Ms Cole audio 8 (Att #24) | 40.2s–46.0s] (Momo VO) "But then I pictured her face when she heard what I'd said about her. To a stranger. So I shut it."
+  [Ms Cole audio 8 (Att #24) | 46.0s–50.6s] (Momo VO) "Fridays weren't enough. By the next week, she wanted Saturdays too."
+  [Ms Cole audio 8 (Att #24) | 50.6s–57.9s] (Momo VO) "Saturdays were mine and Tori's. Chips, bad nail polish, and arguing about which of us would survive a zombie attack. Me, obviously."
+  [Ms Cole audio 8 (Att #24) | 57.9s–62.9s] (Momo VO) "'Saturdays, library, two o'clock,' she wrote. 'Tell your mom it's art club.'"
+  [Ms Cole audio 8 (Att #24) | 62.9s–70.0s] (Momo VO) "So I did. I showed up, answered her messages in under a minute, and let her call me Rosie."
+  [Ms Cole audio 8 (Att #24) | 70.0s–72.1s] (Momo VO) "Once, I even answered to it."
+  [Ms Cole audio 8 (Att #24) | 72.1s–73.5s] (Momo VO) "That one scared me."
+
+  [Ms Cole audio 9 (Att #6) | 0.0s–2.0s] (Momo VO) "When Dad called, he asked,"
+  [Ms Cole audio 9 (Att #6) | 2.0s–3.2s] (Dad) "You good, kiddo?"
+  [Ms Cole audio 9 (Att #6) | 3.2s–8.5s] (Momo VO) "'So good,' I said, from the bathroom floor with the tap running so nobody could hear me cry."
+
+--------------------------------------------------------------------------------
+SECTION 4: Third Saturday Rift, Wednesday Recording & Bathroom Stall Trap
+--------------------------------------------------------------------------------
+Section # & Scene Title:
+  Section 4 — Third Saturday Rift, Wednesday Recording & Bathroom Stall Trap
+
+Exact Audio File Names & Individual Durations:
+  - Ms Cole audio 10 (Drop-Order Attachment #27): 63.6s
+  - Ms Cole audio 11 (Drop-Order Attachment #23): 81.3s
+  Total Section Duration: 144.9s (2m 24.9s)
+
+Locations & Wall Angles Needed:
+  1. Momo's Front Steps (3rd Saturday Afternoon) — Exterior porch steps facing front door/yard sidewalk; two-shot of Tori sitting on steps holding chips and nail polish and Momo walking up.
+  2. Art Classroom (Present Day / Wednesday After Bell) — Interior classroom near desk & open backpack (close-up tablet screen recording inside backpack); face-to-face two-shot of Ms. Cole tucking Momo's hair behind her ear.
+  3. School Girls' Bathroom Stall (Wednesday Afternoon) — Interior stall walls + toilet lid + locked door; low-angle shot under stall door gap showing Ms. Cole's green flats outside, then turning away.
+  4. On-Screen Poll UI Overlay — "Comment A for Mom / B for Tori".
+
+Characters Appearing & Timeline Day / Outfit ID:
+  - Momo:
+    * 3rd Saturday: MOMO_SATURDAY_3_STEPS (Zip-up hoodie & sneakers)
+    * Present Day (Wednesday): MOMO_DAY_PRESENT_WED (Same Present-Day outfit as Section 1)
+  - Tori:
+    * 3rd Saturday: TORI_SATURDAY_3_STEPS (Denim overalls/sweater, holding chips & nail polish)
+  - Ms. Cole / Jenna Brooks:
+    * Present Day (Wednesday): MSCOLE_DAY_PRESENT_WED (Same Present-Day outfit as Section 1 — MUST feature green flats!)
+
+Sentence-by-Sentence Timestamp Log:
+  [Ms Cole audio 10 (Att #27) | 0.0s–6.9s] (Momo VO) "On the third Saturday, I got home from the library and found Tori on my front steps with chips and two bottles of nail polish."
+  [Ms Cole audio 10 (Att #27) | 6.9s–11.3s] (Tori) "Art club, huh? I walked past the library. It's just you and Ms. Cole."
+  [Ms Cole audio 10 (Att #27) | 11.3s–12.9s] (Momo) "It's just art stuff."
+  [Ms Cole audio 10 (Att #27) | 12.9s–17.2s] (Tori) "No, I get it. She's great. She put my bowl in the spring show."
+  [Ms Cole audio 10 (Att #27) | 17.2s–23.4s] (Tori) "She said I'm really good. I haven't felt good at anything lately. I just didn't think you'd trade our Saturdays for her."
+  [Ms Cole audio 10 (Att #27) | 23.4s–26.0s] (Momo) "Tori, you should stay away from her."
+  [Ms Cole audio 10 (Att #27) | 26.0s–31.2s] (Momo VO / Tori) "Her smile disappeared. 'You get every Saturday with her, but I shouldn't even talk to her?'"
+  [Ms Cole audio 10 (Att #27) | 31.2s–33.0s] (Momo) "She's not a good person."
+  [Ms Cole audio 10 (Att #27) | 33.0s–35.0s] (Tori) "Then why do you keep going?"
+  [Ms Cole audio 10 (Att #27) | 35.0s–38.2s] (Momo VO) "There it was. The one question I couldn't answer."
+  [Ms Cole audio 10 (Att #27) | 38.2s–42.0s] (Tori) "Wow. You just don't want to share her."
+  [Ms Cole audio 10 (Att #27) | 42.0s–44.0s] (Momo VO) "She took her chips and walked home."
+  [Ms Cole audio 10 (Att #27) | 44.0s–45.4s] (Momo VO) "That's when I got it."
+  [Ms Cole audio 10 (Att #27) | 45.4s–48.0s] (Momo VO) "I couldn't warn anybody with a feeling."
+  [Ms Cole audio 10 (Att #27) | 48.0s–51.8s] (Momo VO) "I needed proof. Something so clear that nobody could call it jealousy."
+  [Ms Cole audio 10 (Att #27) | 51.8s–55.3s] (Momo VO) "And Ms. Cole only turned into Birdie when we were alone."
+  [Ms Cole audio 10 (Att #27) | 55.3s–61.8s] (Momo VO) "So on Wednesday, after the last bell, I hit record on my old tablet, slid it into my backpack and left the zipper open."
+  [Ms Cole audio 10 (Att #27) | 61.8s–63.6s] (Momo) "Ms. Cole? Can we talk?"
+
+  [Ms Cole audio 11 (Att #23) | 0.0s–1.4s] (Momo VO) "She shut the door."
+  [Ms Cole audio 11 (Att #23) | 1.4s–4.8s] (Momo VO) "My heart was so loud, I was scared that was all I'd record."
+  [Ms Cole audio 11 (Att #23) | 4.8s–7.6s] (Momo) "I came back. I give you every Friday and Saturday."
+  [Ms Cole audio 11 (Att #23) | 7.6s–10.3s] (Momo) "So why are you still getting close to Tori?"
+  [Ms Cole audio 11 (Att #23) | 10.3s–13.0s] (Momo VO) "For a second, she just looked at my backpack."
+  [Ms Cole audio 11 (Att #23) | 13.0s–14.2s] (Momo VO) "I stopped breathing."
+  [Ms Cole audio 11 (Att #23) | 14.2s–17.2s] (Momo VO) "Then she reached over and tucked my hair behind my ear."
+  [Ms Cole audio 11 (Att #23) | 17.2s–19.8s] (Ms. Cole) "Because you blocked me once, little fox."
+  [Ms Cole audio 11 (Att #23) | 19.8s–23.0s] (Ms. Cole) "Tori's how I make sure you never do it again."
+  [Ms Cole audio 11 (Att #23) | 23.0s–27.0s] (Ms. Cole) "Miss one day, and she hears what you told me about her dad."
+  [Ms Cole audio 11 (Att #23) | 27.0s–28.3s] (Momo VO) "I got it."
+  [Ms Cole audio 11 (Att #23) | 28.3s–31.5s] (Momo VO) "I made it to the last bathroom stall, locked the door, and played it back."
+  [Ms Cole audio 11 (Att #23) | 31.5s–33.0s] (Momo VO) "Then I played it again."
+  [Ms Cole audio 11 (Att #23) | 33.0s–35.0s] (Momo VO / Playback) "It was all there. 'You blocked me, little fox.'"
+  [Ms Cole audio 11 (Att #23) | 35.0s–37.0s] (Momo VO) "Her voice, clear as anything."
+  [Ms Cole audio 11 (Att #23) | 37.0s–39.8s] (Momo VO / Playback) "And then, 'what you told me about her dad.'"
+  [Ms Cole audio 11 (Att #23) | 39.8s–43.2s] (Momo VO) "To prove what she was, I had to prove what I did."
+  [Ms Cole audio 11 (Att #23) | 43.2s–47.5s] (Momo VO) "So here's the thing. I could play it for Mom tonight, and she'd find out everything."
+  [Ms Cole audio 11 (Att #23) | 47.5s–50.5s] (Momo VO) "Or I could go to Tori first and tell her the truth myself."
+  [Ms Cole audio 11 (Att #23) | 50.5s–55.0s] (Momo VO) "What would you do? Comment option A for Mom, or option B for Tori."
+  [Ms Cole audio 11 (Att #23) | 55.0s–58.2s] (Momo VO) "I was still deciding when I saw the shoes."
+  [Ms Cole audio 11 (Att #23) | 58.2s–61.2s] (Momo VO) "Green flats. Right outside my stall. Not moving."
+  [Ms Cole audio 11 (Att #23) | 61.2s–65.0s] (Momo VO / Playback) "The recording was still playing. 'Miss one day, and she hears...'"
+  [Ms Cole audio 11 (Att #23) | 65.0s–66.6s] (Momo VO) "I slapped the screen."
+  [Ms Cole audio 11 (Att #23) | 66.6s–69.2s] (Momo VO) "The shoes stayed there for three very long seconds."
+  [Ms Cole audio 11 (Att #23) | 69.2s–72.0s] (Momo VO) "Then they turned around and the door swung shut."
+  [Ms Cole audio 11 (Att #23) | 72.0s–73.3s] (Momo VO) "I should have run."
+  [Ms Cole audio 11 (Att #23) | 73.3s–78.8s] (Momo VO) "Instead, I sat on that toilet lid for ten minutes, shaking, practicing what to say to Tori."
+  [Ms Cole audio 11 (Att #23) | 78.8s–81.3s] (Momo VO) "Ms. Cole didn't need to practice."
+
+--------------------------------------------------------------------------------
+SECTION 5: Staff Parking Lot Confrontation & Car Departure
+--------------------------------------------------------------------------------
+Section # & Scene Title:
+  Section 5 — Staff Parking Lot Confrontation & Car Departure
+
+Exact Audio File Names & Individual Durations:
+  - Ms Cole audio 12 (Drop-Order Attachment #17): 45.1s
+  - Ms Cole audio 13 (Drop-Order Attachment #11): 15.4s
+  - Ms Cole audio 14 (Drop-Order Attachment #7): 8.2s
+  - Ms Cole audio 15 (Drop-Order Attachment #2): 5.5s
+  - Ms Cole audio 16 (Drop-Order Attachment #8): 9.5s
+  - Ms Cole audio 17 (Drop-Order Attachment #16): 35.4s
+  Total Section Duration: 119.1s (1m 59.1s)
+
+Locations & Wall Angles Needed:
+  1. School Staff Parking Lot (Present Day / Wednesday Afternoon) —
+     - Wide establishing shot: school exit doors behind Momo, Ms. Cole & Tori walking toward parked car.
+     - Medium three-shot near passenger side of Ms. Cole's sedan (car body + open door frame).
+     - Close-up reaction shots: Tori's tear-red eyes, Ms. Cole looking down sympathetically, Momo holding out tablet.
+     - Car window angle: Momo pressing tablet against closed passenger window as Tori turns away; car pulling out of lot leaving Momo standing alone.
+  2. Digital Phone UI Overlay — Shaking hand sending audio file + text message ("Listen to all of it. GET OUT OF THE CAR.") -> status "DELIVERED — NOT OPENED".
+
+Characters Appearing & Timeline Day / Outfit ID:
+  - Momo: MOMO_DAY_PRESENT_WED (Same Present-Day outfit)
+  - Tori: TORI_DAY_PRESENT_WED (Same Present-Day outfit)
+  - Ms. Cole / Jenna Brooks: MSCOLE_DAY_PRESENT_WED (Same Present-Day outfit)
+
+Sentence-by-Sentence Timestamp Log:
+  [Ms Cole audio 12 (Att #17) | 0.0s–4.2s] (Momo VO) "By the time I got outside, Tori was walking to the staff parking lot beside her."
+  [Ms Cole audio 12 (Att #17) | 4.2s–5.4s] (Momo VO) "Her eyes were red."
+  [Ms Cole audio 12 (Att #17) | 5.4s–7.8s] (Momo) "Tori, wait! I have to tell you something."
+  [Ms Cole audio 12 (Att #17) | 7.8s–9.2s] (Tori) "Did you record her?"
+  [Ms Cole audio 12 (Att #17) | 9.2s–10.3s] (Momo VO) "I stopped."
+  [Ms Cole audio 12 (Att #17) | 10.3s–11.6s] (Momo) "Yes, but—"
+  [Ms Cole audio 12 (Att #17) | 11.6s–13.9s] (Tori) "Did you fake your mom's signature on a math test?"
+  [Ms Cole audio 12 (Att #17) | 13.9s–15.9s] (Momo) "What does that have to do with anything?"
+  [Ms Cole audio 12 (Att #17) | 15.9s–21.0s] (Tori) "I said you wouldn't... I told her she was wrong about you. I actually yelled at her."
+  [Ms Cole audio 12 (Att #17) | 21.0s–25.1s] (Momo VO) "Ms. Cole looked at the ground, like this was hurting her so much."
+  [Ms Cole audio 12 (Att #17) | 25.1s–28.5s] (Tori) "Then she told me about my dad. Did you tell her?"
+  [Ms Cole audio 12 (Att #17) | 28.5s–31.2s] (Momo VO) "I could have lied. It was right there."
+  [Ms Cole audio 12 (Att #17) | 31.2s–32.3s] (Momo) "Yes."
+  [Ms Cole audio 12 (Att #17) | 32.3s–34.1s] (Momo VO) "Tori closed her eyes."
+  [Ms Cole audio 12 (Att #17) | 34.1s–40.2s] (Momo) "I'm so sorry. I didn't know who she was. She's been messaging me since summer. It's all on here, just listen."
+  [Ms Cole audio 12 (Att #17) | 40.2s–43.8s] (Tori) "She said you'd have a recording. She said you'd cut it up."
+  [Ms Cole audio 12 (Att #17) | 43.8s–45.1s] (Momo) "I didn't!"
+
+  [Ms Cole audio 13 (Att #11) | 0.0s–2.0s] (Ms. Cole) "Momo, I'm worried about you."
+  [Ms Cole audio 13 (Att #11) | 2.0s–6.5s] (Ms. Cole) "I don't know what's going on to make you do things like this."
+  [Ms Cole audio 13 (Att #11) | 6.5s–10.6s] (Momo VO) "And she sounded so scared for me that I almost believed her."
+  [Ms Cole audio 13 (Att #11) | 10.6s–12.0s] (Momo VO) "I held out the tablet."
+  [Ms Cole audio 13 (Att #11) | 12.0s–15.4s] (Momo) "Thirty seconds, then you can hate me forever."
+
+  [Ms Cole audio 14 (Att #7) | 0.0s–1.3s] (Momo VO) "Tori looked at it."
+  [Ms Cole audio 14 (Att #7) | 1.3s–5.0s] (Tori) "You had my secret for one week before you gave it away."
+  [Ms Cole audio 14 (Att #7) | 5.0s–6.8s] (Tori) "You don't get thirty seconds."
+  [Ms Cole audio 14 (Att #7) | 6.8s–8.2s] (Momo VO) "She reached for the car handle."
+
+  [Ms Cole audio 15 (Att #2) | 0.0s–3.6s] (Ms. Cole) "Your mom's running late, sweetheart. She asked me to take you home."
+  [Ms Cole audio 15 (Att #2) | 3.6s–5.5s] (Momo) "Don't. Call your mom first."
+
+  [Ms Cole audio 16 (Att #8) | 0.0s–3.5s] (Tori) "I can't. She's at the lawyer's. Her phone's off."
+  [Ms Cole audio 16 (Att #8) | 3.5s–5.8s] (Momo) "Then how did she ask Ms. Cole?"
+  [Ms Cole audio 16 (Att #8) | 5.8s–9.5s] (Momo VO) "Tori stopped. For one second, I had her."
+
+  [Ms Cole audio 17 (Att #16) | 0.0s–2.8s] (Ms. Cole) "Maybe she called before she went in."
+  [Ms Cole audio 17 (Att #16) | 2.8s–5.3s] (Ms. Cole) "Momo gets jealous, doesn't she?"
+  [Ms Cole audio 17 (Att #16) | 5.3s–11.8s] (Momo VO / Momo) "Tori pulled open the car door. 'Please don't get in! Please be mad at me from out here!'"
+  [Ms Cole audio 17 (Att #16) | 11.8s–12.8s] (Momo VO) "She got in."
+  [Ms Cole audio 17 (Att #16) | 12.8s–15.8s] (Momo VO) "I pressed play and held the tablet against the window."
+  [Ms Cole audio 17 (Att #16) | 15.8s–17.5s] (Momo VO) "Tori turned her face away."
+  [Ms Cole audio 17 (Att #16) | 17.5s–20.1s] (Momo VO) "The radio came on, very loud."
+  [Ms Cole audio 17 (Att #16) | 20.1s–22.4s] (Momo VO) "And the car pulled out of the lot."
+  [Ms Cole audio 17 (Att #16) | 22.4s–25.3s] (Momo VO) "I stood there while Ms. Cole's voice played to nobody."
+  [Ms Cole audio 17 (Att #16) | 25.3s–29.8s] (Momo VO) "My hands were shaking so badly that it took me three tries to send Tori the file."
+  [Ms Cole audio 17 (Att #16) | 29.8s–33.5s] (Momo VO) "Then I typed, 'Listen to all of it. Get out of the car.'"
+  [Ms Cole audio 17 (Att #16) | 33.5s–35.4s] (Momo VO) "Delivered. Not opened."
+
+--------------------------------------------------------------------------------
+SECTION 6: Principal's Office, Police Dispatch & Mom Arrives
+--------------------------------------------------------------------------------
+Section # & Scene Title:
+  Section 6 — Principal's Office, Police Dispatch & Mom Arrives
+
+Exact Audio File Names & Individual Durations:
+  - Ms Cole audio 18 (Drop-Order Attachment #22): 80.5s
+  - Ms Cole audio 19 (Drop-Order Attachment #19): 34.4s
+  Total Section Duration: 114.9s (1m 54.9s)
+
+Locations & Wall Angles Needed:
+  1. School Hallway -> Principal's Office Doorway (Wednesday Late Afternoon) — Exterior door angle as Momo bursts through with her shoulder.
+  2. Principal Mr. Grant's Office Interior —
+     - Desk front angle: Mr. Grant eating a sandwich, desktop monitor, office bookshelves/awards wall behind him.
+     - Monitor close-up / UI overlay: District substitute portal showing real 60-year-old gray-haired Laura Cole ("IDENTITY MISMATCH").
+     - Side angle toward secretary's window/doorway as Mom bursts in wearing her work shirt.
+  3. Digital Map UI Overlay — Phone location map showing a moving purple dot crossing and passing "Maple St."
+
+Characters Appearing & Timeline Day / Outfit ID:
+  - Momo: MOMO_DAY_PRESENT_WED (Same Present-Day outfit)
+  - Mr. Grant: MRGRANT_DAY_PRESENT_WED (Button-down shirt, tie, slacks)
+  - Office Secretary (Brief background): SECRETARY_DAY_PRESENT_WED (Cardigan & blouse)
+  - Mom: MOM_DAY_PRESENT_WED (Work shirt/uniform, breathless, clutching keys/purse)
+  - Real Laura Cole (Photo UI Only): LAURA_COLE_FILE_PHOTO (60-year-old woman with gray hair)
+
+Sentence-by-Sentence Timestamp Log:
+  [Ms Cole audio 18 (Att #22) | 0.0s–2.2s] (Momo VO) "I have never run in school before."
+  [Ms Cole audio 18 (Att #22) | 2.2s–5.5s] (Momo VO) "I ran so fast that I hit the principal's door with my whole shoulder."
+  [Ms Cole audio 18 (Att #22) | 5.5s–7.1s] (Momo) "Ms. Cole took Tori!"
+  [Ms Cole audio 18 (Att #22) | 7.1s–8.5s] (Mr. Grant) "Took her where?"
+  [Ms Cole audio 18 (Att #22) | 8.5s–11.2s] (Momo) "I don't know! She's not who you think she is!"
+  [Ms Cole audio 18 (Att #22) | 11.2s–14.2s] (Mr. Grant) "Momo, sit down and breathe."
+  [Ms Cole audio 18 (Att #22) | 14.2s–18.2s] (Momo VO / Momo) "'There's no time to sit!' I put the tablet on his desk and pressed play."
+  [Ms Cole audio 18 (Att #22) | 18.2s–22.8s] (Momo VO) "He heard me ask my question. He heard her say 'little fox.' He heard 'what you told me about her dad.'"
+  [Ms Cole audio 18 (Att #22) | 22.8s–26.8s] (Momo VO) "Somewhere around 'Miss one day,' the sandwich went down."
+  [Ms Cole audio 18 (Att #22) | 26.8s–32.8s] (Momo) "'Check the substitute portal!' I yelled, pulling up the screenshot of her lock screen. 'The real Ms. Cole isn't even her!'"
+  [Ms Cole audio 18 (Att #22) | 32.8s–36.5s] (Momo VO) "Mr. Grant spun his monitor around, typed into the district system, and froze."
+  [Ms Cole audio 18 (Att #22) | 36.5s–41.2s] (Momo VO) "The real substitute teacher's file photo popped up—a sixty-year-old woman with gray hair."
+  [Ms Cole audio 18 (Att #22) | 41.2s–44.0s] (Mr. Grant) "The temp agency never verified her photo."
+  [Ms Cole audio 18 (Att #22) | 44.0s–47.0s] (Momo VO) "He didn't ask me if I was jealous. He didn't ask if I was sure."
+  [Ms Cole audio 18 (Att #22) | 47.0s–51.0s] (Momo VO) "He picked up the phone and called the police, and then he pointed at his secretary."
+  [Ms Cole audio 18 (Att #22) | 51.0s–54.2s] (Mr. Grant) "Get both of Tori's parents and call Momo's mother."
+  [Ms Cole audio 18 (Att #22) | 54.2s–59.5s] (Momo VO) "My mother. Fifteen minutes ago that would have been the worst thing that could happen. Now it was number two."
+  [Ms Cole audio 18 (Att #22) | 59.5s–67.8s] (Momo VO) "While we waited, I remembered something. Back in seventh grade, Tori got lost at the mall and we shared our phone locations with each other. Forever. We even pinky swore."
+  [Ms Cole audio 18 (Att #22) | 67.8s–71.6s] (Momo VO) "I opened the map. There she was, a little purple dot, moving."
+  [Ms Cole audio 18 (Att #22) | 71.6s–74.0s] (Momo) "Her house is on Maple."
+  [Ms Cole audio 18 (Att #22) | 74.0s–77.2s] (Momo VO) "The dot reached Maple, and went straight past it."
+  [Ms Cole audio 18 (Att #22) | 77.2s–80.5s] (Momo VO) "Mr. Grant read the street names to the police, one by one."
+
+  [Ms Cole audio 19 (Att #19) | 0.0s–2.9s] (Momo VO) "Then Mom ran in, still wearing her work shirt."
+  [Ms Cole audio 19 (Att #19) | 2.9s–4.5s] (Mom) "What happened? Are you hurt?"
+  [Ms Cole audio 19 (Att #19) | 4.5s–8.9s] (Momo VO) "And it all came out at once. Birdie, Tori's parents, the library, the math test."
+  [Ms Cole audio 19 (Att #19) | 8.9s–15.2s] (Momo VO / Momo) "Then I got to the last part. 'I told her I said I wished you were never home. And she said I didn't need to be sorry, and I liked hearing it.'"
+  [Ms Cole audio 19 (Att #19) | 15.2s–21.5s] (Momo VO) "Mom didn't say anything. Her mouth did a thing. I watched it hurt her, and I couldn't take it back."
+  [Ms Cole audio 19 (Att #19) | 21.5s–25.2s] (Mom) "Is that why you stopped movie night? I thought you got bored of me."
+  [Ms Cole audio 19 (Att #19) | 25.2s–26.2s] (Momo) "No."
+  [Ms Cole audio 19 (Att #19) | 26.2s–29.5s] (Momo VO) "She pulled my head into her shoulder so hard that my ear folded."
+  [Ms Cole audio 19 (Att #19) | 29.5s–34.4s] (Mom) "I'm upset. We're going to talk about all of it. Later. Right now, show me the dot."
+
+--------------------------------------------------------------------------------
+SECTION 7: Inside Ms. Cole's Car, Cedar Road Rescue & Dusk Reunion
+--------------------------------------------------------------------------------
+Section # & Scene Title:
+  Section 7 — Inside Ms. Cole's Car, Cedar Road Rescue & Dusk Reunion
+
+Exact Audio File Names & Individual Durations:
+  - Ms Cole audio 20 (Drop-Order Attachment #10): 12.4s
+  - Ms Cole audio 21 (Drop-Order Attachment #3): 4.4s
+  - Ms Cole audio 22 (Drop-Order Attachment #1): 3.4s
+  - Ms Cole audio 23 (Drop-Order Attachment #15): 29.2s
+  - Ms Cole audio 24 (Drop-Order Attachment #4): 5.3s
+  - Ms Cole audio 25 (Drop-Order Attachment #14): 26.2s
+  - Ms Cole audio 26 (Drop-Order Attachment #20): 47.3s
+  Total Section Duration: 128.2s (2m 08.2s)
+
+Locations & Wall Angles Needed:
+  1. Inside Ms. Cole's Moving Car (Late Afternoon) —
+     - Front dashboard/windshield two-shot looking at Ms. Cole driving and Tori in passenger seat looking out window; passing "Maple St." sign outside.
+     - Close-up on central console/door lock clicking; Tori sliding phone under leg.
+     - Rearview mirror angle capturing Ms. Cole's teary eyes on "Are you, baby?"
+  2. Digital Map UI Overlay — Purple dot turning off main street into Cedar Road drive-through and stopping.
+  3. Cedar Road Drive-Through Exterior / Car Interior — Unmarked/quiet police cruiser pulling up nose-to-nose in front of sedan + second police cruiser blocking rear; officer tapping driver window.
+  4. File Card UI Insert — Split dossier graphic: "REAL LAURA COLE (Retired, AZ)" vs. "JENNA BROOKS (Daughter: Rosie)".
+  5. School Parking Lot / Curb (Dusk) — Warm sunset/dusk sky over school front curb; police cruiser door opening as Tori steps out, Momo stepping forward and stopping, Tori's mom arriving in background.
+
+Characters Appearing & Timeline Day / Outfit ID:
+  - Tori: TORI_DAY_PRESENT_WED (Same Present-Day outfit)
+  - Ms. Cole / Jenna Brooks: MSCOLE_DAY_PRESENT_WED (Same Present-Day outfit)
+  - Momo: MOMO_DAY_PRESENT_WED (Same Present-Day outfit)
+  - Police Officer: POLICE_OFFICER_WED (Patrol uniform & badge)
+  - Real Laura Cole (Dossier Card): LAURA_COLE_FILE_PHOTO
+  - Tori's Mom (Background dusk arrival): TORIMOM_DAY_PRESENT_WED (Business/casual coat)
+
+Sentence-by-Sentence Timestamp Log:
+  [Ms Cole audio 20 (Att #10) | 0.0s–2.4s] (Momo VO) "Tori told me this next part afterward."
+  [Ms Cole audio 20 (Att #10) | 2.4s–5.6s] (Momo VO) "For the first few minutes, she was still crying about me."
+  [Ms Cole audio 20 (Att #10) | 5.6s–10.7s] (Momo VO / Ms. Cole) "Ms. Cole handed her a tissue and said, 'Some people just aren't loyal.'"
+  [Ms Cole audio 20 (Att #10) | 10.7s–12.4s] (Momo VO) "Then they passed Maple."
+
+  [Ms Cole audio 21 (Att #3) | 0.0s–1.6s] (Tori) "That was my street."
+  [Ms Cole audio 21 (Att #3) | 1.6s–4.4s] (Ms. Cole) "I know, Rosie. Let's take the long way."
+
+  [Ms Cole audio 22 (Att #1) | 0.0s–2.2s] (Momo VO) "Tori thought she'd heard wrong."
+  [Ms Cole audio 22 (Att #1) | 2.2s–3.4s] (Tori) "It's Tori."
+
+  [Ms Cole audio 23 (Att #15) | 0.0s–5.8s] (Ms. Cole) "Of course it is. Put your phone away. When we're together, it's just us."
+  [Ms Cole audio 23 (Att #15) | 5.8s–7.3s] (Momo VO) "Just us."
+  [Ms Cole audio 23 (Att #15) | 7.3s–11.6s] (Momo VO) "Tori looked down. There was my message. She didn't dare play it."
+  [Ms Cole audio 23 (Att #15) | 11.6s–15.5s] (Momo VO) "But she didn't need to anymore. A teacher who's worried about you doesn't drive past your house."
+  [Ms Cole audio 23 (Att #15) | 15.5s–18.6s] (Momo VO) "She wanted to scream. She wanted to pull the handle."
+  [Ms Cole audio 23 (Att #15) | 18.6s–23.8s] (Momo VO) "Instead, she thought about what this woman wanted. She didn't want a student. She wanted a daughter."
+  [Ms Cole audio 23 (Att #15) | 23.8s–29.2s] (Momo VO) "So Tori slid her phone under her leg, took a breath, and put on a small, quiet voice."
+
+  [Ms Cole audio 24 (Att #4) | 0.0s–2.5s] (Tori) "Mom? I'm starving."
+  [Ms Cole audio 24 (Att #4) | 2.5s–3.9s] (Ms. Cole) "Are you, baby?"
+  [Ms Cole audio 24 (Att #4) | 3.9s–5.3s] (Tori) "Can we get fries?"
+
+  [Ms Cole audio 25 (Att #14) | 0.0s–7.4s] (Momo VO / Momo) "On our side, the purple dot slowed down, then it turned into a drive-through on Cedar Road and stopped. 'She stopped! She stopped!'"
+  [Ms Cole audio 25 (Att #14) | 7.4s–15.8s] (Momo VO) "No sirens. Tori said she didn't see anything until a police car rolled up in front of them, very quietly, and another one pulled in behind."
+  [Ms Cole audio 25 (Att #14) | 15.8s–20.1s] (Momo VO) "Ms. Cole looked at the car in front, then the mirror, then Tori."
+  [Ms Cole audio 25 (Att #14) | 20.1s–22.8s] (Ms. Cole) "Did you do this, Rosie?"
+  [Ms Cole audio 25 (Att #14) | 22.8s–26.2s] (Momo VO) "Tori's voice shook so much she could barely get it out."
+
+  [Ms Cole audio 26 (Att #20) | 0.0s–1.6s] (Tori) "My name is Tori."
+  [Ms Cole audio 26 (Att #20) | 1.6s–8.0s] (Momo VO) "The officer knocked on the window. Ms. Cole held the wheel for a long time. Then she unlocked the doors."
+  [Ms Cole audio 26 (Att #20) | 8.0s–18.2s] (Momo VO) "Here's what we found out. There is a real Laura Cole. She retired and moved to Arizona, and she had no idea someone was using her name and old agency login to get a job."
+  [Ms Cole audio 26 (Att #20) | 18.2s–24.0s] (Momo VO) "My Ms. Cole was Jenna Brooks. She had a daughter named Rosie who stopped speaking to her two years ago."
+  [Ms Cole audio 26 (Att #20) | 24.0s–29.1s] (Momo VO) "I felt sorry for her for about a minute. You can be really sad and still be really dangerous."
+  [Ms Cole audio 26 (Att #20) | 29.1s–32.7s] (Momo VO) "Tori got out of the police car at school just before dark."
+  [Ms Cole audio 26 (Att #20) | 32.7s–36.2s] (Momo VO) "I wanted to hug her so badly. I took one step, and she shook her head."
+  [Ms Cole audio 26 (Att #20) | 36.2s–39.0s] (Tori / Momo) "'I heard it, all of it.' 'I'm sorry.'"
+  [Ms Cole audio 26 (Att #20) | 39.0s–44.5s] (Tori / Momo VO) "'I know.' She pulled her sleeves over her hands. 'I'm not okay with you yet.'"
+  [Ms Cole audio 26 (Att #20) | 44.5s–47.3s] (Momo VO) "Then her mom got there, and she went home."
+
+--------------------------------------------------------------------------------
+SECTION 8: Dad Turns Around, Twelve Days Later & Girl Guide Rule
+--------------------------------------------------------------------------------
+Section # & Scene Title:
+  Section 8 — Dad Turns Around, Twelve Days Later & Girl Guide Rule
+
+Exact Audio File Names & Individual Durations:
+  - Ms Cole audio 27 (Drop-Order Attachment #13): 17.5s
+  - Ms Cole audio 28 (Drop-Order Attachment #25): 47.4s
+  Total Section Duration: 64.9s (1m 04.9s)
+
+Locations & Wall Angles Needed:
+  1. Momo's Bedroom (Wednesday Night) — Dim moonlight through bedroom window, Momo sitting on bed holding phone; Truck Cab Insert showing Dad's truck steering wheel & highway lights turning around.
+  2. Momo's Front Door & Living Room Floor (Second Saturday / 12 Days Later) —
+     - Front door threshold angle: Momo opening door to reveal Tori holding two bags of chips.
+     - Living room floor angle: Momo and Tori sitting side-by-side on rug surrounded by chip bags, laughing and crying.
+  3. On-Screen Sticky Note Overlay — "MOMO'S GIRL GUIDE RULE: Never let fear of getting in trouble keep you quiet around a dangerous person. One messy truth beats a dangerous secret."
+
+Characters Appearing & Timeline Day / Outfit ID:
+  - Momo:
+    * Wednesday Night (Call with Dad): MOMO_NIGHT_PRESENT_WED_PJS (Pajamas)
+    * Second Saturday (12 Days Later): MOMO_POST_RESCUE_SAT (Oversized comfy weekend sweater & joggers)
+  - Dad (Voice / Truck Cab Insert):
+    * Wednesday Night: DAD_TRUCK_PRESENT_WED_NIGHT (Flannel shirt in night-lit truck cab)
+  - Tori:
+    * Second Saturday (12 Days Later): TORI_POST_RESCUE_SAT (Weekend hoodie & jeans, holding two chip bags)
+
+Sentence-by-Sentence Timestamp Log:
+  [Ms Cole audio 27 (Att #13) | 0.0s–3.2s] (Momo VO) "That night, my phone rang. It wasn't Sunday."
+  [Ms Cole audio 27 (Att #13) | 3.2s–5.8s] (Dad) "Your mom told me. You good, kiddo?"
+  [Ms Cole audio 27 (Att #13) | 5.8s–11.6s] (Momo VO) "I could hear the truck. I had the yes all ready. It was sitting right there."
+  [Ms Cole audio 27 (Att #13) | 11.6s–13.8s] (Momo) "No, Dad, I'm not."
+  [Ms Cole audio 27 (Att #13) | 13.8s–15.5s] (Momo VO) "It went quiet for a second."
+  [Ms Cole audio 27 (Att #13) | 15.5s–17.5s] (Dad) "Okay. I'm turning around."
+
+  [Ms Cole audio 28 (Att #25) | 0.0s–6.6s] (Momo VO) "For twelve days, Tori didn't text. I didn't send eleven messages or the ugly photo."
+  [Ms Cole audio 28 (Att #25) | 6.6s–10.3s] (Momo VO) "I sent one. 'I'm here when you want, no rush.'"
+  [Ms Cole audio 28 (Att #25) | 10.3s–13.0s] (Momo VO) "And I waited. It was horrible."
+  [Ms Cole audio 28 (Att #25) | 13.0s–18.3s] (Momo VO) "On the second Saturday, someone knocked. It was Tori, with two bags of chips."
+  [Ms Cole audio 28 (Att #25) | 18.3s–24.3s] (Tori / Momo) "'I'm still a little mad.' 'That's fair.' 'But you look terrible.'"
+  [Ms Cole audio 28 (Att #25) | 24.3s–27.2s] (Momo VO) "She walked past me and sat on the floor."
+  [Ms Cole audio 28 (Att #25) | 27.2s–31.8s] (Tori) "So, go on. You don't have to fix anything. Just be sad."
+  [Ms Cole audio 28 (Att #25) | 31.8s–37.6s] (Momo VO) "So I did. I cried, then laughed, then ate both bags. She let me."
+  [Ms Cole audio 28 (Att #25) | 37.6s–47.4s] (Momo VO) "Momo's Girl Guide rule: never let fear of getting in trouble keep you quiet around a dangerous person. One messy truth beats a dangerous secret."
+
+================================================================================
+MASTER RUNTIME SUMMARY
+  Section 1 (Clips 1–3):   127.2s (2m 07.2s)
+  Section 2 (Clips 4–5):   139.7s (2m 19.7s)
+  Section 3 (Clips 6–9):   161.7s (2m 41.7s)
+  Section 4 (Clips 10–11): 144.9s (2m 24.9s)
+  Section 5 (Clips 12–17): 119.1s (1m 59.1s)
+  Section 6 (Clips 18–19): 114.9s (1m 54.9s)
+  Section 7 (Clips 20–26): 128.2s (2m 08.2s)
+  Section 8 (Clips 27–28):  64.9s (1m 04.9s)
+  ------------------------------------------
+  TOTAL STORY RUNTIME:    1000.6s (~16m 40.6s)
+================================================================================

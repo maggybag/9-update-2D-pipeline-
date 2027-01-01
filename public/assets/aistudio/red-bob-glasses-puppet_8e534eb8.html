@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Red bob glasses puppet</title>
+<style>
+body{margin:0;padding:12px;background:#f7eef1;color:#4a1830;font:14px system-ui,sans-serif}
+main{max-width:1280px;margin:auto}
+#stage{display:block;width:100%;aspect-ratio:16/9;background:#efefef;border-radius:12px}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+button{border:2px solid #4a1830;border-radius:20px;background:#fff;color:inherit;padding:6px 12px;cursor:pointer}
+button.on{background:#f3a9c4}
+#stage *{stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#4a1830;stroke-width:4}
+.l{fill:none;stroke:#4a1830;stroke-width:4}
+.skin{fill:#f8bb9c}.hair{fill:#c22f2c}.cardi{fill:#d9a63a}.rib{fill:#c08f2c}.pink{fill:#fbe3e6}.shade{fill:#df87a6}.jean{fill:#668bab}.white{fill:#fff}
+</style>
+</head>
+<body>
+<main>
+<svg id="stage" viewBox="-422 -40 1600 900">
+<defs><clipPath id="eyeClip"><circle cx="318" cy="282" r="34"/></clipPath></defs>
+
+<g id="back-hair" data-pivot="378,110">
+ <path class="hair o" d="M378,56C260,56 215,140 214,250C214,330 195,380 188,405Q230,445 295,440Q310,425 315,400H441Q448,425 462,442Q525,445 568,405C560,380 542,330 542,250C541,140 496,56 378,56Z"/>
+</g>
+<g id="leg-left">
+ <g class="upper-leg" data-pivot="335,850"><g class="lower-leg" data-pivot="328,1050">
+  <g class="shoe" data-pivot="320,1205"><path fill="#6f9460" class="o" d="M300,1248C290,1262 284,1285 292,1296Q325,1312 356,1296C364,1280 350,1258 348,1248Q325,1275 300,1248Z"/></g>
+  <path class="skin" d="M306,1050L307,1200Q300,1240 303,1258Q325,1278 346,1256Q348,1235 343,1200L348,1050Z"/><path class="l" d="M307,1100V1200Q300,1240 303,1256M346,1100L343,1200Q348,1235 346,1254"/>
+ </g></g>
+</g>
+<g id="torso" class="breathes">
+ <path class="skin o" d="M354,385V445L320,470V520H440V470L405,445V385Z"/>
+ <path fill="#f8eeda" class="o" d="M320,455Q380,478 438,455L425,600Q418,640 432,720H328Q345,640 335,600Z"/><path class="l" d="M350,590Q380,615 412,590M358,660l12,14M402,660l-12,14"/>
+</g>
+<g id="hips-pelvis"><g id="skirt">
+ <path fill="#bf6147" class="o" d="M325,678Q378,670 432,678C480,730 500,900 542,1140Q510,1165 470,1152Q430,1175 378,1166Q320,1178 290,1162Q250,1168 222,1138C250,950 270,740 325,678Z"/>
+ <path fill="#a8503c" d="M300,940L282,1158L320,1166ZM378,960L364,1165H394ZM458,940L440,1164L478,1150Z"/><path class="l" d="M300,900L282,1158M378,920V1164M460,900L476,1150M322,692Q378,684 436,692"/>
+</g></g>
+<g id="cardigan" class="breathes">
+ <path class="cardi o" d="M352,448C310,460 285,480 275,520L290,620C285,690 268,750 266,788Q300,802 334,798C340,700 345,650 345,590C345,540 335,490 352,448ZM406,448C448,460 473,480 483,520L468,620C473,690 490,750 492,788Q460,802 424,798C418,700 413,650 413,590C413,540 423,490 406,448Z"/>
+ <path class="l" d="M338,470C355,540 325,650 322,798M420,470C403,540 433,650 436,798M267,765Q300,778 326,772M432,772Q460,778 491,765M280,772v18M296,776v20M312,776v20M446,776v20M462,776v20M478,772v18"/>
+ <circle class="o" fill="#d9a63a" cx="344" cy="436" r="9"/><circle class="o" fill="#d9a63a" cx="412" cy="436" r="9"/><circle class="o" fill="#b9533f" cx="340" cy="452" r="10"/><circle class="o" fill="#b9533f" cx="418" cy="452" r="10"/><circle class="o" fill="#b9533f" cx="340" cy="469" r="10"/><circle class="o" fill="#b9533f" cx="417" cy="469" r="10"/><circle class="o" fill="#5f8a55" cx="346" cy="487" r="11"/><circle class="o" fill="#5f8a55" cx="412" cy="487" r="11"/><circle class="o" fill="#d9a63a" cx="359" cy="503" r="12"/><circle class="o" fill="#d9a63a" cx="399" cy="503" r="12"/><circle class="o" fill="#b9533f" cx="379" cy="511" r="13"/>
+</g>
+<g id="arm-left" class="breathes">
+ <g class="upper-arm" data-pivot="290,525">
+  <circle class="cardi" cx="255" cy="648" r="28"/>
+  <g class="forearm" data-pivot="255,648">
+   <g class="hand" data-pivot="232,765">
+    <path class="skin o" d="M220,755C205,780 190,800 188,838Q196,848 204,832L213,810L207,842Q215,852 222,836L228,815L228,838Q236,844 240,830L244,808L250,822Q260,825 256,805Q255,780 245,765Z"/>
+    <g class="phone" display="none"><rect class="o" x="200" y="775" width="58" height="105" rx="10" fill="#c9b3e6"/></g>
+   </g>
+   <path class="cardi" d="M228,645L212,745L258,758L284,655Z"/><path class="l" d="M228,645L212,745M284,655L258,758"/>
+   <path class="rib o" d="M212,738Q235,752 262,752L258,774Q232,776 208,762Z"/><path class="l" d="M222,748l-4,16M235,752l-3,20M248,754l-2,19"/>
+  </g>
+  <path class="cardi" d="M320,462C270,480 260,540 250,580L228,645L284,655C292,625 300,590 308,560Z"/><path class="l" d="M320,462C270,480 260,540 250,580L228,645M284,655C292,625 300,590 306,562M255,630l20,-12"/>
+ </g>
+</g>
+<g id="head-rig" class="breathes" data-pivot="378,405">
+ <g id="head">
+  <path class="skin o" d="M250,200C250,130 300,110 378,110C456,110 506,130 506,200C506,330 460,405 378,408C296,405 250,330 250,200Z"/>
+  <g fill="#f0898c" opacity=".7"><ellipse cx="291" cy="327" rx="25" ry="15"/><ellipse cx="465" cy="327" rx="25" ry="15"/></g>
+  <path class="l" d="M374,320Q368,332 382,330"/>
+ </g>
+ <g id="eye-left">
+  <ellipse class="white o" style="stroke-width:6" cx="318" cy="282" rx="34" ry="34"/>
+  <g clip-path="url(#eyeClip)"><g class="iris"><circle fill="#8a7a3a" class="o" cx="319" cy="283" r="21"/><circle fill="#132a33" cx="319" cy="283" r="11"/><circle fill="#fff" cx="327" cy="275" r="6"/></g><rect class="lid skin" x="280" y="246" width="78" height="0"/></g>
+  <path class="o lash" style="stroke-width:3" fill="#4a1830" d="M262,246L283,254C305,235 343,245 353,275C335,252 305,250 285,272Z"/>
+  <path class="l shut" style="stroke-width:7" d="M284,284Q318,312 352,284" display="none"/>
+ </g>
+ 
+ <g id="mouth"></g>
+ <g id="front-hair-bangs">
+  <path class="hair o" d="M378,56C262,56 218,140 215,250C212,340 200,385 188,408Q225,440 262,443C245,380 250,300 262,240L266,200Q290,212 310,200L320,170L316,202Q345,214 372,200L378,165L382,200Q410,215 438,202L436,170L448,200Q470,212 490,202L494,240C506,300 511,380 494,443Q532,440 568,408C556,385 544,340 541,250C538,140 494,56 378,56Z"/>
+  <path fill="none" stroke="#e05a50" stroke-width="13" d="M285,112Q330,78 378,86M410,84Q455,90 480,125"/>
+ </g>
+ <g id="brow-left" data-pivot="326,218"><path class="l" style="stroke-width:7" d="M292,226Q318,208 350,218"/></g>
+ <g id="glasses"><path id="rim" fill="none" stroke="#4a1830" stroke-width="18" d="M242,238Q300,226 355,258Q362,325 312,326Q260,322 252,262ZM514,238Q456,226 401,258Q394,325 444,326Q496,322 504,262ZM355,262Q378,250 401,262"/><path fill="none" stroke="#c43a35" stroke-width="10" d="M242,238Q300,226 355,258Q362,325 312,326Q260,322 252,262ZM514,238Q456,226 401,258Q394,325 444,326Q496,322 504,262ZM355,262Q378,250 401,262"/></g>
+</g>
+<g id="joints" display="none" fill="#00b7ff" stroke="#fff" stroke-width="2"></g>
+</svg>
+<div class="row" id="dirs"></div>
+<div class="row" id="views"></div>
+<div class="row" id="exprs"></div>
+<div class="row" id="poses"></div>
+<div class="row">
+ <label><input type="checkbox" id="talk"> Talk</label>
+ <label><input type="checkbox" id="blink" checked> Blink</label>
+ <label><input type="checkbox" id="breathe" checked> Breathe</label>
+ <label><input type="checkbox" id="show"> Show joints</label>
+ <label><input type="checkbox" id="travel"> Walk across stage</label>
+ <label>Look X <input type="range" id="lx" min="-14" max="14" value="0"></label>
+ <label>Look Y <input type="range" id="ly" min="-11" max="11" value="0"></label>
+</div>
+</main>
+<script>
+const $=s=>document.querySelector(s), svg=$('#stage');
+
+/* ---- build mirrored limbs, eye, brow ---- */
+function mirror(id,newId,axis){
+  const src=$('#'+id), c=src.cloneNode(true);
+  c.id=newId; c.setAttribute('transform',`translate(${axis},0) scale(-1,1)`);
+  src.after(c); return c;
+}
+const legR=mirror('leg-left','leg-right',756);
+mirror('arm-left','arm-right',756);
+mirror('eye-left','eye-right',754);
+mirror('brow-left','brow-right',754);
+
+/* ---- swappable mouths ---- */
+const ink='class="o" fill="#7c2634"', line='class="l"';
+const MOUTHS={
+ sweet:`<path fill="#dc7775" d="M361,368Q381,363 401,368Q381,383 361,368Z"/><path ${line} d="M354,359Q381,373 408,358"/>`,
+ laugh:`<path ${ink} d="M340,345Q378,357 416,345Q410,392 378,392Q346,392 340,345Z"/><path fill="#fff" d="M347,350Q378,361 409,350L405,361Q378,369 351,361Z"/>`,
+ open:`<ellipse ${ink} cx="378" cy="361" rx="20" ry="14"/>`,
+ shock:`<ellipse ${ink} cx="378" cy="366" rx="17" ry="23"/>`,
+ smirk:`<path ${line} d="M350,362Q385,370 408,345"/>`,
+ worried:`<path ${line} d="M354,368Q378,348 402,368"/>`,
+ grimace:`<path class="o white" d="M344,350Q378,344 412,350Q418,377 400,376H356Q338,377 344,350Z"/><path ${line} d="M344,363H412M366,350V375M390,350V375"/>`
+};
+
+/* ---- expressions: mouth, brow y, brow tilt, lid 0-1, look x ---- */
+const EXPR={
+ Sweet:['sweet',0,0,0,0], Laugh:['laugh',-6,0,.3,0], Shock:['shock',-16,-4,0,0],
+ Smirk:['smirk',0,8,.28,4], Worried:['worried',-4,-16,0,0],
+ Grimace:['grimace',3,-9,.15,0], 'Side-Eye':['smirk',4,6,.4,-13]
+};
+/* ---- poses: [shoulder, elbow, wrist], positive = outward ---- */
+const POSE={
+ Idle:[[0,0,0],[0,0,0]], Wave:[[0,0,0],[70,105,0]],
+ 'Hold Phone':[[0,0,0],[-5,-145,0]], Shrug:[[14,95,25],[14,95,25]],
+ 'Hand on Chest':[[0,-128,-10],[0,0,0]], Walk:[[0,0,0],[0,0,0]]
+};
+let expr='Sweet', pose='Idle', view='Waist up';
+const VIEWS={'Waist up':[-422,-40,1600,900],'Full body':[-817,0,2389,1344],'Close-up face':[-31,10,818,460]};
+function buttons(box,obj,pick,cur){
+  Object.keys(obj).forEach(k=>{
+    const b=document.createElement('button'); b.textContent=k; b.className=k===cur?'on':'';
+    b.onclick=()=>{pick(k);[...box.children].forEach(x=>x.className=x===b?'on':'')};
+    box.append(b);
+  });
+}
+buttons($('#views'),VIEWS,k=>view=k,view);
+buttons($('#exprs'),EXPR,k=>expr=k,expr);
+buttons($('#poses'),POSE,k=>pose=k,pose);
+
+/* ---- animation ---- */
+const now={}; let box=[...VIEWS[view]];
+const ease=(k,v)=>now[k]=(now[k]??v)+(v-(now[k]??v))*.15;
+const rot=(el,a)=>el.setAttribute('transform',`rotate(${a},${el.dataset.pivot})`);
+function frame(ms){
+  const t=ms/1000, [m,by,br,lid,ex]=EXPR[expr], walk=pose==='Walk', w=Math.sin(t*5);
+  box=box.map((v,i)=>v+(VIEWS[view][i]-v)*.12); svg.setAttribute('viewBox',box.join(' '));
+  ['left','right'].forEach((side,i)=>{
+    const s=i?-1:1, arm=$('#arm-'+side), p=[...POSE[pose][i]];
+    if(walk)p[0]=Math.sin(phase*TAU)*7*s;
+    if(pose==='Wave'&&i)p[2]=Math.sin(t*9)*25;
+    ['.upper-arm','.forearm','.hand'].forEach((c,j)=>rot(arm.querySelector(c),ease(side+c,p[j])));
+    const leg=$('#leg-'+side), step=0;
+    [['.upper-leg',step*5],['.lower-leg',-Math.max(0,step)*9],['.shoe',Math.max(0,step)*5]]
+      .forEach(([c,a])=>rot(leg.querySelector(c),ease(side+c,a)));
+    arm.querySelector('.phone').setAttribute('display',pose==='Hold Phone'&&i?'':'none');
+
+    const eye=$('#eye-'+side);
+    const blink=$('#blink').checked&&t%3.7<.14, l=blink?1:ease('lid'+side,lid);
+    eye.querySelector('.lid').setAttribute('height',l*78);
+    eye.querySelector('.lash').setAttribute('display',l>.9?'none':'');
+    eye.querySelector('.shut').setAttribute('display',l>.9?'':'none');
+    const x=ease('x'+side,+$('#lx').value+ex), y=ease('y'+side,+$('#ly').value);
+    eye.querySelector('.iris').setAttribute('transform',i?`translate(${636-x},${y}) scale(-1,1)`:`translate(${x},${y})`);
+    const brow=$('#brow-'+side);
+    brow.setAttribute('transform',(i?'translate(754,0) scale(-1,1) ':'')+`translate(0,${ease('by'+side,by)}) rotate(${ease('br'+side,br)},326,222)`);
+  });
+  const shape=$('#talk').checked?['sweet','open','laugh','open','shock','sweet'][Math.floor(t*9)%6]:m;
+  if($('#mouth').dataset.m!==shape){$('#mouth').dataset.m=shape;$('#mouth').innerHTML=`<g transform="translate(378,358) scale(.85) translate(-378,-362)">${MOUTHS[shape]}</g>`}
+
+  const b=$('#breathe').checked?(Math.sin(t*2)+1)*2.5:0, dy=walk?0:-b;
+  document.querySelectorAll('.breathes').forEach(g=>{
+    const mir=g.id==='arm-right'?' translate(756,0) scale(-1,1)':'';
+    g.setAttribute('transform',`translate(0,${dy})`+mir);
+  });
+  const tilt=Math.sin(t*1.1)*1.2;
+  $('#head-rig').setAttribute('transform',`translate(0,${dy}) rotate(${tilt},378,400)`);
+  $('#back-hair').setAttribute('transform',`translate(0,${dy}) rotate(${Math.sin(t*1.4)*1.1},378,120)`);
+  
+
+  walkRigs(t);
+
+  /* joint markers */
+  const J=$('#joints'); J.setAttribute('display',$('#show').checked?'':'none'); J.innerHTML='';
+  if($('#show').checked){
+    const inv=svg.getScreenCTM().inverse();
+    svg.querySelectorAll('[data-pivot]').forEach(el=>{
+      if(el.closest('[display="none"]'))return;
+      const [px,py]=el.dataset.pivot.split(',');
+      const q=new DOMPoint(+px,+py).matrixTransform(el.getScreenCTM()).matrixTransform(inv);
+      J.innerHTML+=`<circle cx="${q.x}" cy="${q.y}" r="7"/>`;
+    });
+  }
+  requestAnimationFrame(frame);
+}
+
+/* ================= FRONT WALK + SIDE RIG ================= */
+const NS='http://www.w3.org/2000/svg', CYCLE=1.15, TAU=Math.PI*2;
+const front=document.createElementNS(NS,'g'); front.id='front-rig';
+[...svg.children].filter(e=>e.tagName==='g'&&e.id!=='joints').forEach(e=>front.append(e));
+$('#joints').before(front);
+
+const tube=(a,b,h)=>`<circle class="skin" r="${a}"/><path class="skin" d="M${-a},0L${-b},${h}H${b}L${a},0Z"/><path class="l" d="M${-a},0L${-b},${h}M${a},0L${b},${h}"/>`;
+const legSVG=(n,near)=>`<g id="s-leg-${n}" ${near?'':'style="filter:brightness(.88)"'}>
+<g class="upper-leg" data-pivot="0,0"><g transform="translate(0,245)"><g class="lower-leg" data-pivot="0,0">
+<g transform="translate(0,250)"><g class="shoe" data-pivot="0,0"><path fill="#6f9460" class="o" d="M-24,8Q-44,40 -32,64Q20,76 90,66Q112,50 80,36Q40,34 24,8Q0,32 -24,8Z"/></g></g>
+${tube(24,17,225)}</g></g>${tube(34,24,245)}</g></g>`;
+const armSVG=(n,near)=>`<g id="s-arm-${n}" ${near?'':'style="filter:brightness(.88)"'}>
+<g class="upper-arm" data-pivot="0,0"><g transform="translate(0,130)"><g class="forearm" data-pivot="0,0">
+<g transform="translate(0,118)"><g class="hand" data-pivot="0,0"><path class="skin o" d="M-12,-6C-18,25 -14,55 -2,70Q10,72 8,55L10,38Q24,50 28,42Q26,22 14,8L12,-6Z"/></g></g>${tube(24,20,112).replaceAll('class="skin"','class="cardi"')}<path class="rib o" d="M-22,104H22L18,126H-18Z"/></g></g>
+${tube(32,24,130).replaceAll('class="skin"','class="cardi"')}</g></g>`;
+const eyeSVG=(i,x,rx)=>`<g class="s-eye"><clipPath id="s-clip${i}"><ellipse cx="${x}" cy="280" rx="${rx}" ry="35"/></clipPath><ellipse class="white o" cx="${x}" cy="280" rx="${rx}" ry="35"/><g clip-path="url(#s-clip${i})"><g class="iris"><ellipse fill="#469b94" class="o" cx="${x+5}" cy="281" rx="14" ry="20"/><ellipse fill="#132a33" cx="${x+7}" cy="281" rx="7" ry="11"/><circle fill="#fff" cx="${x+11}" cy="272" r="5"/></g><rect class="lid skin" x="${x-rx}" y="244" width="${rx*2}" height="0"/></g><path class="o lash" fill="#4a1830" d="M${x-rx-14},250L${x-rx+4},256Q${x},232 ${x+rx+2},266Q${x},246 ${x-rx},270Z"/><path class="l shut" d="M${x-rx},284Q${x},312 ${x+rx},284" display="none"/></g>`;
+
+const side=document.createElementNS(NS,'g'); side.id='side-rig';
+side.innerHTML=`<g id="s-back-hair" data-pivot="380,130"><path class="hair o" d="M385,70C290,70 255,150 260,250C262,330 245,390 232,415Q290,455 370,435L420,200Z"/></g>
+<g id="s-far">${armSVG('far',0)}${legSVG('far',0)}</g><g id="s-near-leg">${legSVG('near',1)}</g>
+<g id="s-body"><g id="s-torso"><path class="skin o" d="M362,385V460H406V390Z"/><path fill="#f8eeda" class="o" d="M345,450Q390,470 418,450Q450,540 420,620L425,715H340Z"/></g>
+<g id="s-hips"><path id="s-skirt" fill="#bf6147" class="o"/><path id="s-fold" class="l"/></g>
+<path class="cardi o" d="M360,445C310,460 320,560 325,640L312,788Q360,805 405,790L400,620Q410,520 392,450Z"/><path class="l" d="M316,765Q360,780 403,768"/>
+<g fill="#b9533f" class="o"><circle cx="400" cy="460" r="10"/><circle cx="412" cy="478" r="11" fill="#5f8a55"/><circle cx="418" cy="498" r="12" fill="#d9a63a"/></g></g>
+<g id="s-near-arm">${armSVG('near',1)}</g>
+<g id="s-head" data-pivot="385,400">
+<path class="skin o" d="M300,190C310,110 450,90 488,180C500,215 492,255 500,285L514,318Q510,330 494,330Q495,375 450,400Q420,415 385,405C320,385 295,290 300,190Z"/>
+<ellipse cx="428" cy="340" rx="23" ry="14" fill="#f0898c" opacity=".7"/>${eyeSVG(0,450,26).replace('#469b94','#8a7a3a')}
+<path class="l" d="M424,226Q450,210 480,222" id="s-brows"/><g id="s-mouth"></g>
+<path class="hair o" d="M388,68C285,68 240,150 248,260C255,340 235,390 225,415Q300,465 385,430C360,370 355,300 370,230Q400,220 425,198L428,175L440,200Q465,215 495,205L505,215C505,130 465,68 388,68Z"/>
+<path fill="none" stroke="#e05a50" stroke-width="12" d="M300,125Q350,85 420,95"/>
+<path fill="none" stroke="#4a1830" stroke-width="17" d="M516,240Q450,228 420,260Q415,322 462,322Q505,320 508,265ZM420,265L360,270"/>
+<path fill="none" stroke="#c43a35" stroke-width="9" d="M516,240Q450,228 420,260Q415,322 462,322Q505,320 508,265ZM420,265L360,270"/></g>`;
+$('#joints').before(side);
+
+let facing='Front', gait=0, last=0, phase=0, travel=0;
+buttons($('#dirs'),{'Front':1,'Side right':1,'Side left':1},k=>{facing=k;view='Full body';mark()},facing);
+function mark(){[...$('#views').children].forEach(x=>x.className=x.textContent===view?'on':'')}
+[...$('#poses').children].forEach(b=>{if(b.textContent==='Walk')b.addEventListener('click',()=>{view='Full body';mark()})});
+
+const deg=r=>r*180/Math.PI;
+function foot(p,S){ // ankle path: planted 55% of the cycle, then swings forward
+  if(p<.55){const u=p/.55;return [S-2*S*u,1235,u<.2?-14*(1-u/.2):u>.7?22*(u-.7)/.3:0]}
+  const u=(p-.55)/.45, e=(1-Math.cos(Math.PI*u))/2;
+  return [-S+2*S*e,1235-Math.sin(Math.PI*u)*70,22*(1-u)-14*u+Math.sin(Math.PI*u)*24];
+}
+function ik(leg,hx,hy,fx,fy,fr){
+  const A=245,B=250,dx=fx,dy=fy-hy,d=Math.min(Math.hypot(dx,dy),A+B-.5);
+  const th=Math.atan2(dx,dy)+Math.acos((A*A+d*d-B*B)/(2*A*d));
+  const sh=Math.atan2(dx-A*Math.sin(th),dy-A*Math.cos(th));
+  const hip=-deg(th), knee=-deg(sh-th);
+  leg.setAttribute('transform',`translate(${hx},${hy})`);
+  rot(leg.querySelector('.upper-leg'),hip); rot(leg.querySelector('.lower-leg'),knee); rot(leg.querySelector('.shoe'),fr-hip-knee);
+}
+function walkRigs(t){
+  const dt=Math.min(.05,t-last||0); last=t;
+  const walk=pose==='Walk', isSide=facing!=='Front';
+  gait+=((walk?1:0)-gait)*.1; phase=(phase+dt/CYCLE*(walk?1:0))%1;
+  front.setAttribute('display',isSide?'none':''); side.setAttribute('display',isSide?'':'none');
+
+  /* FRONT: knee foreshortening, crossing steps, hip sway, double bob */
+  const s=Math.sin(phase*TAU);
+  ['left','right'].forEach((n,i)=>{
+    const leg=$('#leg-'+n), v=(i?-s:s)*gait, lift=Math.max(0,v), plant=Math.max(0,-v);
+    rot(leg.querySelector('.upper-leg'),-2.5*plant);
+    leg.querySelector('.lower-leg').setAttribute('transform',`translate(0,1050) scale(1,${1-.13*lift+.025*plant}) translate(0,-1050)`);
+    leg.querySelector('.shoe').setAttribute('transform',`translate(320,1205) scale(${1+.07*plant},${1-.2*lift+.07*plant}) translate(-320,-1205)`);
+  });
+  front.setAttribute('transform',`translate(${s*9*gait},${-Math.abs(Math.cos(phase*TAU))*9*gait})`);
+  $('#skirt').setAttribute('transform',`translate(378,680) skewX(${s*1.8*gait}) translate(-378,-680)`);
+  if(!isSide)return;
+
+  /* SIDE: two-bone IK keeps feet on the floor */
+  const S=118*gait, a=foot(phase,S), b=foot((phase+.5)%1,S);
+  const reach=x=>Math.sqrt(494*494-x*x), hy=1235-Math.min(493,reach(a[0]),reach(b[0]));
+  const lerp=(f,rest)=>[rest+(f[0]-rest)*gait,1235+(f[1]-1235)*gait,f[2]*gait];
+  ik($('#s-leg-near'),385,hy,...lerp(a,8)); ik($('#s-leg-far'),372,hy,...lerp(b,-12));
+  const F=385+Math.max(80,Math.max(a[0],b[0])*gait*.9+55), R=385-Math.max(90,-Math.min(a[0],b[0])*gait*.9+55);
+  $('#s-skirt').setAttribute('d',`M335,678H425C445,780 ${F-30},1000 ${F},1148Q${(F+R)/2},1185 ${R},1148C${R+30},980 320,780 335,678Z`);
+  $('#s-fold').setAttribute('d',`M375,850L${(F+R)/2-25},1160M405,900L${F-55},1155`);
+  const breath=$('#breathe').checked&&!walk?(Math.sin(t*2)+1)*2.5:0, dy=hy-742-breath;
+  $('#s-body').setAttribute('transform',`translate(0,${dy})`);
+  const swing=Math.cos(phase*TAU)*gait;
+  [['near',372,1],['far',380,-1]].forEach(([n,x,d])=>{
+    const arm=$('#s-arm-'+n), up=swing*d*26;
+    arm.setAttribute('transform',`translate(${x},${492+dy})`);
+    rot(arm.querySelector('.upper-arm'),up);            /* opposite to same-side leg */
+    rot(arm.querySelector('.forearm'),-10-Math.max(0,-up)*.6);
+    rot(arm.querySelector('.hand'),up*.2);
+  });
+  $('#s-head').setAttribute('transform',`translate(0,${dy}) rotate(${Math.sin(phase*TAU*2)*gait},385,400)`);
+  $('#s-back-hair').setAttribute('transform',`translate(0,${dy}) rotate(${5*gait+Math.sin(phase*TAU*2)*2*gait},360,130)`);
+  
+
+  /* face follows the same expression, talk, blink and look controls */
+  const [m,by,br,lid,ex]=EXPR[expr], l=$('#blink').checked&&t%3.7<.14?1:lid;
+  side.querySelectorAll('.s-eye').forEach(e=>{
+    e.querySelector('.lid').setAttribute('height',l*78);
+    e.querySelector('.lash').setAttribute('display',l>.9?'none':'');
+    e.querySelector('.shut').setAttribute('display',l>.9?'':'none');
+    e.querySelector('.iris').setAttribute('transform',`translate(${(+$('#lx').value+ex)*.5},${+$('#ly').value*.7})`);
+  });
+  $('#s-brows').setAttribute('transform',`translate(0,${by}) rotate(${br*.4},453,222)`);
+  const shape=$('#mouth').dataset.m, sm=$('#s-mouth');
+  if(sm.dataset.m!==shape){sm.dataset.m=shape;sm.innerHTML=`<g transform="translate(473,361) scale(.5,.62) translate(-378,-361)">${MOUTHS[shape]}</g>`}
+
+  if(walk&&$('#travel').checked)travel=(travel+dt*2*118/(.55*CYCLE)+1100)%2200-1100; else travel*=.9;
+  const flip=facing==='Side left';
+  side.setAttribute('transform',flip?`translate(${756-travel},0) scale(-1,1)`:`translate(${travel},0)`);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

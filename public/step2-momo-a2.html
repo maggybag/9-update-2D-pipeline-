@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 2 — Momo (Sheet A · Outfit #2) Coordinate-Mapped SVG</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #F4F1ED;
+      color: #2B1B23;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #FFFFFF;
+      border-bottom: 1px solid #E2DAD0;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .title-block h1 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #2B1B23;
+      letter-spacing: -0.01em;
+    }
+    .title-block p {
+      font-size: 12px;
+      color: #6B5660;
+      margin-top: 2px;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .seg {
+      display: inline-flex;
+      background: #F3EEE8;
+      border: 1px solid #E0D7CC;
+      border-radius: 8px;
+      padding: 2px;
+    }
+    .seg button {
+      border: none;
+      background: transparent;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #5E4A53;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .seg button.active {
+      background: #FFFFFF;
+      color: #2B1B23;
+      box-shadow: 0 1px 2px rgba(43,27,35,0.1);
+    }
+    .btn {
+      border: 1px solid #D9CFC4;
+      background: #FFFFFF;
+      color: #2B1B23;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .btn.active {
+      background: #4B2435;
+      color: #FFFFFF;
+      border-color: #4B2435;
+    }
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 270px;
+      gap: 16px;
+      padding: 16px 20px;
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    @media (max-width: 960px) {
+      main { grid-template-columns: 1fr; }
+    }
+    .stage-card {
+      background: #FFFFFF;
+      border: 1px solid #E2DAD0;
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 14px;
+    }
+    .compare-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 20px;
+      width: 100%;
+    }
+    .panel {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .panel-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #6B5660;
+    }
+    .canvas-box {
+      position: relative;
+      width: 340px;
+      height: 825px;
+      background: #F0F0F0;
+      border: 1px solid #DCD4CB;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.5);
+    }
+    .canvas-box.zoom-torso {
+      width: 440px;
+      height: 480px;
+    }
+    .canvas-box.zoom-head {
+      width: 420px;
+      height: 420px;
+    }
+    .canvas-box.zoom-shoes {
+      width: 420px;
+      height: 290px;
+    }
+    .canvas-box img,
+    .canvas-box svg.char-svg,
+    .canvas-box svg.grid-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      transform-origin: top left;
+    }
+    .canvas-box svg.grid-svg {
+      pointer-events: none;
+    }
+    .slider-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: #5E4A53;
+    }
+    .slider-row input { width: 160px; accent-color: #4B2435; }
+    aside {
+      background: #FFFFFF;
+      border: 1px solid #E2DAD0;
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-self: start;
+    }
+    aside h2 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #6B5660;
+      margin-bottom: 6px;
+    }
+    .layer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .layer-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      color: #2B1B23;
+      padding: 5px 8px;
+      border-radius: 7px;
+      background: #FAF8F5;
+      border: 1px solid #ECE5DC;
+      cursor: pointer;
+      user-select: none;
+    }
+    .layer-item input { accent-color: #4B2435; cursor: pointer; }
+    .swatch-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(75,36,53,0.4);
+      margin-left: auto;
+    }
+    .note-box {
+      font-size: 12px;
+      line-height: 1.48;
+      color: #5A4650;
+      background: #FDF8F3;
+      border: 1px solid #ECE0D2;
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .note-box strong { color: #2B1B23; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="title-block">
+      <h1>Step 2 Drawing Check — Momo (Sheet A · Outfit #2)</h1>
+      <p>300 × 728 px coordinate-mapped SVG layers + exact 6 Calm Tricks Momo face/hair/bows untouched</p>
+    </div>
+    <div class="controls">
+      <div class="seg" id="modeSeg">
+        <button data-mode="side" class="active">Side by Side</button>
+        <button data-mode="overlay">Overlay</button>
+        <button data-mode="svg">SVG Only</button>
+      </div>
+      <div class="seg" id="zoomSeg">
+        <button data-zoom="full" class="active">Full</button>
+        <button data-zoom="head">Head</button>
+        <button data-zoom="torso">Torso</button>
+        <button data-zoom="shoes">Shoes</button>
+      </div>
+      <button class="btn" id="gridBtn">Coord Grid</button>
+      <button class="btn" id="downloadBtn">Download HTML</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="stage-card">
+      <div class="slider-row hidden" id="overlayControls">
+        <span>SVG Opacity over Reference:</span>
+        <input type="range" id="opacitySlider" min="0" max="100" value="65" />
+        <strong id="opacityVal">65%</strong>
+      </div>
+
+      <div class="compare-row" id="compareRow">
+        <!-- Reference Panel -->
+        <div class="panel" id="refPanel">
+          <div class="panel-label">Reference Crop (300 × 728)</div>
+          <div class="canvas-box" id="refBox">
+            <img id="refImg" src="/assets/step2/momo_a2_ref.png" alt="Momo Outfit #2 Reference" />
+            <svg class="grid-svg hidden" id="refGrid" viewBox="0 0 300 728"></svg>
+          </div>
+        </div>
+
+        <!-- SVG / Overlay Panel -->
+        <div class="panel" id="svgPanel">
+          <div class="panel-label" id="svgLabel">Layered SVG Drawing (300 × 728)</div>
+          <div class="canvas-box" id="svgBox">
+            <img id="overlayRefImg" class="hidden" src="/assets/step2/momo_a2_ref.png" alt="" />
+
+            <!-- =========================================================
+                 PIXEL-EXACT 300 x 728 CHARACTER SVG (CENTER X = 158)
+                 ========================================================= -->
+            <svg id="momoSvg" class="char-svg" viewBox="0 0 300 728" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <!-- Soft radial cheek blush from 6 Calm Tricks -->
+                <radialGradient id="cheekBlush" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#F48E94" stop-opacity="0.48" />
+                  <stop offset="100%" stop-color="#F48E94" stop-opacity="0" />
+                </radialGradient>
+
+                <!-- Hoodie continuous shading -->
+                <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#F4A4B9" />
+                  <stop offset="22%" stop-color="#FAB8CA" />
+                  <stop offset="50%" stop-color="#F9B1C4" />
+                  <stop offset="78%" stop-color="#FAB8CA" />
+                  <stop offset="100%" stop-color="#F29FB6" />
+                </linearGradient>
+
+                <linearGradient id="sleeveLeftGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#F6AFC3" />
+                  <stop offset="32%" stop-color="#FDC4D3" />
+                  <stop offset="78%" stop-color="#F8B1C4" />
+                  <stop offset="100%" stop-color="#E793AB" />
+                </linearGradient>
+
+                <linearGradient id="sleeveRightGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#E793AB" />
+                  <stop offset="22%" stop-color="#F8B1C4" />
+                  <stop offset="68%" stop-color="#FDC4D3" />
+                  <stop offset="100%" stop-color="#F6AFC3" />
+                </linearGradient>
+
+                <!-- Denim shading & soft thigh fade -->
+                <linearGradient id="denimGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#5B7B99" />
+                  <stop offset="18%" stop-color="#6B8EAC" />
+                  <stop offset="50%" stop-color="#688AA8" />
+                  <stop offset="82%" stop-color="#6B8EAC" />
+                  <stop offset="100%" stop-color="#5B7B99" />
+                </linearGradient>
+
+                <radialGradient id="thighFade" cx="50%" cy="42%" r="48%">
+                  <stop offset="0%" stop-color="#9BB7CE" stop-opacity="0.34" />
+                  <stop offset="100%" stop-color="#9BB7CE" stop-opacity="0" />
+                </radialGradient>
+
+                <!-- Clip paths for clean interior garment folds -->
+                <clipPath id="clipJeans">
+                  <path d="M114 366 Q158 373 202 366 C206 384 213 414 216 448 C220 500 227 565 233 616 C235 634 240 644 238 655 C238 659 237 662 235 664 L236 675 Q236 683 222 682 L175 682 Q167 682 167 674 L168 660 C169 612 167 542 163 478 L162 452 L156 452 L155 478 C151 542 150 612 151 660 L152 674 Q152 682 144 682 L96 682 Q81 683 80 676 L81 664 C79 662 78 659 79 655 C76 644 81 634 83 616 C89 565 96 500 100 448 C103 414 110 384 114 366 Z" />
+                </clipPath>
+
+                <clipPath id="clipLeftSleeve">
+                  <path d="M108 248 C96 254 88 269 83 288 C75 316 63 352 57 377 C54 390 57 401 63 406 C72 411 86 413 94 409 C104 402 108 389 109 374 C111 350 112 316 112 288 Z" />
+                </clipPath>
+
+                <clipPath id="clipRightSleeve">
+                  <path d="M208 248 C220 254 228 269 233 288 C241 316 253 352 259 377 C262 390 259 401 253 406 C244 411 230 413 222 409 C212 402 208 389 207 374 C205 350 204 316 204 288 Z" />
+                </clipPath>
+
+                <clipPath id="clipPanelL">
+                  <path d="M144 268 L146 346 L104 346 C100 340 99 328 103 310 C105 296 105 276 106 254 L124 246 Z" />
+                </clipPath>
+
+                <clipPath id="clipPanelR">
+                  <path d="M172 268 L169 346 L212 346 C216 340 217 328 213 310 C211 296 211 276 210 254 L192 246 Z" />
+                </clipPath>
+
+                <!-- Eye clip paths matching verbatim 6 Calm Tricks -->
+                <clipPath id="eyeClipL">
+                  <ellipse cx="170" cy="186" rx="18.2" ry="18.2" />
+                </clipPath>
+                <clipPath id="eyeClipR">
+                  <ellipse cx="230" cy="186" rx="18.2" ry="18.2" />
+                </clipPath>
+              </defs>
+
+              <!-- ================= LAYER 1: BACK HAIR (6 CALM TRICKS VERBATIM) ================= -->
+              <g id="layer-back-hair" transform="translate(158 214) scale(0.985) translate(-200 -250)">
+                <path
+                  d="M128 170C100 260 125 285 103 330c25 5 18 30 2 50c35 12 40-12 55-5h85c20 15 45 20 55-2c-30-18 0-40-10-60c-20-35 8-65-18-140z"
+                  fill="#3A231F"
+                  stroke="#4B2435"
+                  stroke-width="3.2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                />
+              </g>
+
+              <!-- ================= LAYER 2: LEGS (UNDERNEATH JEANS) ================= -->
+              <g id="layer-legs" stroke="#4B2435" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                <!-- Left leg -->
+                <path d="M114 390 L152 390 L147 520 L142 688 L108 688 L103 520 Z" fill="#F2C2A2" />
+                <!-- Right leg -->
+                <path d="M164 390 L202 390 L213 520 L208 688 L174 688 L169 520 Z" fill="#F2C2A2" />
+              </g>
+
+              <!-- ================= LAYER 3: SHOES (PINK & WHITE SNEAKERS) ================= -->
+              <g id="layer-shoes" stroke="#4B2435" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                <!-- Left Sneaker (center x=122) -->
+                <g transform="translate(0,0)">
+                  <path d="M104 684 Q122 677 140 684 L144 705 Q122 718 100 705 Z" fill="#F5B4CA" />
+                  <path d="M104 684 Q108 696 102 706 L112 702 L113 683 Z" fill="#E99DB7" stroke="none" />
+                  <path d="M140 684 Q136 696 142 706 L132 702 L131 683 Z" fill="#E99DB7" stroke="none" />
+                  <!-- Tongue + Laces -->
+                  <path d="M112 683 Q122 679 132 683 L134 699 Q122 695 110 699 Z" fill="#FFFFFF" />
+                  <line x1="113" y1="686.5" x2="131" y2="686.5" stroke="#4B2435" stroke-width="2.0" />
+                  <line x1="112" y1="691" x2="132" y2="691" stroke="#4B2435" stroke-width="2.0" />
+                  <line x1="111.5" y1="695.5" x2="132.5" y2="695.5" stroke="#4B2435" stroke-width="2.0" />
+                  <!-- White Toe Cap -->
+                  <path d="M101 704 Q122 691 143 704 Q145 715.5 122 717.5 Q99 715.5 101 704 Z" fill="#FFFFFF" />
+                  <!-- Midsole line -->
+                  <path d="M100.5 707 Q122 715 143.5 707" fill="none" stroke="#D8CCD3" stroke-width="1.8" />
+                  <path d="M101 704 Q122 691 143 704 Q145 715.5 122 717.5 Q99 715.5 101 704 Z" fill="none" stroke="#4B2435" stroke-width="2.6" />
+                </g>
+
+                <!-- Right Sneaker (center x=194) -->
+                <g transform="translate(316,0) scale(-1,1)">
+                  <path d="M104 684 Q122 677 140 684 L144 705 Q122 718 100 705 Z" fill="#F5B4CA" />
+                  <path d="M104 684 Q108 696 102 706 L112 702 L113 683 Z" fill="#E99DB7" stroke="none" />
+                  <path d="M140 684 Q136 696 142 706 L132 702 L131 683 Z" fill="#E99DB7" stroke="none" />
+                  <path d="M112 683 Q122 679 132 683 L134 699 Q122 695 110 699 Z" fill="#FFFFFF" />
+                  <line x1="113" y1="686.5" x2="131" y2="686.5" stroke="#4B2435" stroke-width="2.0" />
+                  <line x1="112" y1="691" x2="132" y2="691" stroke="#4B2435" stroke-width="2.0" />
+                  <line x1="111.5" y1="695.5" x2="132.5" y2="695.5" stroke="#4B2435" stroke-width="2.0" />
+                  <path d="M101 704 Q122 691 143 704 Q145 715.5 122 717.5 Q99 715.5 101 704 Z" fill="#FFFFFF" />
+                  <path d="M100.5 707 Q122 715 143.5 707" fill="none" stroke="#D8CCD3" stroke-width="1.8" />
+                  <path d="M101 704 Q122 691 143 704 Q145 715.5 122 717.5 Q99 715.5 101 704 Z" fill="none" stroke="#4B2435" stroke-width="2.6" />
+                </g>
+              </g>
+
+              <!-- ================= LAYER 4: TORSO SKIN (NECK + UPPER CHEST + MIDRIFF) ================= -->
+              <g id="layer-torso" stroke="#4B2435" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                <!-- Neck & upper chest -->
+                <path d="M145 206 L171 206 L172 232 C173 240 184 248 188 258 L188 290 L128 290 L128 258 C132 248 143 240 144 232 Z" fill="#F2C2A2" />
+                <!-- Soft chin cast shadow -->
+                <path d="M144 214 Q158 225 172 214 L172 223 Q158 232 144 223 Z" fill="#DFAA88" stroke="none" />
+                <!-- Exposed midriff waist -->
+                <path d="M117 348 L199 348 L202 371 Q158 377 114 371 Z" fill="#F2C2A2" />
+                <!-- Cast shadow beneath white crop hem -->
+                <path d="M116 355 Q158 363 200 355 L200 361 Q158 368 116 361 Z" fill="#DFAA88" stroke="none" />
+              </g>
+
+              <!-- ================= LAYER 5: CLOTHES — WHITE CROP TOP ================= -->
+              <g id="layer-clothes-crop" stroke="#4B2435" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M138 265 Q158 273 178 265 L201 356 Q158 365 115 356 Z" fill="#F9F4F5" />
+                <!-- Subtle soft grey-pink drop shadow right beneath cropped hoodie hem -->
+                <path d="M116 346 L200 346 L201 352 L115 352 Z" fill="#E6D7DC" stroke="none" />
+                <!-- Soft side rib shading -->
+                <path d="M145 270 L150 270 L150 348 L144 348 Z" fill="#EAE0E4" stroke="none" />
+                <path d="M166 270 L171 270 L172 348 L166 348 Z" fill="#EAE0E4" stroke="none" />
+                <!-- Bottom hem crisp curve -->
+                <path d="M115 356 Q158 365 201 356" fill="none" stroke="#4B2435" stroke-width="2.5" />
+              </g>
+
+              <!-- ================= LAYER 6: CLOTHES — WIDE-LEG STRAWBERRY/HEART JEANS ================= -->
+              <g id="layer-clothes-jeans" stroke-linejoin="round" stroke-linecap="round">
+                <!-- Base silhouette traced from pixel scan -->
+                <path
+                  d="M114 366 Q158 373 202 366 C206 384 213 414 216 448 C220 500 227 565 233 616 C235 634 240 644 238 655 C238 659 237 662 235 664 L236 675 Q236 683 222 682 L175 682 Q167 682 167 674 L168 660 C169 612 167 542 163 478 L162 452 L156 452 L155 478 C151 542 150 612 151 660 L152 674 Q152 682 144 682 L96 682 Q81 683 80 676 L81 664 C79 662 78 659 79 655 C76 644 81 634 83 616 C89 565 96 500 100 448 C103 414 110 384 114 366 Z"
+                  fill="url(#denimGrad)"
+                />
+
+                <!-- Clipped interior fades, creases & cuff shadows -->
+                <g clip-path="url(#clipJeans)">
+                  <ellipse cx="122" cy="512" rx="28" ry="125" fill="url(#thighFade)" />
+                  <ellipse cx="195" cy="512" rx="28" ry="125" fill="url(#thighFade)" />
+                  <!-- Inner seam vertical shading -->
+                  <path d="M143 446 L157 446 L153 684 L139 684 Z" fill="#4D6A87" opacity="0.22" />
+                  <path d="M161 446 L175 446 L179 684 L165 684 Z" fill="#4D6A87" opacity="0.22" />
+                  <!-- Subtle crotch shadow folds -->
+                  <path d="M126 446 Q146 452 156 451" fill="none" stroke="#45607B" stroke-width="2.0" opacity="0.55" />
+                  <path d="M192 446 Q172 452 162 451" fill="none" stroke="#45607B" stroke-width="2.0" opacity="0.55" />
+                  <!-- Stacked puddle creases right above cuff -->
+                  <path d="M84 646 Q104 653 124 648" fill="none" stroke="#46617C" stroke-width="1.8" opacity="0.55" />
+                  <path d="M234 646 Q214 653 194 648" fill="none" stroke="#46617C" stroke-width="1.8" opacity="0.55" />
+                  <path d="M100 632 Q122 624 142 630" fill="none" stroke="#46617C" stroke-width="1.5" opacity="0.35" />
+                  <path d="M216 632 Q194 624 174 630" fill="none" stroke="#46617C" stroke-width="1.5" opacity="0.35" />
+                  <!-- Cuff fold darker band -->
+                  <path d="M77 661 Q116 667 153 660 L153 684 L77 684 Z" fill="#5D7E9D" opacity="0.38" />
+                  <path d="M166 660 Q202 667 240 661 L240 684 L166 684 Z" fill="#5D7E9D" opacity="0.38" />
+                  <!-- Cuff horizontal fold seam -->
+                  <path d="M79 661 Q116 667 152 660" fill="none" stroke="#4B2435" stroke-width="2.4" />
+                  <path d="M167 660 Q202 667 236 661" fill="none" stroke="#4B2435" stroke-width="2.4" />
+                </g>
+
+                <!-- Outer crisp denim outline -->
+                <path
+                  d="M114 366 Q158 373 202 366 C206 384 213 414 216 448 C220 500 227 565 233 616 C235 634 240 644 238 655 C238 659 237 662 235 664 L236 675 Q236 683 222 682 L175 682 Q167 682 167 674 L168 660 C169 612 167 542 163 478 L162 452 L156 452 L155 478 C151 542 150 612 151 660 L152 674 Q152 682 144 682 L96 682 Q81 683 80 676 L81 664 C79 662 78 659 79 655 C76 644 81 634 83 616 C89 565 96 500 100 448 C103 414 110 384 114 366 Z"
+                  fill="none"
+                  stroke="#4B2435"
+                  stroke-width="2.7"
+                />
+
+                <!-- Waistband seam + pockets + fly + loops + button -->
+                <path d="M111 381 Q158 387 205 381" fill="none" stroke="#4B2435" stroke-width="2.1" />
+                <!-- Scoop front pockets -->
+                <path d="M106 408 Q126 404 132 383" fill="none" stroke="#4B2435" stroke-width="2.1" />
+                <path d="M107 404 Q124 401 129 384" fill="none" stroke="#4E6B88" stroke-width="1.3" stroke-dasharray="2.5 2" />
+                <path d="M210 408 Q190 404 184 383" fill="none" stroke="#4B2435" stroke-width="2.1" />
+                <path d="M209 404 Q192 401 187 384" fill="none" stroke="#4E6B88" stroke-width="1.3" stroke-dasharray="2.5 2" />
+                <!-- Fly & J-stitch -->
+                <path d="M158 383 L158 451" fill="none" stroke="#4B2435" stroke-width="2.0" />
+                <path d="M158 422 Q165 420 166 408 L166 383" fill="none" stroke="#4B2435" stroke-width="1.7" />
+                <!-- 4 Belt loops -->
+                <rect x="119" y="368" width="5.5" height="15" rx="1.6" fill="#6386A6" stroke="#4B2435" stroke-width="1.9" transform="rotate(8 122 375)" />
+                <rect x="137" y="370" width="5.5" height="15" rx="1.6" fill="#6386A6" stroke="#4B2435" stroke-width="1.9" transform="rotate(3 140 377)" />
+                <rect x="174" y="370" width="5.5" height="15" rx="1.6" fill="#6386A6" stroke="#4B2435" stroke-width="1.9" transform="rotate(-3 177 377)" />
+                <rect x="192" y="368" width="5.5" height="15" rx="1.6" fill="#6386A6" stroke="#4B2435" stroke-width="1.9" transform="rotate(-8 195 375)" />
+                <!-- Silver metal button -->
+                <circle cx="158" cy="376" r="3.8" fill="#E3E6EC" stroke="#4B2435" stroke-width="2.0" />
+                <circle cx="157" cy="375" r="1.1" fill="#FFFFFF" stroke="none" />
+
+                <!-- Embroidered Strawberry Patch on Right Leg (viewer's left: x=114, y=554) -->
+                <g transform="translate(114 553) rotate(-6)">
+                  <path d="M0 -13 C17 -16 17 8 0 21 C-17 8 -17 -16 0 -13 Z" fill="#E04D67" stroke="#4B2435" stroke-width="2.2" />
+                  <path d="M-8 -4 C-9 2 -7 7 -4 10" fill="none" stroke="#FF9FB1" stroke-width="2.4" stroke-linecap="round" opacity="0.65" />
+                  <!-- Seeds -->
+                  <ellipse cx="-6" cy="-2" rx="1.2" ry="2.1" fill="#FFE5A8" />
+                  <ellipse cx="5" cy="-3" rx="1.2" ry="2.1" fill="#FFE5A8" />
+                  <ellipse cx="0" cy="4" rx="1.2" ry="2.1" fill="#FFE5A8" />
+                  <ellipse cx="-5" cy="10" rx="1.2" ry="2.1" fill="#FFE5A8" />
+                  <ellipse cx="5" cy="9" rx="1.2" ry="2.1" fill="#FFE5A8" />
+                  <!-- Green calyx + stem -->
+                  <path d="M-12 -11 Q-5 -19 0 -12 Q5 -19 12 -11 Q6 -7 0 -10 Q-6 -7 -12 -11 Z" fill="#8BB877" stroke="#4B2435" stroke-width="1.9" />
+                  <path d="M0 -14 Q1 -19 -2 -22" fill="none" stroke="#4B2435" stroke-width="2.2" stroke-linecap="round" />
+                </g>
+
+                <!-- Pink Heart Patch #1 (viewer's left leg: x=101, y=602) -->
+                <g transform="translate(101 602) scale(1.05)">
+                  <path d="M0 9.5 C-11 2 -12 -9 -4.5 -9.5 C-1.5 -9.8 0 -7 0 -5 C0 -7 1.5 -9.8 4.5 -9.5 C12 -9 11 2 0 9.5 Z" fill="#FFB2CD" stroke="#D97C9F" stroke-width="1.5" />
+                </g>
+
+                <!-- Pink Heart Patch #2 (viewer's right leg: x=215, y=581) -->
+                <g transform="translate(215 581) scale(1.08)">
+                  <path d="M0 9.5 C-11 2 -12 -9 -4.5 -9.5 C-1.5 -9.8 0 -7 0 -5 C0 -7 1.5 -9.8 4.5 -9.5 C12 -9 11 2 0 9.5 Z" fill="#FFB2CD" stroke="#D97C9F" stroke-width="1.5" />
+                </g>
+              </g>
+
+              <!-- ================= LAYER 7: ARMS & OPEN HANDS (WRISTS TUCK INSIDE CUFFS) ================= -->
+              <g id="layer-arms" stroke="#4B2435" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+                <!-- Left hand emerging smoothly from tilted cuff -->
+                <path
+                  d="M66 408 L85 412 L84 423 C87 427 89 433 88 438 C87 444 82 446 79 441 C78 437 77 434 75 430 L72 444 C71 450 66 452 64 447 L63 434 L59 449 C57 456 51 457 50 452 L55 432 L49 447 C47 453 43 451 45 445 C49 433 54 421 63 414 Z"
+                  fill="#F2C2A2"
+                />
+                <!-- Subtle wrist shadow directly under cuff -->
+                <path d="M64 410 L85 414 L84 418 L63 414 Z" fill="#DFAA88" stroke="none" />
+
+                <!-- Right hand (clean mirror around x=158) -->
+                <g transform="translate(316,0) scale(-1,1)">
+                  <path
+                    d="M66 408 L85 412 L84 423 C87 427 89 433 88 438 C87 444 82 446 79 441 C78 437 77 434 75 430 L72 444 C71 450 66 452 64 447 L63 434 L59 449 C57 456 51 457 50 452 L55 432 L49 447 C47 453 43 451 45 445 C49 433 54 421 63 414 Z"
+                    fill="#F2C2A2"
+                  />
+                  <path d="M64 410 L85 414 L84 418 L63 414 Z" fill="#DFAA88" stroke="none" />
+                </g>
+              </g>
+
+              <!-- ================= LAYER 8: CLOTHES — STRAWBERRY CROPPED ZIP HOODIE ================= -->
+              <g id="layer-clothes-hoodie" stroke-linejoin="round" stroke-linecap="round">
+                <!-- Continuous back hood collar sitting behind neck -->
+                <path d="M126 236 Q158 228 190 236 L186 248 Q158 242 130 248 Z" fill="#E496AC" stroke="#4B2435" stroke-width="2.4" />
+
+                <!-- LEFT CONTINUOUS BALLOON SLEEVE (flows straight from dropped shoulder) -->
+                <g>
+                  <path
+                    d="M108 248 C96 254 88 269 83 288 C75 316 63 352 57 377 C54 390 57 401 63 406 C72 411 86 413 94 409 C104 402 108 389 109 374 C111 350 112 316 112 288 Z"
+                    fill="url(#sleeveLeftGrad)"
+                  />
+                  <g clip-path="url(#clipLeftSleeve)">
+                    <!-- Inner sleeve crease & shadow hugging torso -->
+                    <path d="M98 282 L116 282 L116 414 L92 414 C99 396 102 340 98 282 Z" fill="#E692AB" opacity="0.46" />
+                    <!-- Soft curved balloon highlight on outer edge -->
+                    <path d="M88 292 C79 324 69 358 65 382" fill="none" stroke="#FFE6EE" stroke-width="5.5" opacity="0.52" />
+                    <!-- Subtle elbow fold line -->
+                    <path d="M77 328 Q89 332 104 326" fill="none" stroke="#BA627B" stroke-width="1.4" opacity="0.4" />
+                  </g>
+                  <path
+                    d="M108 248 C96 254 88 269 83 288 C75 316 63 352 57 377 C54 390 57 401 63 406 C72 411 86 413 94 409 C104 402 108 389 109 374 C111 350 112 316 112 288 Z"
+                    fill="none"
+                    stroke="#4B2435"
+                    stroke-width="2.6"
+                  />
+                  <!-- Angled Ribbed Cuff (Left) -->
+                  <g>
+                    <path d="M62 400 Q78 408 93 408 L90 417 Q76 418 59 409 Z" fill="#F29FB7" stroke="#4B2435" stroke-width="2.5" />
+                    <line x1="65" y1="402" x2="62.5" y2="410.5" stroke="#B65D77" stroke-width="1.4" />
+                    <line x1="70" y1="404.5" x2="67.5" y2="413" stroke="#B65D77" stroke-width="1.4" />
+                    <line x1="75" y1="406.5" x2="73" y2="415" stroke="#B65D77" stroke-width="1.4" />
+                    <line x1="80" y1="408" x2="78" y2="416.2" stroke="#B65D77" stroke-width="1.4" />
+                    <line x1="85" y1="408.5" x2="83.5" y2="416.8" stroke="#B65D77" stroke-width="1.4" />
+                  </g>
+                </g>
+
+                <!-- RIGHT CONTINUOUS BALLOON SLEEVE (mirror around x=158) -->
+                <g>
+                  <path
+                    d="M208 248 C220 254 228 269 233 288 C241 316 253 352 259 377 C262 390 259 401 253 406 C244 411 230 413 222 409 C212 402 208 389 207 374 C205 350 204 316 204 288 Z"
+                    fill="url(#sleeveRightGrad)"
+                  />
+                  <g clip-path="url(#clipRightSleeve)">
+                    <path d="M218 282 L200 282 L200 414 L224 414 C217 396 214 340 218 282 Z" fill="#E692AB" opacity="0.46" />
+                    <path d="M228 292 C237 324 247 358 251 382" fill="none" stroke="#FFE6EE" stroke-width="5.5" opacity="0.52" />
+                    <path d="M239 328 Q227 332 212 326" fill="none" stroke="#BA627B" stroke-width="1.4" opacity="0.4" />
+                  </g>
+                  <path
+                    d="M208 248 C220 254 228 269 233 288 C241 316 253 352 259 377 C262 390 259 401 253 406 C244 411 230 413 222 409 C212 402 208 389 207 374 C205 350 204 316 204 288 Z"
+                    fill="none"
+                    stroke="#4B2435"
+                    stroke-width="2.6"
+                  />
+                  <!-- Angled Ribbed Cuff (Right) -->
+                  <g transform="translate(316,0) scale(-1,1)">
+                    <path d="M62 400 Q78 408 93 408 L90 417 Q76 418 59 409 Z" fill="#F29FB7" stroke="#4B2435" stroke-width="2.5" />
+                    <line x1="65" y1="402" x2="62.5" y2="410.5" stroke="#B65D77" stroke-width="1.4" />
+                    <line x1="70" y1="404.5" x2="67.5" y2="413" stroke="#B65D77" stroke-width="1.4" />
+                    <line x1="75" y1="406.5" x2="73" y2="415" stroke="#B65D77" stroke-width="1.4" />
+                    <line x1="80" y1="408" x2="78" y2="416.2" stroke="#B65D77" stroke-width="1.4" />
+                    <line x1="85" y1="408.5" x2="83.5" y2="416.8" stroke="#B65D77" stroke-width="1.4" />
+                  </g>
+                </g>
+
+                <!-- LEFT FRONT CROPPED PANEL (sits flush around body, NO detached box!) -->
+                <g>
+                  <path
+                    d="M144 268 L146 346 L104 346 C100 340 99 328 103 310 C105 296 105 276 106 254 L124 246 Z"
+                    fill="url(#hoodieGrad)"
+                  />
+                  <g clip-path="url(#clipPanelL)">
+                    <!-- Subtle fold shadows inside torso & armpit -->
+                    <path d="M99 258 C108 272 111 304 108 336 L98 336 Z" fill="#E28DA6" opacity="0.48" />
+                    <path d="M126 254 L147 264 L147 278 Q133 272 126 254 Z" fill="#E28DA6" opacity="0.34" />
+                    <!-- Ribbed cropped bottom band -->
+                    <rect x="98" y="335" width="50" height="12" fill="#F09BB4" />
+                    <line x1="100" y1="335" x2="148" y2="335" stroke="#4B2435" stroke-width="1.9" />
+                    <line x1="110" y1="336" x2="110" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                    <line x1="117" y1="336" x2="117" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                    <line x1="124" y1="336" x2="124" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                    <line x1="131" y1="336" x2="131" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                    <line x1="138" y1="336" x2="138" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                  </g>
+                  <!-- Clean outer edge + inner zipper edge (top blends cleanly into hood!) -->
+                  <path
+                    d="M144 268 L146 346 L104 346 C100 340 99 328 103 310 C105 296 105 276 106 254"
+                    fill="none"
+                    stroke="#4B2435"
+                    stroke-width="2.6"
+                  />
+                  <!-- Diagonal dropped-shoulder seam line (connects body to sleeve organically!) -->
+                  <path d="M90 272 Q99 279 111 286" fill="none" stroke="#4B2435" stroke-width="1.8" opacity="0.65" />
+                  <!-- Open Zipper Tape & Teeth (Left) -->
+                  <line x1="146.5" y1="268" x2="148" y2="346" stroke="#FFFFFF" stroke-width="3.2" />
+                  <line x1="148.2" y1="268" x2="149.7" y2="346" stroke="#4B2435" stroke-width="1.5" stroke-dasharray="2.4 2.4" />
+                </g>
+
+                <!-- RIGHT FRONT CROPPED PANEL -->
+                <g>
+                  <path
+                    d="M172 268 L169 346 L212 346 C216 340 217 328 213 310 C211 296 211 276 210 254 L192 246 Z"
+                    fill="url(#hoodieGrad)"
+                  />
+                  <g clip-path="url(#clipPanelR)">
+                    <path d="M217 258 C208 272 205 304 208 336 L218 336 Z" fill="#E28DA6" opacity="0.48" />
+                    <path d="M190 254 L169 264 L169 278 Q183 272 190 254 Z" fill="#E28DA6" opacity="0.34" />
+                    <rect x="168" y="335" width="50" height="12" fill="#F09BB4" />
+                    <line x1="168" y1="335" x2="216" y2="335" stroke="#4B2435" stroke-width="1.9" />
+                    <line x1="177" y1="336" x2="177" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                    <line x1="184" y1="336" x2="184" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                    <line x1="191" y1="336" x2="191" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                    <line x1="198" y1="336" x2="198" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                    <line x1="205" y1="336" x2="205" y2="346" stroke="#B65D77" stroke-width="1.3" />
+                  </g>
+                  <path
+                    d="M172 268 L169 346 L212 346 C216 340 217 328 213 310 C211 296 211 276 210 254"
+                    fill="none"
+                    stroke="#4B2435"
+                    stroke-width="2.6"
+                  />
+                  <path d="M226 272 Q217 279 205 286" fill="none" stroke="#4B2435" stroke-width="1.8" opacity="0.65" />
+                  <!-- Open Zipper Tape & Teeth (Right) -->
+                  <line x1="169.5" y1="268" x2="168" y2="346" stroke="#FFFFFF" stroke-width="3.2" />
+                  <line x1="167.8" y1="268" x2="166.3" y2="346" stroke="#4B2435" stroke-width="1.5" stroke-dasharray="2.4 2.4" />
+                  <!-- Dangling Metallic Silver Zipper Pull Tab -->
+                  <path d="M167.5 345 L170 356 Q168 359 165.5 356 Z" fill="#DDE2E8" stroke="#4B2435" stroke-width="1.9" />
+                </g>
+
+                <!-- FOLDED FRONT HOOD LAYERS HUGGING NECK & SHOULDERS -->
+                <g>
+                  <!-- Left hood fold -->
+                  <path
+                    d="M144 233 C128 233 114 239 109 249 C120 255 135 262 146 270 C142 254 140 242 144 233 Z"
+                    fill="#F8B1C4"
+                    stroke="#4B2435"
+                    stroke-width="2.5"
+                  />
+                  <path d="M118 242 Q128 248 140 256" fill="none" stroke="#D9819C" stroke-width="1.8" />
+                  <!-- Right hood fold -->
+                  <path
+                    d="M172 233 C188 233 202 239 207 249 C196 255 181 262 170 270 C174 254 176 242 172 233 Z"
+                    fill="#F8B1C4"
+                    stroke="#4B2435"
+                    stroke-width="2.5"
+                  />
+                  <path d="M198 242 Q188 248 176 256" fill="none" stroke="#D9819C" stroke-width="1.8" />
+                </g>
+
+                <!-- WHITE DRAWSTRINGS W/ OUTLINED KNOT TOGGLES -->
+                <g>
+                  <!-- Left cord -->
+                  <path d="M133 254 L133 308" stroke="#4B2435" stroke-width="6.4" stroke-linecap="round" />
+                  <path d="M133 254 L133 308" stroke="#FFF9FB" stroke-width="3.2" stroke-linecap="round" />
+                  <rect x="129.5" y="295" width="7" height="5.5" rx="2.5" fill="#FFF4F7" stroke="#4B2435" stroke-width="1.8" />
+                  <!-- Right cord -->
+                  <path d="M183 254 L183 308" stroke="#4B2435" stroke-width="6.4" stroke-linecap="round" />
+                  <path d="M183 254 L183 308" stroke="#FFF9FB" stroke-width="3.2" stroke-linecap="round" />
+                  <rect x="179.5" y="295" width="7" height="5.5" rx="2.5" fill="#FFF4F7" stroke="#4B2435" stroke-width="1.8" />
+                </g>
+
+                <!-- EMBROIDERED STRAWBERRY PATCH (Momo's Left Chest: x=191, y=284) -->
+                <g transform="translate(192 284) rotate(4) scale(0.72)">
+                  <path d="M0 -13 C17 -16 17 8 0 21 C-17 8 -17 -16 0 -13 Z" fill="#E04D67" stroke="#4B2435" stroke-width="2.6" />
+                  <path d="M-8 -4 C-9 2 -7 7 -4 10" fill="none" stroke="#FF9FB1" stroke-width="2.6" stroke-linecap="round" opacity="0.68" />
+                  <ellipse cx="-6" cy="-2" rx="1.4" ry="2.2" fill="#FFE5A8" />
+                  <ellipse cx="5" cy="-3" rx="1.4" ry="2.2" fill="#FFE5A8" />
+                  <ellipse cx="0" cy="4" rx="1.4" ry="2.2" fill="#FFE5A8" />
+                  <ellipse cx="-5" cy="10" rx="1.4" ry="2.2" fill="#FFE5A8" />
+                  <ellipse cx="5" cy="9" rx="1.4" ry="2.2" fill="#FFE5A8" />
+                  <path d="M-12 -11 Q-5 -19 0 -12 Q5 -19 12 -11 Q6 -7 0 -10 Q-6 -7 -12 -11 Z" fill="#8BB877" stroke="#4B2435" stroke-width="2.3" />
+                  <path d="M0 -14 Q1 -19 -2 -22" fill="none" stroke="#4B2435" stroke-width="2.6" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- ================= LAYER 9: FACE (6 CALM TRICKS MOMO VERBATIM!) ================= -->
+              <g id="layer-face" transform="translate(158 214) scale(0.985) translate(-200 -250)">
+                <!-- Head Contour -->
+                <path
+                  d="M133 165q0 82 67 85q67-3 67-85q0-75-67-75t-67 75"
+                  fill="#F2C2A2"
+                  stroke="#4B2435"
+                  stroke-width="3.2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                />
+                <!-- Rosy Cheeks -->
+                <ellipse cx="151" cy="210" rx="16" ry="9.5" fill="url(#cheekBlush)" />
+                <ellipse cx="249" cy="210" rx="16" ry="9.5" fill="url(#cheekBlush)" />
+
+                <!-- Left Eye (170, 186) -->
+                <g clip-path="url(#eyeClipL)">
+                  <ellipse cx="170" cy="186" rx="18.2" ry="18.2" fill="#FFFFFF" stroke="#4B2435" stroke-width="3.2" />
+                  <circle cx="170.6" cy="187" r="12.2" fill="#6F8580" />
+                  <circle cx="170.6" cy="185.5" r="7.56" fill="#22161E" />
+                  <ellipse cx="167.2" cy="182.6" rx="4.4" ry="4.2" fill="#FFFFFF" />
+                  <circle cx="174.2" cy="191.4" r="2.2" fill="#FFFFFF" />
+                </g>
+                <ellipse cx="170" cy="186" rx="18.2" ry="18.2" fill="none" stroke="#4B2435" stroke-width="3.2" />
+                <path d="M150 177Q170 159 190 177" fill="none" stroke="#331A27" stroke-width="5.1" stroke-linecap="round" />
+                <path d="M151 175l-7.5-5.6M154 171l-6-7.1M150 178l-5.4-1.9" fill="none" stroke="#331A27" stroke-width="3.0" stroke-linecap="round" />
+
+                <!-- Right Eye (230, 186) -->
+                <g clip-path="url(#eyeClipR)">
+                  <ellipse cx="230" cy="186" rx="18.2" ry="18.2" fill="#FFFFFF" stroke="#4B2435" stroke-width="3.2" />
+                  <circle cx="229.4" cy="187" r="12.2" fill="#6F8580" />
+                  <circle cx="229.4" cy="185.5" r="7.56" fill="#22161E" />
+                  <ellipse cx="226" cy="182.6" rx="4.4" ry="4.2" fill="#FFFFFF" />
+                  <circle cx="233" cy="191.4" r="2.2" fill="#FFFFFF" />
+                </g>
+                <ellipse cx="230" cy="186" rx="18.2" ry="18.2" fill="none" stroke="#4B2435" stroke-width="3.2" />
+                <path d="M210 177Q230 159 250 177" fill="none" stroke="#331A27" stroke-width="5.1" stroke-linecap="round" />
+                <path d="M249 175l7.5-5.6M246 171l6-7.1M250 178l5.4-1.9" fill="none" stroke="#331A27" stroke-width="3.0" stroke-linecap="round" />
+
+                <!-- Bold Eyebrows -->
+                <path d="M151 156q16-9 32-1M217 155q16-8 32 1" fill="none" stroke="#3B2129" stroke-width="4.6" stroke-linecap="round" />
+                <!-- Tiny Nose Curve -->
+                <path d="M198 205q2.5 3.5 5 0.5" fill="none" stroke="rgba(130,74,68,0.72)" stroke-width="2.4" stroke-linecap="round" />
+                <!-- Sweet Closed Smile -->
+                <path d="M188 224q12 8.5 24 0" fill="none" stroke="#4B2435" stroke-width="3.2" stroke-linecap="round" />
+              </g>
+
+              <!-- ================= LAYER 10: FRONT HAIR (6 CALM TRICKS VERBATIM!) ================= -->
+              <g id="layer-front-hair" transform="translate(158 214) scale(0.985) translate(-200 -250)">
+                <path
+                  d="M127 180C115 100 160 72 200 74s88 25 74 112q-18-25-20-55q-20 22-40 22q8-18 6-35q-30 45-77 52q4-12 2-22q-10 12-18 32"
+                  fill="#3A231F"
+                  stroke="#4B2435"
+                  stroke-width="3.2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M130 160q-12 50 8 75t-8 60q28-18 18-52t-10-83M270 160q12 50-8 75t8 60q-28-18-18-52t10-83"
+                  fill="#3A231F"
+                  stroke="#4B2435"
+                  stroke-width="3.2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                />
+                <!-- Glossy Hair Shine Arcs -->
+                <path
+                  d="M155 105q20-18 48-20M222 90q18 6 28 18"
+                  fill="none"
+                  stroke="rgba(255,255,255,0.28)"
+                  stroke-width="6.4"
+                  stroke-linecap="round"
+                />
+              </g>
+
+              <!-- ================= LAYER 11: ACCESSORIES — PINK BOWS (6 CALM TRICKS VERBATIM!) ================= -->
+              <g id="layer-accessories" transform="translate(158 214) scale(0.985) translate(-200 -250)">
+                <path
+                  d="M131 137l-24-13v27zm0 0l20-16 3 24zM128 140l-20 100 12-6 6 12 8-103M269 137l24-13v27zm0 0l-20-16-3 24zM272 140l20 100-12-6-6 12-8-103"
+                  fill="#F7C3D5"
+                  stroke="#4B2435"
+                  stroke-width="3.2"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                />
+              </g>
+            </svg>
+
+            <svg class="grid-svg hidden" id="svgGrid" viewBox="0 0 300 728"></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside>
+      <div>
+        <h2>Separated SVG Layers</h2>
+        <div class="layer-list" id="layerList"></div>
+      </div>
+
+      <div class="note-box">
+        <strong>Honest Check — What Differs:</strong><br/>
+        • <strong>Head &amp; Hair (intentional):</strong> Kept your exact 6 Calm Tricks Momo face, bangs, side strands, eyes, smile, and pink bows verbatim — slightly rounder/wider than the reference sheet's taller hair crown.<br/>
+        • <strong>Cannot self-screenshot here:</strong> Please glance at Side-by-Side and Overlay mode in your preview and drop a screenshot if you see any seam gap, hand curve, or strawberry/cuff offset so I can fine-tune it before Step 3 rigging.
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    const LAYERS = [
+      { id: 'layer-back-hair', label: 'Back Hair (Original)', color: '#3A231F' },
+      { id: 'layer-legs', label: 'Legs (Hidden under jeans)', color: '#F2C2A2' },
+      { id: 'layer-shoes', label: 'Shoes (Pink/White Sneakers)', color: '#F5B4CA' },
+      { id: 'layer-torso', label: 'Torso / Neck / Midriff', color: '#F2C2A2' },
+      { id: 'layer-clothes-crop', label: 'Clothes: White Crop Top', color: '#F9F4F5' },
+      { id: 'layer-clothes-jeans', label: 'Clothes: Wide-Leg Jeans', color: '#6B8EAC' },
+      { id: 'layer-arms', label: 'Arms & Open Hands', color: '#F2C2A2' },
+      { id: 'layer-clothes-hoodie', label: 'Clothes: Strawberry Hoodie', color: '#F9B1C4' },
+      { id: 'layer-face', label: 'Face (Original 6 Tricks)', color: '#F2C2A2' },
+      { id: 'layer-front-hair', label: 'Front Hair (Original)', color: '#3A231F' },
+      { id: 'layer-accessories', label: 'Accessories (Pink Bows)', color: '#F7C3D5' },
+    ];
+
+    const layerList = document.getElementById('layerList');
+    LAYERS.forEach(l => {
+      const row = document.createElement('label');
+      row.className = 'layer-item';
+      row.innerHTML = `<input type="checkbox" checked data-target="${l.id}" /><span>${l.label}</span><span class="swatch-dot" style="background:${l.color}"></span>`;
+      row.querySelector('input').addEventListener('change', (e) => {
+        const el = document.getElementById(l.id);
+        if (el) el.style.display = e.target.checked ? '' : 'none';
+      });
+      layerList.appendChild(row);
+    });
+
+    // Build crisp 20px / 50px coordinate tick grid SVGs
+    function buildGrid(svg) {
+      let html = '';
+      for (let x = 0; x <= 300; x += 20) {
+        const major = x % 50 === 0;
+        html += `<line x1="${x}" y1="0" x2="${x}" y2="728" stroke="${major ? 'rgba(200,0,70,0.45)' : 'rgba(0,115,255,0.22)'}" stroke-width="${major ? 0.9 : 0.5}" />`;
+      }
+      for (let y = 0; y <= 728; y += 20) {
+        const major = y % 50 === 0;
+        html += `<line x1="0" y1="${y}" x2="300" y2="${y}" stroke="${major ? 'rgba(200,0,70,0.45)' : 'rgba(0,115,255,0.22)'}" stroke-width="${major ? 0.9 : 0.5}" />`;
+      }
+      for (let x = 0; x <= 300; x += 50) {
+        html += `<text x="${x + 2}" y="10" font-size="8" font-weight="700" fill="rgba(180,0,55,0.9)">${x}</text>`;
+      }
+      for (let y = 50; y <= 700; y += 50) {
+        html += `<text x="2" y="${y - 2}" font-size="8" font-weight="700" fill="rgba(180,0,55,0.9)">${y}</text>`;
+      }
+      svg.innerHTML = html;
+    }
+    buildGrid(document.getElementById('refGrid'));
+    buildGrid(document.getElementById('svgGrid'));
+
+    // Mode switch
+    const refPanel = document.getElementById('refPanel');
+    const overlayRefImg = document.getElementById('overlayRefImg');
+    const momoSvg = document.getElementById('momoSvg');
+    const overlayControls = document.getElementById('overlayControls');
+    const svgLabel = document.getElementById('svgLabel');
+    const opacitySlider = document.getElementById('opacitySlider');
+    const opacityVal = document.getElementById('opacityVal');
+
+    document.querySelectorAll('#modeSeg button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#modeSeg button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const mode = btn.dataset.mode;
+        if (mode === 'side') {
+          refPanel.classList.remove('hidden');
+          overlayRefImg.classList.add('hidden');
+          overlayControls.classList.add('hidden');
+          momoSvg.style.opacity = '1';
+          svgLabel.textContent = 'Layered SVG Drawing (300 × 728)';
+        } else if (mode === 'overlay') {
+          refPanel.classList.add('hidden');
+          overlayRefImg.classList.remove('hidden');
+          overlayControls.classList.remove('hidden');
+          momoSvg.style.opacity = String(opacitySlider.value / 100);
+          svgLabel.textContent = 'SVG Overlaid on Reference';
+        } else {
+          refPanel.classList.add('hidden');
+          overlayRefImg.classList.add('hidden');
+          overlayControls.classList.add('hidden');
+          momoSvg.style.opacity = '1';
+          svgLabel.textContent = 'Layered SVG Only (300 × 728)';
+        }
+      });
+    });
+
+    opacitySlider.addEventListener('input', () => {
+      opacityVal.textContent = opacitySlider.value + '%';
+      momoSvg.style.opacity = String(opacitySlider.value / 100);
+    });
+
+    // Grid toggle
+    const gridBtn = document.getElementById('gridBtn');
+    let showGrid = false;
+    gridBtn.addEventListener('click', () => {
+      showGrid = !showGrid;
+      gridBtn.classList.toggle('active', showGrid);
+      document.getElementById('refGrid').classList.toggle('hidden', !showGrid);
+      document.getElementById('svgGrid').classList.toggle('hidden', !showGrid);
+    });
+
+    // Zoom Inspector
+    const ZOOMS = {
+      full: { vb: '0 0 300 728', cls: '' },
+      head: { vb: '35 20 250 250', cls: 'zoom-head' },
+      torso: { vb: '38 220 240 262', cls: 'zoom-torso' },
+      shoes: { vb: '65 600 185 128', cls: 'zoom-shoes' },
+    };
+    const refImg = document.getElementById('refImg');
+    const refBox = document.getElementById('refBox');
+    const svgBox = document.getElementById('svgBox');
+    const refGrid = document.getElementById('refGrid');
+    const svgGrid = document.getElementById('svgGrid');
+
+    function applyImgCrop(img, vb) {
+      if (vb === '0 0 300 728') {
+        img.style.width = '100%';
+        img.style.height = '100%';
+        img.style.left = '0';
+        img.style.top = '0';
+        img.style.transform = 'none';
+      } else {
+        const [vx, vy, vw, vh] = vb.split(' ').map(Number);
+        img.style.width = (300 / vw * 100) + '%';
+        img.style.height = (728 / vh * 100) + '%';
+        img.style.left = (-vx / vw * 100) + '%';
+        img.style.top = (-vy / vh * 100) + '%';
+        img.style.transform = 'none';
+      }
+    }
+
+    document.querySelectorAll('#zoomSeg button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#zoomSeg button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const z = ZOOMS[btn.dataset.zoom];
+        refBox.className = 'canvas-box ' + z.cls;
+        svgBox.className = 'canvas-box ' + z.cls;
+        momoSvg.setAttribute('viewBox', z.vb);
+        refGrid.setAttribute('viewBox', z.vb);
+        svgGrid.setAttribute('viewBox', z.vb);
+        applyImgCrop(refImg, z.vb);
+        applyImgCrop(overlayRefImg, z.vb);
+      });
+    });
+
+    // Download standalone copy
+    document.getElementById('downloadBtn').addEventListener('click', () => {
+      const blob = new Blob([document.documentElement.outerHTML], { type: 'text/html' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'step2-momo-a2.html';
+      a.click();
+    });
+  </script>
+</body>
+</html>

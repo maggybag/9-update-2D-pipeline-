@@ -1,0 +1,287 @@
+# MOMO'S GIRL GUIDE — 2D CANVAS STYLE RULEBOOK (1280×720)
+**Target Engine:** Pure Flat 2D HTML5 Canvas (`1280×720`, 16:9, `30 fps` or `60 fps` render loop)
+**Benchmark Reference:** Derived directly from `video_1.mp4` – `video_5.mp4`
+
+---
+
+## 1. HOW ENVIRONMENTS & BACKGROUNDS ARE BUILT (CRITICAL)
+
+### Construction Style & Perspective Rules
+* **Rendering Style:** Flat 2D vector primitives (`fillRect`, `roundRect`, `beginPath` polygons) with 2-stop linear gradients on floors, skies, and window glass, plus **2-tone cel shading** (base fill + 1 flat shadow strip at `15%–22%` darker lightness under desk lips, counter overhangs, shelves, door frames, and eaves).
+* **Perspective Grid / Vanishing Point:**
+  * **Interior Wide & Medium Shots:** Hybrid flat-front elevation + 1-point side walls. Back wall lines are strictly horizontal (`0°`). Side walls (lockers, counters, hallway walls, ceiling beams) converge to a central vanishing point at **`X = 48%–52%` (`614px–665px`), `Y = 38%–45%` (`274px–324px`)**.
+  * **Exterior Street Shots:** Flat 2D side-scrolling parallax elevation (0-degree parallel building fronts, layered curb/road/sidewalk bands).
+* **Floor-to-Wall Horizon Line (`Y%` from top at 720px):**
+  * **Wide establishing room:** **`62%–68%`** (`446px–490px`).
+  * **Medium 2-shot / dialogue:** **`68%–75%`** (`490px–540px`), or hidden below a foreground desk/table/counter edge anchored at **`Y = 76%–84%`** (`547px–605px`).
+  * **Exterior street wide:** Curb/sidewalk seam at **`70%–73%`** (`504px–526px`).
+
+### Background Outline Rules (2-Tier Hierarchy at 1280×720)
+* **Tier 1 — Far Wall Architectural Trim, Posters, Windows, Distant Silhouettes:**
+  * Sky, clouds, distant hills/houses: **`0px`** (outline-less).
+  * Wall posters, bulletin boards, wall clocks, window mullions: **`1px–1.5px`** muted stroke (`#3A3D4B` or `#4E4A56` at `50%–70%` alpha).
+* **Tier 2 — Midground Interactive Furniture & Doors (desks, lockers, cabinets, fridge, beds, doors):**
+  * Crisp dark ink-charcoal stroke **`2px–2.5px`** (`#26242E`), strictly thinner than hero character outlines (**`2.5px–3px`**, `#1E181A`).
+
+### Color Palette & Saturation Rules
+* **Background Saturation / Lightness Cap:**
+  * **Day interiors:** Saturation **`15%–35%`**, Lightness **`58%–82%`**.
+  * **Night interiors / exteriors:** Saturation **`18%–38%`**, Lightness **`18%–42%`**.
+* **Hero Character Saturation:** **`55%–85%`** (minimum **2×** saturation contrast over background walls).
+* **Time-of-Day / Mood Tint Hex Reference:**
+  * **Day (School / Cafeteria / Classroom):** Walls `#EAE1D3` / `#F2EAD8`, Floor `#D8C7B2`, Sky/Window `#C8E0F4`, Lockers `#5D7694`, Wood Desks `#C49B74`.
+  * **Afternoon (`2:45 PM – 4:00 PM`):** Walls `#DFC7A7`, Window `#D4DDE8`, Snow/Clouds `#B9C5D6`, Hallway Floor `#9DA6B8`.
+  * **Dusk:** Sky Gradient `#4A4678` (top) -> `#9C7B9E` (mid) -> `#DDA08E` (horizon), Asphalt `#474B63`.
+  * **Night:** Sky Gradient `#24274A` -> `#3A3D6B`, Living Room/Kitchen Night Walls `#4D5F6E` / `#556270`, Lit Interior Window Glow `#F2B857` / `#E08B44`.
+  * **Flashback:** Base room at `75%–85%` saturation + warm tint `#F5E6C8` (`12%` alpha) OR cool memory tint `#C8D6EA` (`12%` alpha).
+  * **Tension / Reveal Freeze:** Background snapped to `0%` saturation + dark overlay `#12141E` (`20%–35%` alpha).
+
+### Lighting, Shadow & Texture Rules
+* **Directional Shadows:** Flat polygon/ellipse shadows `#1A1D2E` at **`18%–28%` alpha** under furniture legs, doors, and character feet (`ellipse` height `10px–14px`).
+* **Window / Door Light-Beam Polygons:**
+  * Warm hallway/door spill: `#FFE599` or `#FFF2C6` at **`14%–26%` alpha**.
+  * Night headlights / streetlights / moon spill: `#C9D8FF` at **`15%–22%` alpha**.
+* **Vignette Edge Alpha:**
+  * Normal daytime: **`10%–16%`** `#0E101A` radial edge vignette.
+  * Night / suspense / security cam: **`35%–50%`** `#0A0C14` radial edge vignette.
+* **Paper Grain / Particles:** **`0%` paper grain** (keep vector edges clean). For winter/night atmosphere, render `18–30` slow-drifting snow/dust motes (`2px–4px` circles, `#FFFFFF` at `30%–60%` alpha).
+
+### Prop Density & Angle Reuse
+* **Wide Shot:** **`6–12` props** (posters, wall clock, whiteboard/chalkboard, window, door with sign, 2–4 desks/chairs/couches, bags/mugs).
+* **Medium 2-Shot:** **`3–5` props** (1–2 wall items, 1 door/window edge, foreground table edge).
+* **Close-Up / OTS:** **`1–2` blurred background color blocks/silhouettes**.
+* **Room Angle Reuse:** Pre-build **`2–3` camera angles per room** (Angle A: Frontal Back Wall Wide; Angle B: 3/4 Side Wall/Door; Angle C: Reverse or Top-Down Table Insert) and alternate angles every `4–8` seconds.
+
+### Exact HTML5 Canvas Room Recipe (Copy-Paste Pattern)
+```javascript
+function drawRoom(ctx, w = 1280, h = 720, theme) {
+  const horizonY = Math.round(h * 0.65); // 468px
+
+  // 1. Back Wall (0 deg flat)
+  ctx.fillStyle = theme.wallBase; // e.g. '#EAE1D3'
+  ctx.fillRect(0, 0, w, horizonY);
+
+  // 2. Ceiling Shadow Band / Trim (2-tone cel strip)
+  ctx.fillStyle = theme.wallTrim; // e.g. '#D6CCB9'
+  ctx.fillRect(0, 0, w, 24);
+
+  // 3. Perspective Side Walls (converge toward VP = 0.50w, 0.42h)
+  // Draw optional left/right trapezoid walls before floor
+
+  // 4. Baseboard + Floor Gradient
+  ctx.fillStyle = theme.baseboard; // e.g. '#B8AD9B'
+  ctx.fillRect(0, horizonY - 10, w, 10);
+  const floorGrad = ctx.createLinearGradient(0, horizonY, 0, h);
+  floorGrad.addColorStop(0, theme.floorTop);    // '#C9B8A3'
+  floorGrad.addColorStop(1, theme.floorBottom); // '#B29F8A'
+  ctx.fillStyle = floorGrad;
+  ctx.fillRect(0, horizonY, w, h - horizonY);
+
+  // 5. Window + Exterior Sky + Light Polygon
+  // Draw sky rect -> sun/snow -> window panes ('#C8E0F4') -> 1.5px mullions -> light cone ('rgba(255,242,198,0.18)')
+
+  // 6. Tier-1 Wall Props (posters, clock, whiteboard -- 1px to 1.5px strokes)
+  // 7. Tier-2 Midground Furniture (doors, lockers, desks -- 2px '#26242E' strokes + 18% shadow strips)
+  // 8. Bake steps 1-7 onto offscreen canvas for pre-blurring (0px wide / 4px med / 8px CU)
+}
+```
+
+---
+
+## 2. SHOT DURATIONS & CUT RHYTHM
+
+### Opening 20 Seconds (Hook Cadence)
+* **Total Shots in First 20s:** **`8–10` shots** (`9` typical).
+* **Shot Duration:** Min **`0.75s`** / Avg **`2.0s–2.4s`** / Max **`4.0s`**.
+* **Structure Pattern:**
+  1. `0.0s–3.5s`: Wide/Medium establishing pan + desat suspect spotlight + nameplate.
+  2. `3.5s–5.8s`: Medium OTS partner reveal + nameplate.
+  3. `5.8s–8.0s`: 2 quick story context shots (`1.0s–1.3s` each).
+  4. `8.0s–16.5s`: `2–3` UI/proof/comparison inserts (`1.8s–4.0s`) with stamp slam.
+  5. `16.5s–18.0s`: Optional `1.0s–1.5s` dip-to-black before main timeline (`"TODAY, LUNCH"`).
+
+### Rest of Video
+* **Shot Duration:** Min **`0.8s`** / Avg **`2.2s–2.8s`** / Max **`5.5s`**.
+* **Cuts Per Minute:** **`20–28` cuts/min** (target **`24` cuts/min**).
+* **Transition Mix:**
+  * **Hard Cut (`0ms`):** **`92%–95%`**.
+  * **Slide / Wipe / Split-Screen Divider (`150ms–250ms` ease-out):** **`3%–5%`**.
+  * **Dip-to-Black (`450ms` out + `250ms` hold + `400ms` in = `1100ms`):** **`1%–2%`** (Act boundaries only).
+  * **White Flash Cut (`80ms–140ms`, `#FFFFFF` alpha `0.9 -> 0`):** **`1%–2%`** (photos, shock beats).
+
+### Camera Motion Rules
+* **Static:** **`45%–55%`** of shots (OTS dialogue, split-screens, close-up hand inserts).
+* **Slow Push-In / Pull-Out:** **`35%–45%`** of shots; scale delta **`1.0%–2.5%` per second** (e.g., `1.00 -> 1.05` over `2.5s`).
+* **Lateral Pan:** **`10%`** of shots (`60–140 px/s` at 1280×720).
+* **Impact / Stamp Shake:** Amplitude **`4px–10px`** X/Y damped jitter at `25–30 Hz` for **`180ms–300ms`**.
+
+---
+
+## 3. SHOT-TYPE MIX (% BREAKDOWN)
+*(Total = 100%. Note: This format uses **0% detached studio avatar host** — all narration is first-person protagonist V.O. over active scenes or graphic cards.)*
+* **a) Narrator-to-Viewer / Direct Audience Beat:** **`2%–4%`** (direct pause CTA / `"Comment A or B"` / `"Screenshot this"` over paused story frame or rule card).
+* **b) Acted Story Scenes (Wide / Medium / OTS / Close-Up / In-Scene Prop):** **`72%–78%`** (~14% wide, ~28% medium 2/3-shot, ~26% OTS/close-up, ~8% hand/prop close-up).
+* **c) Quick Location / Gag / Comparison / Flashback / Crowd Cutaways:** **`6%–10%`** (exterior establishes, street signs, `"Class of 2017 | Today"`, quick visual gag cutaways).
+* **d) UI / Digital / Proof Inserts:** **`12%–16%`** (hand-held phone chats/maps/camera apps, ID cards, graded tests, sticky notes, security cam feeds, poll cards).
+
+---
+
+## 4. 3-PLANE DEPTH & BLUR RULES (AT 1280×720)
+Pre-render background and foreground layers onto offscreen `<canvas>` buffers with `ctx.filter = 'blur(Xpx)'` so runtime stays 60fps:
+* **Far Background Layer:**
+  * **Wide Shot:** **`0px–1.5px`** (readable room posters/signs).
+  * **Medium 2-Shot / 3-Shot:** **`3px–5px`** (`4px` typical).
+  * **Close-Up / Tight OTS:** **`6px–10px`** (`8px` typical).
+* **Active Midground Character Plane:** **`0px` (strictly sharp)**.
+* **Foreground Occluder Plane (blurred OTS partner shoulder/hair edge or passing student/tray):** **`6px–9px`** (`7px` typical).
+* **Parallax Drift Multipliers (during camera pans/zooms):**
+  * Far Background: **`0.40× – 0.55×`** camera delta.
+  * Midground Characters & Furniture: **`1.00×`** camera delta.
+  * Foreground OTS Shoulder / Snow / Passing Props: **`1.40× – 1.75×`** camera delta.
+
+---
+
+## 5. COLOR-SPOTLIGHT & DESATURATION RULES
+
+### Suspect / Clue Freeze-Spotlight
+* **Background & Non-Target Characters:** Render with `saturate(0%) brightness(88%)` + flat dark overlay `#12141E` at **`18%–28%` alpha**.
+* **Spotlighted Target:** **`100%` saturation, `100%` brightness**.
+* **Callout Ring / Arrow:** Optional draw-on circle/halo (`#E63946`, `4px–5px` stroke, `220ms` sweep) + angled vector arrow (`#E63946` fill, `2px` `#FFFFFF` outline) + rotated floating caps label (`"THE TRICK"`, `"ON PURPOSE"`).
+* **Dark-Room Radial Spotlight (hallway/night blackout):** Center `(target.x, target.y - 40)`, inner bright radius **`140px–220px`**, feather **`90px–150px`**, outer darkness `#0B0E1A` at **`60%–80%` alpha**.
+
+### Flashback Grading
+* **Color Grade:** Background + characters at **`75%–85%` saturation** + subtle tint overlay (`#F5E6C8` at `12%` alpha for warm past, or `#C8D6EA` at `12%` alpha for tense past).
+* **Vignette:** **`24%–30%`** dark edge vignette (`#0E101A`).
+* **Border / Tag:** **`0px` film-strip border**; place a top-left dark rounded pill badge (`#1C1A24` at `90%` alpha, `#FFFFFF` bold uppercase `"3 WEEKS AGO"` / `"THIS MORNING"`, `X = 3%`, `Y = 4%`).
+
+---
+
+## 6. CROWD / BACKGROUND NPC STYLING
+* **Proportions vs. Heroes:** Identical `1 : 4.2` to `1 : 4.8` head-to-body ratio, simplified solid clothing shapes (no patterns/zippers).
+* **Outline:** **`1.5px`** stroke in `#35323A` at **`75%` alpha** (vs. hero `2.5px–3px` `#1E181A` at `100%`).
+* **Saturation Cap:** **`25%–45%` HSL** (dusty pastels, muted grays/blues/browns).
+* **Opacity / Wash Behind Heroes:** **`78%–90%` opacity** (plus `3px–5px` blur in medium shots).
+* **Eye Style:** **Solid dark dot/oval eyes ONLY (`4px × 5px`, `#1E1A1D`)** — **NO sclera, NO iris color, NO eyelashes, NO eye shine, NO cheek blush, NO detailed nose**.
+
+---
+
+## 7. CHARACTER FRAMING, BLOCKING & EYE-LINE RULES
+
+### Framing Presets (at 1280×720)
+* **Wide Shot:** Full body visible, character height = **`42%–58%`** (`302px–418px`), head-top `Y = 24%–32%`, shoes grounded on floor shadow `Y = 74%–84%`.
+* **Medium Shot:** Hip/waist-up (or seated behind foreground desk at `Y = 76%–85%`), visible character height = **`68%–82%`**, head-top `Y = 12%–22%`.
+* **Close-Up / OTS:** Chest-up, character spans **`78%–90%`** of height, head-top `Y = 8%–16%`, cropped cleanly below chest/underarms (`Y = 100%`). **Never crop at chin, knees, or mid-shin.**
+
+### Horizontal Anchors (`X%` across 1280px)
+* **Single Speaker (with room for UI/text):** **`X = 32%–38%`** (text on right) or **`X = 62%–68%`** (text on left). Use `X = 50%` only for symmetrical confrontation close-ups.
+* **2-Shot:** Partner A **`X = 28%–35%`**, Partner B **`X = 65%–72%`**.
+* **3-Shot:** Left **`20%–26%`**, Center **`48%–52%`**, Right **`74%–80%`**.
+* **OTS Close-Up:** Active speaker **`X = 60%–68%`** (or `32%–40%`); blurred foreground partner shoulder/edge locked at **`X = 8%–16%`** (or `84%–92%`) — **never delete the scene partner on OTS cuts**.
+
+### Eye-Line, Movement & Grounding
+* **Eye-Line Lock:** Left character (`X < 45%`) looks **right (`+1`)**; right character (`X > 55%`) looks **left (`-1`)**.
+* **Walk Speed:** **`140–220 px/sec`** (`280–340 px/sec` when running/panicking) + vertical sine bob **`4px–7px`** at **`2.0–2.4 Hz`**.
+* **Turn Speed:** **`120ms–180ms`** horizontal flip/head-turn ease.
+* **Grounding:** Wide characters always have a `#181A28` (`28%` alpha) contact shadow ellipse under shoes; medium characters are explicitly occluded by a foreground desk/table/bed/counter layer.
+
+---
+
+## 8. LIP-SYNC & EXPRESSION VOCABULARY
+
+### Lip-Sync ON / OFF Rules
+* **Quoted Character Dialogue:** **ON** for active speaker only; **OFF** for silent listeners.
+* **First-Person Internal V.O. / Narration:** **OFF** (character keeps closed/thinking mouth while narrating thoughts over the scene).
+* **Silent Reaction / Observing:** **OFF**.
+
+### Mouth Cadence & Jaw Ratio
+* **Swap Interval:** **`80ms–130ms`** per syllable/phoneme state (`closed`, `half-open`, `wide-vowel`, `rounded-O`, `teeth-smile`).
+* **Max Jaw Height Ratio:** **`18%–24%`** of head height (`18px–24px` max in close-ups).
+
+### Expression States (Hold `0.8s–2.5s` before swapping)
+1. `neutral_attentive`: flat brows (`0°`), full eyes, soft `2px` curve smile.
+2. `happy_warm`: brows raised `-2px`, open eyes or `^ ^` curved happy shut arcs, `#FFFFFF` teeth smile.
+3. `concerned_worried`: inner brows tilted up `+12° to +18°`, wavy/downturned small mouth.
+4. `shocked_alarmed`: brows spiked `-6px to -8px`, iris scaled to `85%` inside visible sclera, `14px × 18px` `O` mouth.
+5. `suspicious_squint`: upper lids dropped `35%`, inner brow `-10°`, flat `14px` mouth line.
+6. `angry_firm`: inner brows `-18° to -25°`, wide open shouting mouth with teeth + `#9E3B42` tongue.
+7. `sad_crying`: inner brows `+20°`, `#8AD4F5` (`75%` alpha) tear ribbons down cheeks, trembling downturned mouth.
+8. `smug_fake_sweet`: `3°–5°` head tilt, half-lidded eyes, closed-lip upward smirk.
+9. `sweat_awkward`: worried expression + `#7CC4F2` (`2px` `#1E181A` stroke) sweat drop on temple.
+
+### Blink Rules
+* **Interval:** Randomized **`2.5s–4.5s`** per character (never synchronized between 2 characters).
+* **Duration:** **`140ms–200ms`** (`half-lid -> closed lash arc -> half-lid`).
+
+---
+
+## 9. TILTED NAMEPLATES, BADGES, STAMPS & UI INSERTS
+
+### Character Intro Nameplates
+* **Tilt Angle:** **`-5°` to `+4°`** (`-3.5°` typical).
+* **Dimensions:** Width `230px–300px`, Height `72px–96px`, Corner radius `4px–8px` (or `0px` lined paper with `#4BA39D` striped tape strip at top).
+* **Colors:** BG `#FAF6EE` / `#FFFFFF`, Border `2.5px` `#1E181A`, Subtitle highlight bar `#F7DC6F` (warm yellow).
+* **Typography:** Name = Bold Uppercase Sans `700–800`, `26px–32px`, `#1E181A`; Subtitle = Medium Italic Sans `500–600`, `16px–20px`, `#2B2B33`.
+* **Drop Shadow:** `offsetX: 4px, offsetY: 5px, blur: 0px, rgba(0,0,0,0.25)`.
+* **Screen Position:** **`X = 48%–68%`** (or `22%–36%` if right-anchored), **`Y = 10%–24%`**, optional `2px` curved leader line to character.
+* **Pop-In Spring:** **`180ms–240ms`** (`scale: 0.0 -> 1.12 -> 1.0`), hold `2.0s–2.8s`.
+
+### Location / Time / HUD Pills (Top-Left)
+* **Anchor:** **`X = 2.5%–3.5%` (`32px–45px`), `Y = 3.5%–5%` (`25px–36px`)**.
+* **Style:** BG `#1C1A24` (`90%` alpha) or `#FFFFFF` (`2px` `#222` border), radius **`8px–12px`**, text `18px–22px` Bold `#FFFFFF`.
+
+### Proof / Stamp Slams (`"FAKE"`, `"NO NAME"`, `"27"`)
+* **Angle:** **`-14°` to `-8°`** (`-12°` typical).
+* **Style:** `#C92A3E` / `#D63447` crimson (or `#2E323D` dark charcoal), `3px–4px` outer rect border (`radius = 6px`), `44px–56px` ExtraBold uppercase text.
+* **Slam Animation:** `scale 240% (alpha 0.2) -> 95%` in **`95ms`**, rebound to `100%` in **`60ms`** + **`6px–10px` screen shake (`200ms`)** + `1–2 frames` (`33ms–66ms`) `#FFFFFF` `30%` alpha flash.
+
+### Chat Bubbles, Phone Pop-Ups & Poll Cards
+* **Phone Pop-Up:** Width **`24%–30%`** (`307px–384px`), Height **`78%–88%`**, Radius **`34px–40px`**, `8px–10px` bezel (`#E6B83A` / `#9B6BFF` / `#22242B`). Slide-in from bottom: **`220ms–280ms`** ease-out.
+* **Chat Bubbles:** Radius **`14px–16px`**, Font `18px–22px` (`#1E1E24` on `#E9E9EF` incoming; `#FFFFFF` on `#1E9E8A` / `#2589FF` outgoing), pop-in **`150ms`** (`scale 0.7 -> 1.04 -> 1.0`).
+* **Rule / Poll Cards:** Single card width **`54%–68%`**, radius `14px–18px`, `3px` `#2A2D3A` border, `20px–26px` bold text. Dual A/B pills width **`26%–34%`** each, radius `999px`, `200ms` pop-in.
+
+---
+
+## 10. BOX-FREE KARAOKE CAPTIONS (AT 1280×720)
+* **Background Box:** **NONE (`0%` box/pill behind subtitles).**
+* **Font:** Rounded/Geometric Bold Sans (`Nunito` / `Poppins` / `Montserrat`), weight **`700–800`**, size **`32px–36px`**, **Sentence case** (natural capitalization + punctuation).
+* **Colors:**
+  * Inactive / Spoken Words: **`#FFFFFF`**.
+  * Active Word: **`#FFD447`** (warm gold) — optional punch-word accent `#5CE1E6` (cyan) or `#FF6B9E` (pink).
+* **Outline & Shadow:**
+  * Stroke: **`5px–6px`**, `#141218`, `ctx.lineJoin = 'round'` (stroke drawn *before* fill).
+  * Shadow: `offsetX: 0px, offsetY: 3px, blur: 5px, rgba(0, 0, 0, 0.75)`.
+* **Layout & Timing:**
+  * Max words on screen: **`4–6` words** (`1` line typical, `2` lines max).
+  * Anchor: `X = 50%` centered, **`Y = 91%–93%`** from top (`50px–65px` above bottom edge).
+  * Active-Word Pop: **`108%–114%`** scale pulse over **`85ms–110ms`** easing back to `100%`.
+
+---
+
+## 11. MUSIC SHIFTS & SILENCE DROPS
+* **Mood Tracks:**
+  * *Normal Storytelling / Setup:* Light plucky marimba/pizzicato synth (`105–120 BPM`).
+  * *Suspense / Creep / Chase:* Low-pass sub-bass pulse + sparse minor ticks (`75–90 BPM`).
+  * *Emotional / Confessional:* Sparse felt piano + soft pad, no drums (`68–80 BPM`).
+  * *Warm / Resolution Ending:* Bright acoustic/plucked upbeat progression (`110–122 BPM`).
+* **Ducking & Volume (Relative to 100% Voice Peak):**
+  * Music under dialogue/V.O.: **`12%–18%`** (`-15 dB` to `-18 dB`).
+  * Music in `0.5s+` non-speaking montage gaps: **`28%–35%`**, ducking down over **`250ms–350ms`** on voice entry.
+* **Silence Drops (Twists / Confrontations / Reveals):**
+  * Drop music over **`150ms–300ms`** -> hold pure silence (voice/SFX only) for **`0.8s–1.8s`** (`1.2s` typical) -> resume or hard-switch music over **`300ms–600ms`** fade-in (or `0ms` hit on next major beat).
+
+---
+
+## 12. SFX TRIGGERS & RELATIVE VOLUMES
+
+| SFX Type | Trigger Offset (vs. Visual Cut / Word) | Duration | Volume (% of Voice) |
+| :--- | :--- | :--- | :--- |
+| **Whoosh** (cut / slide / flashback) | `-40ms` to `0ms` | `180ms–300ms` | **`35%–50%`** |
+| **UI Pop / Bloop** (nameplate / card / emphasis text) | `0ms` | `80ms–140ms` | **`40%–55%`** |
+| **Badge / Button Click** (A/B poll / camera HUD) | `0ms` | `50ms–90ms` | **`35%–45%`** |
+| **Stamp Slam / Heavy Impact** (`FAKE` / lock bang) | `0ms` | `220ms–350ms` | **`65%–85%`** |
+| **Phone Ping / Notification** | `-30ms` to `0ms` | `200ms–350ms` | **`50%–65%`** |
+| **Typing Ticks** (per character burst) | `0ms` (`60–90ms` cadence) | `30ms–50ms` | **`25%–35%`** |
+| **Door Latch / Lock Click** | `0ms` | `150ms–250ms` | **`55%–70%`** |
+| **Sub-Bass Thump / Heartbeat** (desat reveal) | `0ms` | `400ms–800ms` | **`50%–75%`** |
+| **Camera Shutter / Flash** | `0ms` | `150ms–220ms` | **`55%–70%`** |
+| **Footsteps / Prop Clatter** | `0ms` (contact frame) | `120ms–250ms` | **`30%–45%`** |

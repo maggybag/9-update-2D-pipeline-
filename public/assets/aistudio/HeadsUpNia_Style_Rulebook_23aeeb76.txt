@@ -1,0 +1,283 @@
+# @HEADSUPNIA 2D STORYTIME ANIMATION STYLE RULEBOOK
+**Target Format:** 16:9 (1920x1080), 24 fps or 30 fps flat 2D rigged/keyframed vector animation.  
+**Core Philosophy:** High-velocity visual proof. Every 1–2 sentences must trigger a camera shift, cutaway, prop insert, or graphic overlay so the screen never sits idle on a talking head.
+
+---
+
+## 1. PACING & CUT RHYTHM
+
+### Shot Duration Benchmarks (Seconds)
+| Story Beat | Avg Shot Duration | Typical Range | Internal Graphic / Pose Beat Cadence |
+| :--- | :--- | :--- | :--- |
+| **(a) Opening Hook (0:00–0:20)** | **2.2–2.5 s** | 1.1–4.2 s | 1 visual event every **0.8–1.2 s** |
+| **(b) Normal Narration** | **2.1 s** | 1.5–3.0 s | Cutaways/inserts drop to **0.8–1.5 s**; 2-shot dialogue holds **2.0–3.5 s** |
+| **(c) Character Introductions** | **2.6 s** | 1.5–5.0 s | Nameplate pops at **+0.3–0.5 s**, holds **1.5–2.2 s** |
+| **(d) Twist / Suspense Reveal** | **1.1 s** | 0.7–1.6 s | Rapid back-and-forth reaction + prop proof |
+| **(e) Urgent Climax** | **1.2 s** | 0.8–1.8 s | Reaction shots **0.5–1.0 s**; physical action **1.0–1.5 s** |
+
+* **Shortest Cuts Observed:** **0.4–0.7 s** (e.g., `video_1` 04:44.0–04:44.6 locker slam `0.6 s`; `video_1` 10:37.5–10:38.0 Yearbook Girl reaction `0.5 s`; `video_4` 05:53.0–05:53.7 Amara gasp `0.7 s`).
+* **Longest Cuts Observed:** **4.5–6.1 s** (ONLY permitted when continuous internal animation/UI transforms occur inside the frame, e.g., `video_1` 00:08.1–00:12.3 Student ID card `4.2 s` morphing `16 -> FAKE -> 27`; `video_3` 00:04.0–00:09.0 Amara speaking `5.0 s` with nameplate + pose snaps; `video_4` 00:05.8–00:11.9 back door shadow `6.1 s` with slow push-in + nameplate slide).
+
+---
+
+### Timestamped Breakdown: TWO Full Opening Hooks (0:00–0:25)
+
+#### Hook Example 1 (`video_1.mp4` — 0:00 to 0:25)
+| Time | Spoken Line | Exact Shot | Visual Effect / Transition |
+| :--- | :--- | :--- | :--- |
+| **0:00.00–0:01.25** | *"Okay, so see the..."* | Wide cafeteria; camera tracks left-to-right past blurred foreground students carrying lunch trays, settling on medium 2-shot at lunch table. | Fast horizontal pan + whoosh SFX; heavy blur on foreground silhouettes (`10px`). |
+| **0:01.25–0:03.62** | *"...girl in the green jacket? That's Olivia."* | Medium 2-shot: Olivia (left, facing right, closed-eye laugh) and Jess (right, purple puffer). | **0:02.12–0:02.25:** Background + Jess + Olivia's skin desaturate to greyscale while **green jacket** stays `#1E8449` green. **0:03.12:** `OLIVIA` white comic bubble pops over her head with dot pointer. |
+| **0:03.62–0:05.80** | *"And she's sitting with my best friend Jess."* | OTS close-up on Jess (right, sharp); Olivia's shoulder/head softly blurred in lower-left foreground. | Hard cut; heavy bokeh blur on cafeteria background (`14px`) + medium blur on Olivia (`8px`). **0:04.25:** `JESS / my best friend` tilted badge pops in. |
+| **0:05.80–0:07.00** | *"Olivia's new..."* | Cutaway to Chemistry Lab: Olivia (left, beige shirt) chatting with Nia (right, sharp) in front of chalkboard. | Hard cut to different room; **0:06.10:** orange/white `HELLO, I'M THE NEW GIRL` sticker pops center-bottom. |
+| **0:07.00–0:08.12** | *"...everybody loves her..."* | Cutaway to Cafeteria group medium shot: Olivia flanked by Jess, Yearbook Girl, and background boy nodding. | Hard cut; characters blink/smile synchronously. |
+| **0:08.12–0:12.30** | *"...and she's 16. Except she's not. She's 27."* | Insert graphic: Purple/white `STUDENT ID: OLIVIA HALE / AGE 16` floating over blurred cafeteria. | **0:10.00:** Dark grey `FAKE` stamp slams onto `16` (bass thud + shake). **0:11.00:** Header turns crimson `#D92B4B`; `16` flips to giant red `27`; slow scale push-in. |
+| **0:12.30–0:14.80** | *"I found her graduation photo last night..."* | Insert POV: Nia's hand holding yellow-cased smartphone scrolling `OLD YEARBOOKS` in dark bedroom. | Hard cut; thumb swipes up; portrait locks on `O. HALE` grad photo. **0:14.00:** `LAST NIGHT / 1:04 AM` pill pops left. |
+| **0:14.80–0:17.20** | *"...Class of 2017."* | Diagonal split-screen graphic: Grad-cap Olivia (`CLASS OF 2017`) vs. Green-jacket Olivia (`TODAY`). | Hard cut; white diagonal divider slices frame; bottom navy/cream pills pop on both halves. |
+| **0:17.20–0:17.80** | *(Beat / breath)* | Full black frame. | **0.6 s dip to black** with low bass sustain to separate hook from Act 1. |
+| **0:17.80–0:19.60** | *"So today at lunch..."* | Wide cafeteria; Nia walks left-to-right toward Vice Principal Ms. Duran. | Fade-in (`0.2 s`) from black; `TODAY, LUNCH` pill pops top-left (`0:18.0`). |
+| **0:19.60–0:20.20** | *"...I grabbed..."* | Extreme close-up insert: Nia's hand grabbing Ms. Duran's forearm. | Hard cut; short 0.6 s physical action insert. |
+| **0:20.20–0:23.00** | *"...Ms. Duran, our vice principal, and I told her."* | Medium 2-shot: Nia (left, worried, mouth closed) and Ms. Duran (right, sharp) over blurred cafeteria. | Hard cut; **0:20.50:** `MS. DURAN / VICE PRINCIPAL` tilted badge pops above Duran. |
+| **0:23.00–0:25.00** | *"That new girl, Olivia?"* | Wide POV over Nia's blurred hair (bottom-left) toward Olivia & Jess at lunch table. | Hard cut; **0:23.50:** Red hand-drawn circle draws clockwise around Olivia's head/torso. |
+
+#### Hook Example 2 (`video_2.mp4` — 0:00 to 0:25)
+| Time | Spoken Line | Exact Shot | Visual Effect / Transition |
+| :--- | :--- | :--- | :--- |
+| **0:00.00–0:03.60** | *"Every girl in my chemistry class just got the same text."* | Wide classroom: 5 girls' phones vibrate on desks; camera pans smoothly left-to-right across classroom toward Nia (right, no vibration). | Phone buzz SFX + animated vibrate arcs `(( ))` -> chat bubble icons pop above girls' heads; `CHEMISTRY / Thursday, 2:48 PM` pill top-left (`0:01.0`); `EVERY GIRL` -> `SAME TEXT` yellow/white pop-text top-right. |
+| **0:03.60–0:04.80** | *"Except me."* | Close-up POV: Nia's hand holding yellow smartphone showing her dark reflection on blank screen (`2:48`, `61%`). | Hard cut; `EXCEPT ME` pink/black pop-text pops left (`0:04.0`); thumb taps dead screen twice. |
+| **0:04.80–0:07.75** | *"And they all looked at me. And then they..."* | Medium shot of Nia at lab bench; classmates behind her turn heads in unison to stare at her, then turn left. | Hard cut; slight pan left following classmates' gaze at `0:07.0`. |
+| **0:07.75–0:10.75** | *"...all looked at Mr. Keller, our teacher."* | Medium shot of Mr. Keller standing at chalkboard holding papers. | Hard cut; **0:08.25:** `MR. KELLER / everybody's favorite` tilted badge pops top-right with curved pointer. |
+| **0:10.75–0:11.80** | *"Everybody's favorite."* | Cutaway medium 2-shot: Mr. Keller high-fiving varsity jock in red letterman jacket (`W`). | Hard cut; blurred classroom BG (`10px`). |
+| **0:11.80–0:13.60** | *"And in 40 minutes..."* | Insert close-up: Wall analog clock ticking rapidly forward as pink wedge fills 2:50 to 3:30 (`40 MINUTES`). | Hard cut; rapid clock-tick SFX; bold red/white `40 MINUTES` callout pops right. |
+| **0:13.60–0:16.40** | *"...I'm going to be alone with him, upstairs, with the door shut."* | Long symmetrical hallway perspective: Room `214` lit warmly at end of dark blue-grey corridor; Keller waves from doorway, then steps back and shuts door. | Hard cut; continuous **slow push-in** (`1.0x -> 1.6x`) straight down hallway until door fills frame and clicks shut (`0:16.1`). |
+| **0:16.40–0:19.00** | *"Nia. We still on for 3:30?"* | Medium 2-shot across lab table: Keller (left, leaning in, lip-syncing) and Nia (right, looking up). | Hard cut to bright classroom; warm eye-line lock across table edge. |
+| **0:19.00–0:20.00** | *"Yeah! I'll be there."* | Reverse OTS close-up on Nia (right, sharp, smiling & nodding); Keller's face/shoulder blurred left (`8px`). | Hard cut; depth-of-field swap; Nia lip-syncs. |
+| **0:20.00–0:21.00** | *(Beat)* | Top-down insert: Spiral notebook (`ask Mr. K about number 4 ???`) + steaming star coffee mug. | Hard cut; 1.0 s visual transition beat. |
+| **0:21.00–0:23.50** | *"And Dee knocks her whole pencil case on the floor."* | Medium classroom shot: Dee glares and deliberately shoves orange pencil case off desk; markers spill on floor. | Hard cut; clatter SFX + small bounce lines around scattered markers. |
+| **0:23.50–0:24.25** | *"Like, on purpose."* | Close-up on Nia reacting (brows slightly raised, confused, lip-syncs). | Hard cut; `12px` blurred classroom behind her. |
+| **0:24.25–0:25.25** | *("on purpose" emphasis)* | Frozen/slow-motion wide shot of Dee pushing pencil case. | **1-frame snap to 0% saturation grayscale** + thick crimson arrow `#D92B4B` pointing at case + `ON PURPOSE` pop text. |
+
+---
+
+## 2. SIGNATURE INTRO & VISUAL SPOTLIGHT TRICKS
+
+### A. Color-Spotlight / Monochrome Desaturation Rules
+1. **Mode 1 — Subject/Color Isolation (`video_1` 0:02, 0:28, 1:43; `video_3` 6:57):**
+   * **Trigger:** Occurs the exact beat a character or clue is singled out (`"see the girl in the green jacket"`, `"like I was the problem"`, `"never took his off"`).
+   * **Transition Timing:** Either a **0.15–0.25 s (4–6 frames)** rapid saturation ramp (`video_1` 0:02.125–0:02.250) OR a **1-frame instant snap on cut** (`video_1` 0:28, 1:43).
+   * **Grey Tone Formula:** Desaturate background + non-target characters to `0%` saturation (`hsl(*, 0%, L)`), landing on cool-neutral mid-greys: walls `#D0D0D0–#E5E5E5`, midtones `#7A7A7A–#9E9E9E`, shadows `#4A4A4A`.
+   * **Subject Mask:** Keep ONLY the spotlighted character (or specific target color hue like `#1E8449` green jacket / `#C65D28` orange puffer) at **100% saturation**.
+2. **Mode 2 — Full-Frame Greyscale Proof Freeze (`video_2` 0:24, 0:29, 1:30, 2:10, 5:21; `video_3` 1:06, 1:39, 1:52, 5:34):**
+   * Entire frame drops to **0% saturation** over `0.15–0.20 s` (or snaps on cut).
+   * Overlay bright **crimson/red (`#D92B4B` / `#E53935`)** vector callouts (circles, arrows, slanted stamps) with crisp white outer borders (`3px #FFFFFF`) so the red graphic pops aggressively against the grey plate.
+3. **Mode 3 — Inverse Villain Erasure (`video_1` 3:16 `"NOT REAL"`, 1:50 Option B `"WAIT"`):**
+   * Background and protagonist stay in full warm color; ONLY the deceptive character or rejected choice desaturates to grey (`~#9E9E9E`) over `0.20 s`.
+
+### B. Angled Nameplate Callout Badges
+* **Variant 1 — School/Comic Card (`video_1`, `video_2`):**
+  * **Shape:** Rounded rectangle (`8px` corner radius) or organic bubble (`#FAF8F2` cream-white fill), **`2.5–3px` solid dark outline (`#222222`)**, subtle offset drop shadow (`3px 3px 0 rgba(0,0,0,0.18)`).
+  * **Tilt Angle:** **`-4°` to `-6°`** (counter-clockwise) or **`+4°`** depending on screen side (tilt *away* from the head edge).
+  * **Typography:**
+    * Line 1 (Name): Bold all-caps rounded sans-serif (`28–36pt` equivalent), `#1E1E1E`.
+    * Line 2 (Subtitle underneath): Seated inside a **bright yellow banner strip (`#FCE373` / `#FDE047`)** spanning the badge width, lowercase/italic handwritten sans (`16–20pt` equivalent, `#222222`), e.g. `my best friend`, `VICE PRINCIPAL`, `everybody's favorite`, `my old lab partner`.
+  * **Pointer:** Curved `2.5px` black bezier line extending from bottom corner of badge toward character's hair/shoulder, ending in a **solid `7px` black dot** (or clean speech-bubble tail).
+* **Variant 2 — Torn Notebook Note (`video_3`, `video_4`):**
+  * **Shape:** Rectangular ruled notebook paper (`#FAF8F0`) with pale blue horizontal rules (`#B8D4E3`), serrated left/right edges, **teal-striped washi tape (`#48A9A6`)** angled across the top edge.
+  * **Tilt:** `-3°` to `+5°`.
+  * **Typography:** Handwritten dark-ink title (`AMARA, 15`) + teal italic subtitle (`told Mom the parents are home`).
+* **Pop-In & Hold Timing (Both Variants):**
+  * **Delay after shot cut:** `+0.30 s` to `+0.50 s`.
+  * **Entrance animation:** Scale overshoot (`0% -> 108%` in `0.10 s`, settle `108% -> 100%` in `0.07 s`) + `Pop/Blip` SFX.
+  * **Hold Time:** **1.5–2.2 seconds**, exiting cleanly on the next hard cut (or quick `0.15 s` slide/pop-out).
+
+### C. Other Recurring Graphic Overlays
+* **Top-Left Persistent HUD (`video_1`, `video_3`, `video_4`):** Rounded pill (`#2E263D` or `#4A2545`, `12px` radius) with mini icon + white bold timer/counter (`POLICE 6:54`, `THEY LEAVE 4:00`, `WAYS IN 3`, `SIGNS 3/7`). Countdown ticks live in real time (`1 tick/sec`).
+* **Scene Time/Location Pill (Top-Left or Top-Right):** Cream pill (`#FAF8F2`, `2px #222` border) with bold header + italic time (`CHEMISTRY / Thursday, 2:48 PM`), OR dark frosted pill (`● KITCHEN • 8:37 PM`) with pulsing red record dot (`#EF4444`).
+* **Hand-Held Smartphone UI:** Bold pastel/gold phone frame (`#F4C430`, `#9B7EDE`, `#A8D5BA`), status bar (`12:42`, battery `%`), oversized readable chat bubbles (only 1–2 messages visible per screen so text is legible at mobile size), typing keyboard taps, and `LIVE` badge (`#EF4444`).
+* **Poll Split-Screen (`video_1` 1:46, `video_2` 1:31, `video_3` 4:05, `video_4` 3:50):** Vertical or diagonal white divider (`4px #FFFFFF`); left circle/pill `A` in teal (`#0F766E`), right `B` in indigo/violet (`#4338CA`), with top pill `Comment A or B`.
+* **Rubber Stamps & Cross-Outs:** Slanted (`-5°` to `+6°`) double-bordered red stamp (`#D92B4B` on translucent white fill `#FFF5F5`) slamming down at `140% -> 100%` scale (`0.12 s`). Strikethroughs draw left-to-right in `0.15 s` (`4px` red line `#E53935`).
+* **Top-Down Tactical Maps (`video_1` 0:59, `video_2` 5:58, `video_4` 6:58):** Flat vector floorplan/street grid with dashed cyan/red path lines (`4px` dashed `#2DD4BF` / `#E53935`), circular character portrait tokens, and glowing `EXIT` / `214` markers.
+
+---
+
+## 3. VISUAL STORYTELLING & CUTAWAY RATIO (%)
+
+Across all four videos, screen time breaks down strictly as follows:
+
+| Shot Category | % of Screen Time | Exact Rule |
+| :--- | :--- | :--- |
+| **(a) Narrator talking straight to camera** | **~2–4%** | **0%** in a commentary box/studio void. Nia ONLY looks directly into camera (`0°` pupils) inside the story location for short 1–2s fourth-wall polls (`"Would you send it?"`) or punchlines (`"I panicked"`). |
+| **(b) Wide / medium acted scenes in main location** | **~50–55%** | Core dialogue, blocking, silent reactions, walking through hallways, sitting at tables/living room. |
+| **(c) Quick cutaways to DIFFERENT rooms / flashbacks / hypotheticals** | **~22–26%** | **0.8–2.5 s** micro-scenes proving one literal phrase in the narration (flashbacks, imagining a consequence, or showing another room simultaneously). |
+| **(d) Inserts / UI / Text / Props** | **~20–24%** | Close-up hands on locks/knobs/bags, phones/texts, test sheets, calculators, clocks, IDs, rule cards, diagrams. |
+
+### 6 Real Examples: Exact Spoken Line -> Exact Cutaway Visual Used
+1. **`video_1` (01:29–01:31):** *"I can't even act normal at the dentist."* -> Cuts instantaneously from school cafeteria to Nia sitting rigidly in a **mint-green dentist chair** wearing a paper bib with a dental mirror in front of her face (`1.8 s`).
+2. **`video_1` (02:51–02:59):** *"I'd buy two slices of pizza, she'd swear she wasn't hungry, and then she'd eat mine every single day, until a month ago."* -> Rapid 4-cut montage: flashback table laugh (`1.2 s`) -> top-down tray with 2 pizza slices + `x2` (`1.4 s`) -> Jess waving hands `"no"` (`1.2 s`) -> 3 consecutive days of Jess's hand grabbing the 2nd slice in different outfits (`1.8 s` total, `0.6 s` per sleeve change) -> red-X calendar (`1.0 s`).
+3. **`video_1` (10:39–10:41):** *"This is the girl who ate the wrong burger!"* -> Instant cutaway to Jess smiling politely in a **red diner booth** holding a plain burger (`1.4 s`).
+4. **`video_2` (02:15–02:18):** *"I'm 17. I had cereal for dinner."* -> Cuts from classroom to giant `STUDENT CARD: NIA / Grade 12 / 17` (`1.2 s`), then cuts to Nia standing alone in her **home kitchen at night** pouring `OOPS` cereal (`1.8 s`).
+5. **`video_3` (05:25–05:31):** *"He came in with the pizza. Nobody invited him. He held the pizza, and everybody moved over."* -> Rewind flash (`<< BEFORE • 9:06 PM`) cutting to guy entering front door carrying 3 pizza boxes saying `"I got it!"` while the girls step aside (`5.0 s` flashback sequence).
+6. **`video_4` (01:15–01:18):** *"I was four streets away with a bag of tacos."* -> Top-down snowy street map showing Nia's silver car stopped at a red light (`2.2 s`), cutting to Nia inside the car with a brown `TACOS` paper bag on the passenger seat.
+
+---
+
+## 4. CHARACTERS, CROWDS & DEPTH LAYERING
+
+### Hero Characters vs. Background Crowds
+| Feature | Hero / Named Characters | Background Crowd NPCs |
+| :--- | :--- | :--- |
+| **Eyes** | Large almond eyes: white sclera, colored iris, upper/lower eyelashes, 2 white specular catchlights | **Solid black oval dot eyes** (`#1A1A1A`), **no sclera**, **no lashes**, simple 1-stroke brows (or none) |
+| **Mouth & Nose** | Detailed nose bridge + nostril dot; full lip-sync mouth rig | Simple 1–2px curved line mouth; minimal or no nose |
+| **Cheeks & Shading** | Rosy cheek ovals (`#E87A7A` @ 55% opacity) + **2–3 diagonal blush hatch lines**; cel-shaded neck shadow | **No blush hatches**, flat unshaded skin |
+| **Wardrobe Palette** | Saturated signature colors (`#6A359C`, `#1E8449`, `#B39DDB`, `#4DD0E1`) + logos/zippers/earrings | **Muted desaturated tones**: dusty slate `#7D8CA3`, oatmeal `#C9B896`, olive `#8C967A`, mauve `#B08D96`, pale grey `#9E9E9E` |
+| **Outline Weight** | Crisp `2.0–2.5px` dark espresso/charcoal (`#2A221E`) | Thinner `1.5px` muted outline (`#4A4A4A`) |
+| **Room Density & Motion** | 1–4 active heroes per shot | **6–18 NPCs** in cafeteria/hallways, **4–6** in classrooms; mostly static/2-frame subtle bob (except `0:00` foreground parallax walkers) |
+
+### Layered Depth / Blur Rules for Close-Ups
+Use a strict **3-Plane Z-Stack**:
+1. **Plane 1 (Background Environment + Crowd):** Apply **`10–16px` Gaussian Blur** on wide/medium close-ups (`video_1` 0:03, 0:20, 0:24, 9:15; `video_2` 0:19). Crowd NPCs melt into soft out-of-focus silhouettes so they never compete with dialogue.
+2. **Plane 2 (Foreground OTS Partner / Cafeteria Walkers):** Place the listening partner's shoulder/hair/profile in the lower-left or lower-right corner (`20–30%` frame width) and apply **`6–10px` Gaussian Blur** (`video_1` 0:03 Olivia blurred; `video_1` 0:23 Nia blurred; `video_1` 0:48 Duran blurred; `video_2` 0:25 Keller shoulder blurred).
+3. **Plane 3 (Active Subject / Speaker):** **`0px` blur (razor sharp)**. On speaker turn-taking, **hard-cut to a reverse angle** and swap which character gets the `6–10px` foreground blur vs. `0px` sharp focus.
+
+### Perspective, Eye-Lines & Scale Ratios
+* **Character-to-Environment Scale:** Standing teens occupy **~65–72%** of standard interior door height; adults (Ms. Duran, Mr. Keller, Police) occupy **~76–84%** of door height. Seated characters' shoulders sit just above desk/tabletop level.
+* **180° Eye-Line Lock:** If Character A is framed on the left looking right (`+20°` head/pupil turn), Character B in the reverse shot MUST be framed on the right looking left (`-20°`). Never cross the axis mid-scene.
+* **Dedicated Angle Library:** Instead of rotating flat rigs in 3D, swap to purpose-drawn 2D views: **Front/3-4 Hero View**, **Top-Down Orthographic** (tables, floorplans, shoeboxes), **Low-Angle Floor View** (dropped phones/passports, table legs), and **Under-Desk Foot View** (`video_2` 2:06).
+
+---
+
+## 5. ACTING, EXPRESSIONS & LIP-SYNC RULES
+
+### Narrator Mouth-Move vs. Mouth-Closed Rule
+* **Lip-Sync ON:**
+  1. All **in-scene spoken dialogue** (every character speaking in real time).
+  2. **Direct-to-viewer narration / confession / emotional emphasis** where the narrator is the solo focus of the shot (e.g., `video_2` 0:23 `"Like, on purpose"`, `video_2` 4:46 `"I wasn't failing"`, `video_1` 1:43 `"Okay, quick question"`, `video_1` 4:52 `"I'm just stalling, obviously"`).
+* **Lip-Sync OFF (Mouth Closed):**
+  1. Whenever the shot depicts the narrator **silently listening, eavesdropping, walking anxiously, or freezing in reaction** while voiceover describes her internal thoughts (`video_1` 0:20, 0:45, 1:05, 3:00, 9:02, 9:17; `video_2` 0:31, 5:17, 5:22; `video_3` 1:20, 1:54).
+
+### Silent Reaction Facial Library (Exact Shapes)
+* **Listening / Thoughtful:** Soft neutral brow arc, full round irises locked on speaker, small 1-stroke flat or subtle upturned mouth, regular `2.5 s` blink cycle (`3 frames` closed).
+* **Suspicious / Guarded:** Inner brows tilted down **`-6° to -10°`**, upper eyelids dropped **`25%`** across top of iris, pupils shifted sideways toward threat, mouth compressed into short flat horizontal line (`video_1` 4:50; `video_4` 0:04).
+* **Shocked / Realization:** Brows spiked high (`+20%` Y-offset), upper/lower lids pulled wide exposing full circular iris + white sclera margin all around, pupils scaled down **`10–15%`**, mouth open in tall vertical oval (`video_1` 9:50, 10:12; `video_3` 5:07; `video_4` 5:53).
+* **Fake-Nice (Villain Mask):** High relaxed brows, upturned crescent smile, frequent **"sweet" closed-eye arcs (`^ ^` curved lashes)** (`video_1` 0:01.5, 1:33, 3:09). Snaps instantly to **cold glare** (pinched `-12°` inner brows, flat unsmiling line) once target turns away (`video_1` 10:00, 11:43).
+* **Panicked / Crying:** Inner brows pinched steeply upward (`/ \`), **2–3 cyan comic sweat-drops** hovering beside temple (`video_2` 5:55), OR **thick translucent sky-blue tear ribbons (`#7DD3FC` @ 85% opacity with `#FFFFFF` highlight stripe)** flowing from inner eye corners down cheeks (`video_1` 9:08, 10:31, 10:46; `video_4` 7:19), paired with wavy quivering mouth (`~` squiggle).
+
+### Pose Snap Cadence & Gaze Direction
+* **Pose Snaps:** Swap rig poses (hand on hip, hand over mouth, arms crossed, pointing finger, slight torso lean) **every 0.5–1.2 seconds (1–3 snaps per sentence)** using **instant 1-frame pose cuts** (no slow mushy spline tweening on arms/heads).
+* **Camera vs. Character Gaze:** **~94%** of shots use **off-axis 3/4 gaze** toward another character or prop. Direct **`0°` pupil eye-contact with the viewer** is strictly reserved for: (a) poll questions (`video_1` 1:43), (b) punchline confessions (`video_2` 5:56), or (c) chilling villain reveals (`video_1` 11:27).
+
+---
+
+## 6. CAMERA & TRANSITIONS
+
+### Camera Move Toolkit & Triggers
+| Move | Exact Parameters | When Used |
+| :--- | :--- | :--- |
+| **Static Hold** | `scale: 1.0`, `pos: (0,0)` | ~55% of shots: 2-shot dialogue, UI phone inserts, nameplate reveals. |
+| **Punch-In Zoom** | Instant cut to `1.25x–1.40x` tighter crop OR fast `0.15–0.25 s` ease-out scale `+15–25%` | Sudden realizations, disbelief, yelling (`video_1` 0:50, 9:52; `video_2` 4:34). |
+| **Slow Push-In** | Linear scale `1.00x -> 1.12x–1.60x` over `1.5–4.0 s` | Rising dread, empty hallways, shadows behind glass (`video_2` 0:13–0:16; `video_4` 0:06–0:12). |
+| **Horizontal Pan** | Smooth X-translate across `1.5x`-wide background over `1.0–3.0 s` | Establishing cafeteria/classroom geography (`video_1` 0:00; `video_2` 0:00) or tracking walking (`video_2` 0:59, 5:47). |
+| **Impact Shake** | `±5–8px` damped X/Y oscillation for `0.20–0.35 s` (`4–6` cycles) | Locker slams, door bangs, rubber stamps, shouted lines (`video_1` 0:10, 4:44, 10:35). |
+| **Whip / Slide Cut** | Fast directional slide + `12px` motion blur (`0.15 s`) | Rapidly passing a text message between phones (`video_1` 1:52) or snapping between flashback beats. |
+
+### Transition Rules: Same Room vs. Different Room
+* **Same Room:** **95%+ instant 1-frame hard cuts.** Never use cross-dissolves inside a live conversation.
+* **Different Room / Time Jump:**
+  1. Hard cut + **Location/Time Badge** top-left (`TODAY, LUNCH`, `3 WEEKS AGO`, `ROOM 214 / 3:55 PM`).
+  2. **0.4–0.6 s Dip to Black** (`video_1` 0:17.2, `video_3` 0:19.2) to separate the cold open from the main story.
+  3. **Blur-Out + Clock Card** (`video_4` 0:29.5) for time skips.
+  4. **VHS Rewind (`<< BEFORE • 9:06 PM`)** (`video_3` 5:26) for investigative flashbacks.
+
+### Framing & Blocking Guardrails
+* Never teleport a character to screen-center between consecutive cuts in the same room—preserve left/right stage anchors.
+* Medium close-ups crop cleanly at **mid-chest (`~45–50%` body height)** or **waist (`~65%`)**. Leave **8–12% headroom** above tallest hair/ponytail so nameplates and pop-text never collide with faces.
+
+---
+
+## 7. COLOR, LIGHTING & MOOD SHIFTS
+
+| Emotional State | Background Palette & Contrast | Lighting / Vignette / Overlays |
+| :--- | :--- | :--- |
+| **Normal / Happy School** | High-key warm creams (`#F7F3E9`), warm wood (`#D4A373`), pastel posters (`#F7DC6F`, `#A3E4D7`), sky-blue lockers (`#6B9AC4`). Low shadow contrast. | Even flat ambient light; optional golden sparkles (`#FFF59D`) or floating red hearts (`#E63946`). |
+| **Suspense / Realization** | Cool slate-blue (`#1E2436`, `#3A4E6C`), muted lavender-indigo (`#2E263D`), or **0% saturation greyscale (`#606060–#DCDCDC`)**. | Radial dark vignette (`rgba(10,12,24, 0.45)` at edges); warm doorway spill (`#F5D76E` @ 35% opacity) cutting across dark floor (`video_2` 0:14). |
+| **Villain / Threat Flashback** | Deep burgundy-black (`#1A0810`–`#2B0914`) or pure black silhouette (`#0A0A0C`) against cool purple/navy fog. | **Neon crimson rim-light outlines (`2.5px #E63946`)** (`video_1` 1:23–1:24) + horizontal red speed lines (`4px #E63946`). |
+| **Night Exterior / Home** | Deep winter navy sky (`#232B45`), snow ground `#EEF2FF` with cool periwinkle shadows `#94A3B8`, warm house windows `#FFE082`. | Ambient falling snow particles (`2–5px` soft white dots @ `40–70%` opacity drifting diagonally); flashlight/headlamp cones (`#FEF08A` @ 30%). |
+| **Panic / Police Climax** | High-contrast cool hallways/exteriors + dark edge vignette. | Alternating **red (`#EF4444` @ 25%) and blue (`#3B82F6` @ 25%) police light washes** pulsing across walls/windows (`video_4` 7:24); white/black radial comic impact ticks around shaking props. |
+
+* **Sticker Cutouts:** When Nia comments over a prop (`video_1` 5:07), isolate her bust with a crisp **`4px` solid white die-cut sticker border (`#FFFFFF`)** + soft drop shadow.
+
+---
+
+## 8. CAPTIONS (KARAOKE SUBTITLES)
+
+* **Chunk Length:** **3–5 words per chunk** (1–2 words on fast impacts; strict 1-line layout, max ~28 characters).
+* **Screen Position:** Bottom-center, **`8–10%` above bottom edge** (`y ≈ 970–995px` on 1080p), strictly clear of lower-third overlays.
+* **Typography:** Heavy rounded geometric sans-serif (`Montserrat ExtraBold` / `Nunito Black` / `Fredoka Bold` style), **title/sentence case** (`~42–48px` at 1080p).
+* **Stroke & Shadow:** **`3.5–4px` solid dark outline (`#121212`)** + soft drop shadow (`0px 3px 6px rgba(0,0,0,0.65)`). **Zero background pill/box** behind captions.
+* **Active-Word Highlight:** Inactive words = pure white (`#FFFFFF`). Active spoken word **snaps on syllable start (0 ms lag)** to one of three high-contrast accent colors (rotating per phrase or character):
+  * Warm Yellow: **`#FFD43B`**
+  * Sky Cyan: **`#5CE1E6`**
+  * Coral Pink: **`#FF7EB6`**
+  * Optional micro-pop (`scale: 1.0 -> 1.06 -> 1.0` over `2 frames`) on stressed words.
+
+---
+
+## 9. SOUND DESIGN & MUSIC
+
+### Music Bed Arc Across Video
+1. **Hook (0:00–0:25):** Immediate tense plucky synth/marimba pulse (`~105–115 BPM`) OR atmospheric night drone (`video_4` winter wind + deadbolt clicks with zero music). Ducked to **`-20 dB`** under narration.
+2. **School / Cozy Intro:** Light pizzicato strings + muted bass groove (`~105–115 BPM`), playful/conversational.
+3. **Suspense Drop / Twist:** **Hard music cut-out to dead room-tone** (`video_1` 0:42, `video_2` 4:31) OR **sub-bass drop (`50–70 Hz`)** into low eerie drone + clock-tick pulse (`video_1` 0:57; `video_3` 0:00, 0:19).
+4. **Flashback:** Filtered warm pad / light music-box chord + tape-rewind zip (`video_3` 5:26).
+5. **Climax:** Driving percussive pulse (`~125–135 BPM` hi-hats/low synths, `video_1` 10:25) with **sudden 0.5 s silence drops** right before shouted dialogue (`10:35`) or incoming sirens (`11:37`).
+
+### Exact SFX Trigger Dictionary
+| SFX Type | Exact Visual Trigger |
+| :--- | :--- |
+| **Whoosh / Air Swipe** | Fast opening pans (`0:00`), phone fly-ins, whip cuts, `0.2 s` zoom punches. |
+| **Soft Pop / Bubble Blip** | Every nameplate badge (`+0.3 s` after cut), HUD pill update, sticker word pop, map marker. |
+| **Sub-Bass Thud / Boom** | Red rubber stamps (`FAKE`), `0%` greyscale freeze snaps, black-screen hook separator (`0:17`), `5` intruder reveal. |
+| **Phone Ping / Vibrate** | Text message send/receive (`video_1` 1:53; `video_2` 0:00, 0:54), `Screenshot This` rule cards (`video_4` 7:52). |
+| **Metallic / Prop Foley** | Deadbolt turn (`video_4` 0:03), key rattle, calculator button beeps (`video_2` 4:30), locker slam (`video_1` 4:44), pencil-case clatter (`video_2` 0:22), police siren wail (`video_1` 11:37). |
+
+---
+
+## 10. TOP 10 DO / DON'T RULES + GENERIC 0:00–0:25 OPENING BLUEPRINT
+
+### Top 10 Mistakes That Make a Coded 2D Version Look Stiff or Off-Style (DON'Ts)
+1. **DON'T hold any single shot longer than 3.5 seconds** without an internal zoom, UI transform, or pose snap.
+2. **DON'T put Nia in a static "YouTube commentary box"**—keep her inside real story locations (`95%+` of runtime).
+3. **DON'T keep backgrounds sharp on close-ups**—skipping the `10–16px` background blur and `6–10px` foreground OTS blur immediately makes flat 2D look cheap.
+4. **DON'T draw background crowds with full eyelashes, sclera, and saturated outfits**—crowds MUST use dot-eyes and muted tones so hero characters pop effortlessly.
+5. **DON'T lip-sync the narrator during silent reaction/eavesdropping shots**—keep her mouth closed when she's observing others in-scene.
+6. **DON'T use slow, floaty ease-in/ease-out tweening on character arm/head poses**—use crisp **1-frame pose snaps** every `0.5–1.2 s`.
+7. **DON'T place nameplates straight (`0°`) or right at `0.00 s` on the cut**—wait `+0.3–0.5 s`, tilt `±4–6°`, and overshoot scale `0 -> 108 -> 100%`.
+8. **DON'T use black-box background bars behind subtitles**—use white text + `3.5px` black stroke + `0 ms` active-word color snaps (`#FFD43B` / `#5CE1E6` / `#FF7EB6`).
+9. **DON'T teleport characters to dead-center between cuts in the same room**—lock left/right stage positions and eye-lines.
+10. **DON'T explain a second location verbally over the same room**—if the narrator says *"at the dentist"* or *"cereal for dinner"*, cut to a `1.0–1.5 s` cutaway of that exact room.
+
+### Top 10 Signature Moves That Instantly Nail @HeadsUpNia (DOs)
+1. **DO open 0:00 with motion** (a foreground-blurred horizontal pan or a live security-cam feed) + immediate location/time pill.
+2. **DO use the 0.2 s Color-Spotlight desaturation trick** to isolate the suspect or clue while turning the rest of the frame `0%` greyscale.
+3. **DO pair every character intro with a tilted `-5°` badge** (bold name + yellow/teal subtitle strip + curved dot-pointer).
+4. **DO use the 3-Plane Blur Stack** (`12px` BG blur + `8px` OTS shoulder blur + `0px` sharp speaker) and swap focus on reverse cuts.
+5. **DO cut away for 0.8–1.5 s visual proof** on concrete nouns/metaphors (pizza slices, calendars, lockers, ID cards, calculators).
+6. **DO use oversized, legible phone UI mockups** (1–2 text bubbles max per screen, clear timestamps, battery `%`).
+7. **DO drop music to dead silence or a sub-bass thump** right at twist reveals and rubber-stamp impacts (`FAKE`, `78`).
+8. **DO insert a `Comment A or B` split-screen poll** at the central dilemma using teal `#0F766E` vs. indigo `#4338CA`.
+9. **DO keep a persistent top-left HUD timer/counter** (`POLICE 6:54`, `SIGNS 3/7`, `WAYS IN 3`) during act 2–3 escalation.
+10. **DO end with a `SCREENSHOT THIS` checklist card** + numbered `"Nia's Rule #X"` sticky note + ding SFX.
+
+---
+
+### Generic 0:00–0:25 Thriller / Storytime Opening Blueprint
+| Time | Shot Type | Location | Camera / Blur / Spotlight | Acting / Mouth | Overlay / Caption | SFX / Music |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **0:00.0–0:01.5** | Wide establishing pan (or live cam feed) | Main public/home setting (e.g., Cafeteria / Living Room) | Horizontal pan (`1.2 s`), foreground objects blurred `10px`, BG sharp `0px`. | Crowd idle/muted; target character smiling normally (mouth closed). | Top-left location/time pill pops at `+0.5 s`. Captions white w/ `#FFD43B` active highlight. | Whoosh + tense plucky pulse (`110 BPM`, `-20 dB`). |
+| **0:01.5–0:04.0** | Medium 2-shot (Target + Ally) | Same main location | At `+0.6 s`, BG + non-targets ramp to `0%` greyscale over `0.2 s`; target stays **100% color**. | Target smiles/waves (lip-sync OFF during VO). | At `+0.4 s` after spotlight, tilted `-5°` **Nameplate Badge** (`TARGET / role`) pops (`0->108->100%`). | Soft Pop SFX on nameplate; music pulse continues. |
+| **0:04.0–0:06.5** | OTS Close-Up on Ally/Best Friend | Same main location | BG `14px` blur; Target shoulder in lower-left `8px` blur; Ally `0px` sharp. | Ally nods warmly, blinks (`2–3 frames`), slight head tilt. | At `+0.4 s`, tilted **Nameplate Badge** (`ALLY / my best friend`) pops. | Soft Pop SFX. |
+| **0:06.5–0:08.5** | 2 rapid cutaways (`1.0 s` each) | 2 DIFFERENT rooms/situations | Hard cuts (`0px` blur on subjects, `10px` BG blur), slight `1.05x` punch. | Target being charming/helpful in different context (pose snap at `7.5 s`). | Bold pop-text or sticker label (`NEW GIRL` / `EVERYBODY'S FAVORITE`). | Subtle whoosh on room jumps. |
+| **0:08.5–0:13.0** | Prop / Document / ID Insert | Blurred room BG (`14px`) | Static card -> `+1.5 s` **shake + punch-in** (`1.15x`) when twist hits. | N/A (prop focus). | Innocuous detail (`AGE 16`) -> **Red Stamp (`FAKE`) slams down** -> flips to red truth (`27`). | **Music cuts/drops** -> Sub-bass boom + stamp slam SFX. |
+| **0:13.0–0:17.0** | Phone / Evidence Insert + Split-Screen | Dark bedroom or night exterior BG | Slow `1.0x -> 1.15x` push-in on phone, then hard cut to diagonal white split-screen (`THEN / TODAY`). | Hand swipes screen; photo reveals proof. | Timestamp pill (`LAST NIGHT / 1:04 AM`) + comparison labels. | Thumb swipe blip + low eerie suspense drone. |
+| **0:17.0–0:17.6** | **Black Frame Separator** | Pure `#000000` | Static `0.6 s` dip to black. | Silence / breath. | None. | Low bass ring-out; music resets. |
+| **0:17.6–0:21.0** | Wide Action -> Prop Hand Grab (`0.6 s`) | Main location (Next day / Act 1 start) | Fade up (`0.2 s`); wide walk -> `0.6 s` close-up hand grab insert. | Narrator walks briskly with worried brows (mouth closed). | Top-left time pill (`TODAY, LUNCH`). | Light inquisitive pizzicato/marimba groove enters. |
+| **0:21.0–0:25.0** | Medium 2-shot (Narrator + Authority/Confidant) -> Target POV | Main location | `14px` BG blur; Narrator left, Authority right; reverse POV over Narrator's `8px` blurred hair. | Narrator lip-syncs urgent warning or freezes anxiously; Authority listens skeptically. | Authority **Nameplate Badge** pops (`+0.4 s`) -> **Red hand-drawn circle** draws around Target (`0:24`). | Pop SFX on nameplate + marker-circle scribble whoosh. |
